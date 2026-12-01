@@ -1,11 +1,139 @@
 {
-  "fetchedAt": "2026-11-20T15:34:46.143Z",
+  "fetchedAt": "2026-12-01T23:54:17.957Z",
   "sources": {
     "pvp": "pvpoke-gamemaster",
     "pve": "alexelgt/game_masters",
-    "pveBatch": "2026-11-19T16:41:08.140Z"
+    "pveBatch": "2026-12-01T20:16:30.750Z"
   },
   "history": [
+    {
+      "at": "2026-12-01T23:54:17.957Z",
+      "stream": "pve",
+      "summary": "2 move(s) changed",
+      "changes": [
+        {
+          "move": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
+          "field": "power",
+          "from": 160,
+          "to": 192
+        },
+        {
+          "move": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T23:54:17.957Z",
+      "stream": "pvp",
+      "summary": "14 move(s) changed",
+      "changes": [
+        {
+          "move": "BLEAKWIND_STORM",
+          "field": "power",
+          "from": 60,
+          "to": 70
+        },
+        {
+          "move": "BRUTAL_SWING",
+          "field": "power",
+          "from": 55,
+          "to": 60
+        },
+        {
+          "move": "CHILLING_WATER_PLUS",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "CROSS_CHOP",
+          "field": "power",
+          "from": 55,
+          "to": 60
+        },
+        {
+          "move": "DIG",
+          "field": "energy",
+          "from": 50,
+          "to": 45
+        },
+        {
+          "move": "HEAT_WAVE",
+          "field": "power",
+          "from": 75,
+          "to": 85
+        },
+        {
+          "move": "MUD_BOMB",
+          "field": "power",
+          "from": 65,
+          "to": 75
+        },
+        {
+          "move": "MUD_BOMB",
+          "field": "energy",
+          "from": 45,
+          "to": 50
+        },
+        {
+          "move": "PSYSTRIKE",
+          "field": "energy",
+          "from": 45,
+          "to": 50
+        },
+        {
+          "move": "ROCK_SLIDE",
+          "field": "power",
+          "from": 75,
+          "to": 70
+        },
+        {
+          "move": "ROCK_SLIDE",
+          "field": "energy",
+          "from": 45,
+          "to": 40
+        },
+        {
+          "move": "ROCK_THROW",
+          "field": "energyGain",
+          "from": 5,
+          "to": 4
+        },
+        {
+          "move": "SANDSEAR_STORM",
+          "field": "power",
+          "from": 60,
+          "to": 70
+        },
+        {
+          "move": "SYNCHRONOISE",
+          "field": "power",
+          "from": 80,
+          "to": 65
+        },
+        {
+          "move": "SYNCHRONOISE",
+          "field": "energy",
+          "from": 50,
+          "to": 35
+        },
+        {
+          "move": "TRIPLE_AXEL",
+          "field": "energy",
+          "from": 45,
+          "to": 40
+        },
+        {
+          "move": "WILDBOLT_STORM",
+          "field": "power",
+          "from": 60,
+          "to": 70
+        }
+      ]
+    },
     {
       "at": "2026-11-17T16:11:22.024Z",
       "stream": "pve",
@@ -736,7 +864,7 @@
       "turns": 1
     },
     "BLEAKWIND_STORM": {
-      "power": 60,
+      "power": 70,
       "energy": 45,
       "energyGain": 0,
       "cooldown": 500,
@@ -849,7 +977,7 @@
       "turns": 1
     },
     "BRUTAL_SWING": {
-      "power": 55,
+      "power": 60,
       "energy": 35,
       "energyGain": 0,
       "cooldown": 500,
@@ -949,6 +1077,19 @@
       "buffTarget": "opponent",
       "buffApplyChance": "1"
     },
+    "CHILLING_WATER_PLUS": {
+      "power": 45,
+      "energy": 40,
+      "energyGain": 0,
+      "cooldown": 500,
+      "turns": 1,
+      "buffs": [
+        -1,
+        0
+      ],
+      "buffTarget": "opponent",
+      "buffApplyChance": "1"
+    },
     "CLANGING_SCALES": {
       "power": 120,
       "energy": 45,
@@ -1003,7 +1144,7 @@
       "buffApplyChance": ".125"
     },
     "CROSS_CHOP": {
-      "power": 55,
+      "power": 60,
       "energy": 35,
       "energyGain": 0,
       "cooldown": 500,
@@ -1079,7 +1220,7 @@
     },
     "DIG": {
       "power": 70,
-      "energy": 50,
+      "energy": 45,
       "energyGain": 0,
       "cooldown": 500,
       "turns": 1
@@ -1670,7 +1811,7 @@
       "turns": 1
     },
     "HEAT_WAVE": {
-      "power": 75,
+      "power": 85,
       "energy": 45,
       "energyGain": 0,
       "cooldown": 500,
@@ -2270,8 +2411,8 @@
       "buffApplyChance": ".3"
     },
     "MUD_BOMB": {
-      "power": 65,
-      "energy": 45,
+      "power": 75,
+      "energy": 50,
       "energyGain": 0,
       "cooldown": 500,
       "turns": 1
@@ -2661,7 +2802,7 @@
     },
     "PSYSTRIKE": {
       "power": 90,
-      "energy": 45,
+      "energy": 50,
       "energyGain": 0,
       "cooldown": 500,
       "turns": 1
@@ -2749,8 +2890,8 @@
       "turns": 1
     },
     "ROCK_SLIDE": {
-      "power": 75,
-      "energy": 45,
+      "power": 70,
+      "energy": 40,
       "energyGain": 0,
       "cooldown": 500,
       "turns": 1
@@ -2765,7 +2906,7 @@
     "ROCK_THROW": {
       "power": 8,
       "energy": 0,
-      "energyGain": 5,
+      "energyGain": 4,
       "cooldown": 1000,
       "turns": 2
     },
@@ -2817,7 +2958,7 @@
       "turns": 1
     },
     "SANDSEAR_STORM": {
-      "power": 60,
+      "power": 70,
       "energy": 45,
       "energyGain": 0,
       "cooldown": 500,
@@ -3217,8 +3358,8 @@
       "turns": 1
     },
     "SYNCHRONOISE": {
-      "power": 80,
-      "energy": 50,
+      "power": 65,
+      "energy": 35,
       "energyGain": 0,
       "cooldown": 500,
       "turns": 1
@@ -3355,7 +3496,7 @@
     },
     "TRIPLE_AXEL": {
       "power": 60,
-      "energy": 45,
+      "energy": 40,
       "energyGain": 0,
       "cooldown": 500,
       "turns": 1,
@@ -3530,7 +3671,7 @@
       "turns": 1
     },
     "WILDBOLT_STORM": {
-      "power": 60,
+      "power": 70,
       "energy": 45,
       "energyGain": 0,
       "cooldown": 500,
@@ -5612,7 +5753,7 @@
       "pokemonType": "POKEMON_TYPE_BUG"
     },
     "VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE": {
-      "power": 160,
+      "power": 192,
       "durationMs": 4000,
       "energyDelta": -100,
       "pokemonType": "POKEMON_TYPE_FAIRY"
@@ -5622,6 +5763,12 @@
       "durationMs": 3000,
       "energyDelta": -100,
       "pokemonType": "POKEMON_TYPE_POISON"
+    },
+    "VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO": {
+      "power": 160,
+      "durationMs": 3500,
+      "energyDelta": -100,
+      "pokemonType": "POKEMON_TYPE_WATER"
     },
     "VM_MOVE_TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE": {
       "power": 180,

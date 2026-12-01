@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-02T00:21:46.085Z",
+  "fetchedAt": "2026-12-01T23:54:14.469Z",
   "source": "scrapedduck",
   "bulk": {
     "metric": "baseDefense*baseStamina",
@@ -891,7 +891,7 @@
             "water"
           ],
           "candidates": {
-            "total": 294,
+            "total": 295,
             "weakTo": {
               "fighting": 93,
               "fire": 20,
@@ -2253,7 +2253,7 @@
             "water"
           ],
           "candidates": {
-            "total": 202,
+            "total": 203,
             "weakTo": {
               "dragon": 10,
               "flying": 15,
@@ -2982,10 +2982,10 @@
             "water"
           ],
           "candidates": {
-            "total": 340,
+            "total": 341,
             "weakTo": {
               "dragon": 11,
-              "ground": 69,
+              "ground": 70,
               "ice": 158,
               "rock": 32,
               "steel": 36
@@ -3515,7 +3515,7 @@
             "fighting"
           ],
           "candidates": {
-            "total": 287,
+            "total": 288,
             "weakTo": {
               "dark": 19,
               "dragon": 3,

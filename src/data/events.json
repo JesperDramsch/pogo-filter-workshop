@@ -1,637 +1,6 @@
 {
-  "fetchedAt": "2026-11-24T17:54:34.384Z",
+  "fetchedAt": "2026-12-01T23:54:17.182Z",
   "events": [
-    {
-      "id": "event-minior-showers-leonids-2026-2026-11-14t17-00-00",
-      "title": "Minior Showers: Leonids 2026",
-      "category": "Event",
-      "start": "2026-11-14T17:00:00",
-      "end": "2026-11-19T23:59:00",
-      "isLocalTime": true,
-      "venue": null,
-      "spawnDex": [
-        774
-      ],
-      "spawns": [
-        "Minior"
-      ],
-      "spawnForms": [
-        {
-          "name": "Minior (Meteor Form)",
-          "dex": 774,
-          "region": null,
-          "types": [
-            "rock",
-            "flying"
-          ]
-        }
-      ],
-      "researchDex": [],
-      "research": [],
-      "unresolved": [],
-      "hasCostumes": false
-    },
-    {
-      "id": "event-dynamax-trails-2026-11-16t10-00-00",
-      "title": "Dynamax Trails",
-      "category": "Event",
-      "start": "2026-11-16T10:00:00",
-      "end": "2026-11-23T20:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "spawnDex": [
-        1,
-        4,
-        7,
-        10,
-        25,
-        58,
-        63,
-        66,
-        92,
-        98,
-        106,
-        107,
-        111,
-        113,
-        125,
-        126,
-        129,
-        133,
-        138,
-        140,
-        163,
-        213,
-        215,
-        237,
-        280,
-        302,
-        320,
-        328,
-        349,
-        363,
-        374,
-        415,
-        519,
-        524,
-        527,
-        529,
-        546,
-        554,
-        568,
-        615,
-        633,
-        686,
-        761,
-        766,
-        780,
-        810,
-        813,
-        816,
-        819,
-        821,
-        831,
-        849,
-        850,
-        856,
-        870,
-        884
-      ],
-      "spawns": [
-        "Abra",
-        "Beldum",
-        "Bounsweet",
-        "Bulbasaur",
-        "Caterpie",
-        "Chansey",
-        "Charmander",
-        "Combee",
-        "Cottonee",
-        "Cryogonal",
-        "Darumaka",
-        "Deino",
-        "Drampa",
-        "Drilbur",
-        "Duraludon",
-        "Eevee",
-        "Electabuzz",
-        "Falinks",
-        "Feebas",
-        "Gastly",
-        "Grookey",
-        "Growlithe",
-        "Hatenna",
-        "Hitmonchan",
-        "Hitmonlee",
-        "Hitmontop",
-        "Hoothoot",
-        "Inkay",
-        "Kabuto",
-        "Krabby",
-        "Machop",
-        "Magikarp",
-        "Magmar",
-        "Omanyte",
-        "Passimian",
-        "Pidove",
-        "Pikachu",
-        "Ralts",
-        "Rhyhorn",
-        "Roggenrola",
-        "Rookidee",
-        "Sableye",
-        "Scorbunny",
-        "Shuckle",
-        "Sizzlipede",
-        "Skwovet",
-        "Sneasel",
-        "Sobble",
-        "Spheal",
-        "Squirtle",
-        "Toxtricity",
-        "Trapinch",
-        "Trubbish",
-        "Wailmer",
-        "Woobat",
-        "Wooloo"
-      ],
-      "spawnForms": [
-        {
-          "name": "Bulbasaur",
-          "dex": 1,
-          "region": null,
-          "types": [
-            "grass",
-            "poison"
-          ]
-        },
-        {
-          "name": "Charmander",
-          "dex": 4,
-          "region": null,
-          "types": [
-            "fire"
-          ]
-        },
-        {
-          "name": "Squirtle",
-          "dex": 7,
-          "region": null,
-          "types": [
-            "water"
-          ]
-        },
-        {
-          "name": "Caterpie",
-          "dex": 10,
-          "region": null,
-          "types": [
-            "bug"
-          ]
-        },
-        {
-          "name": "Pikachu",
-          "dex": 25,
-          "region": null,
-          "types": [
-            "electric"
-          ]
-        },
-        {
-          "name": "Growlithe",
-          "dex": 58,
-          "region": null,
-          "types": [
-            "fire"
-          ]
-        },
-        {
-          "name": "Abra",
-          "dex": 63,
-          "region": null,
-          "types": [
-            "psychic"
-          ]
-        },
-        {
-          "name": "Machop",
-          "dex": 66,
-          "region": null,
-          "types": [
-            "fighting"
-          ]
-        },
-        {
-          "name": "Gastly",
-          "dex": 92,
-          "region": null,
-          "types": [
-            "ghost",
-            "poison"
-          ]
-        },
-        {
-          "name": "Krabby",
-          "dex": 98,
-          "region": null,
-          "types": [
-            "water"
-          ]
-        },
-        {
-          "name": "Hitmonlee",
-          "dex": 106,
-          "region": null,
-          "types": [
-            "fighting"
-          ]
-        },
-        {
-          "name": "Hitmonchan",
-          "dex": 107,
-          "region": null,
-          "types": [
-            "fighting"
-          ]
-        },
-        {
-          "name": "Rhyhorn",
-          "dex": 111,
-          "region": null,
-          "types": [
-            "ground",
-            "rock"
-          ]
-        },
-        {
-          "name": "Chansey",
-          "dex": 113,
-          "region": null,
-          "types": [
-            "normal"
-          ]
-        },
-        {
-          "name": "Electabuzz",
-          "dex": 125,
-          "region": null,
-          "types": [
-            "electric"
-          ]
-        },
-        {
-          "name": "Magmar",
-          "dex": 126,
-          "region": null,
-          "types": [
-            "fire"
-          ]
-        },
-        {
-          "name": "Magikarp",
-          "dex": 129,
-          "region": null,
-          "types": [
-            "water"
-          ]
-        },
-        {
-          "name": "Eevee",
-          "dex": 133,
-          "region": null,
-          "types": [
-            "normal"
-          ]
-        },
-        {
-          "name": "Omanyte",
-          "dex": 138,
-          "region": null,
-          "types": [
-            "rock",
-            "water"
-          ]
-        },
-        {
-          "name": "Kabuto",
-          "dex": 140,
-          "region": null,
-          "types": [
-            "rock",
-            "water"
-          ]
-        },
-        {
-          "name": "Hoothoot",
-          "dex": 163,
-          "region": null,
-          "types": [
-            "normal",
-            "flying"
-          ]
-        },
-        {
-          "name": "Shuckle",
-          "dex": 213,
-          "region": null,
-          "types": [
-            "bug",
-            "rock"
-          ]
-        },
-        {
-          "name": "Sneasel",
-          "dex": 215,
-          "region": null,
-          "types": [
-            "dark",
-            "ice"
-          ]
-        },
-        {
-          "name": "Hitmontop",
-          "dex": 237,
-          "region": null,
-          "types": [
-            "fighting"
-          ]
-        },
-        {
-          "name": "Ralts",
-          "dex": 280,
-          "region": null,
-          "types": [
-            "psychic",
-            "fairy"
-          ]
-        },
-        {
-          "name": "Sableye",
-          "dex": 302,
-          "region": null,
-          "types": [
-            "dark",
-            "ghost"
-          ]
-        },
-        {
-          "name": "Wailmer",
-          "dex": 320,
-          "region": null,
-          "types": [
-            "water"
-          ]
-        },
-        {
-          "name": "Trapinch",
-          "dex": 328,
-          "region": null,
-          "types": [
-            "ground"
-          ]
-        },
-        {
-          "name": "Feebas",
-          "dex": 349,
-          "region": null,
-          "types": [
-            "water"
-          ]
-        },
-        {
-          "name": "Spheal",
-          "dex": 363,
-          "region": null,
-          "types": [
-            "ice",
-            "water"
-          ]
-        },
-        {
-          "name": "Beldum",
-          "dex": 374,
-          "region": null,
-          "types": [
-            "steel",
-            "psychic"
-          ]
-        },
-        {
-          "name": "Combee",
-          "dex": 415,
-          "region": null,
-          "types": [
-            "bug",
-            "flying"
-          ]
-        },
-        {
-          "name": "Pidove",
-          "dex": 519,
-          "region": null,
-          "types": [
-            "normal",
-            "flying"
-          ]
-        },
-        {
-          "name": "Roggenrola",
-          "dex": 524,
-          "region": null,
-          "types": [
-            "rock"
-          ]
-        },
-        {
-          "name": "Woobat",
-          "dex": 527,
-          "region": null,
-          "types": [
-            "psychic",
-            "flying"
-          ]
-        },
-        {
-          "name": "Drilbur",
-          "dex": 529,
-          "region": null,
-          "types": [
-            "ground"
-          ]
-        },
-        {
-          "name": "Cottonee",
-          "dex": 546,
-          "region": null,
-          "types": [
-            "grass",
-            "fairy"
-          ]
-        },
-        {
-          "name": "Darumaka",
-          "dex": 554,
-          "region": null,
-          "types": [
-            "fire"
-          ]
-        },
-        {
-          "name": "Trubbish",
-          "dex": 568,
-          "region": null,
-          "types": [
-            "poison"
-          ]
-        },
-        {
-          "name": "Cryogonal",
-          "dex": 615,
-          "region": null,
-          "types": [
-            "ice"
-          ]
-        },
-        {
-          "name": "Deino",
-          "dex": 633,
-          "region": null,
-          "types": [
-            "dark",
-            "dragon"
-          ]
-        },
-        {
-          "name": "Inkay",
-          "dex": 686,
-          "region": null,
-          "types": [
-            "dark",
-            "psychic"
-          ]
-        },
-        {
-          "name": "Bounsweet",
-          "dex": 761,
-          "region": null,
-          "types": [
-            "grass"
-          ]
-        },
-        {
-          "name": "Passimian",
-          "dex": 766,
-          "region": null,
-          "types": [
-            "fighting"
-          ]
-        },
-        {
-          "name": "Drampa",
-          "dex": 780,
-          "region": null,
-          "types": [
-            "normal",
-            "dragon"
-          ]
-        },
-        {
-          "name": "Grookey",
-          "dex": 810,
-          "region": null,
-          "types": [
-            "grass"
-          ]
-        },
-        {
-          "name": "Scorbunny",
-          "dex": 813,
-          "region": null,
-          "types": [
-            "fire"
-          ]
-        },
-        {
-          "name": "Sobble",
-          "dex": 816,
-          "region": null,
-          "types": [
-            "water"
-          ]
-        },
-        {
-          "name": "Skwovet",
-          "dex": 819,
-          "region": null,
-          "types": [
-            "normal"
-          ]
-        },
-        {
-          "name": "Rookidee",
-          "dex": 821,
-          "region": null,
-          "types": [
-            "flying"
-          ]
-        },
-        {
-          "name": "Wooloo",
-          "dex": 831,
-          "region": null,
-          "types": [
-            "normal"
-          ]
-        },
-        {
-          "name": "Toxtricity (Amped Form)",
-          "dex": 849,
-          "region": null,
-          "types": [
-            "electric",
-            "poison"
-          ]
-        },
-        {
-          "name": "Sizzlipede",
-          "dex": 850,
-          "region": null,
-          "types": [
-            "fire",
-            "bug"
-          ]
-        },
-        {
-          "name": "Hatenna",
-          "dex": 856,
-          "region": null,
-          "types": [
-            "psychic"
-          ]
-        },
-        {
-          "name": "Falinks",
-          "dex": 870,
-          "region": null,
-          "types": [
-            "fighting"
-          ]
-        },
-        {
-          "name": "Duraludon",
-          "dex": 884,
-          "region": null,
-          "types": [
-            "steel",
-            "dragon"
-          ]
-        }
-      ],
-      "researchDex": [],
-      "research": [],
-      "unresolved": [],
-      "hasCostumes": false
-    },
     {
       "id": "timed-research-pok-mon-go-and-duolingo-timed-research-2026-11-17t10-00-00",
       "title": "Pokémon GO and Duolingo Timed Research",
@@ -655,36 +24,6 @@
         "Meowth",
         "Pikachu"
       ],
-      "unresolved": [],
-      "hasCostumes": false
-    },
-    {
-      "id": "community-day-pawniard-community-day-2026-11-21t14-00-00",
-      "title": "Pawniard Community Day",
-      "category": "Community Day",
-      "start": "2026-11-21T14:00:00",
-      "end": "2026-11-21T17:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "spawnDex": [
-        624
-      ],
-      "spawns": [
-        "Pawniard"
-      ],
-      "spawnForms": [
-        {
-          "name": "Pawniard",
-          "dex": 624,
-          "region": null,
-          "types": [
-            "dark",
-            "steel"
-          ]
-        }
-      ],
-      "researchDex": [],
-      "research": [],
       "unresolved": [],
       "hasCostumes": false
     },
@@ -762,6 +101,198 @@
       ],
       "unresolved": [],
       "hasCostumes": true
+    },
+    {
+      "id": "event-minior-showers-geminids-2026-2026-12-11t17-00-00",
+      "title": "Minior Showers: Geminids 2026",
+      "category": "Event",
+      "start": "2026-12-11T17:00:00",
+      "end": "2026-12-16T23:59:00",
+      "isLocalTime": true,
+      "venue": null,
+      "spawnDex": [
+        774
+      ],
+      "spawns": [
+        "Minior"
+      ],
+      "spawnForms": [
+        {
+          "name": "Minior (Meteor Form)",
+          "dex": 774,
+          "region": null,
+          "types": [
+            "rock",
+            "flying"
+          ]
+        }
+      ],
+      "researchDex": [],
+      "research": [],
+      "unresolved": [],
+      "hasCostumes": false
+    },
+    {
+      "id": "community-day-december-community-day-2026-2026-12-12t14-00-00",
+      "title": "December Community Day 2026",
+      "category": "Community Day",
+      "start": "2026-12-12T14:00:00",
+      "end": "2026-12-13T17:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "spawnDex": [
+        37,
+        393,
+        443,
+        570,
+        624,
+        633,
+        810,
+        813,
+        816,
+        827,
+        915,
+        957,
+        996
+      ],
+      "spawns": [
+        "Deino",
+        "Frigibax",
+        "Gible",
+        "Grookey",
+        "Lechonk",
+        "Nickit",
+        "Pawniard",
+        "Piplup",
+        "Scorbunny",
+        "Sobble",
+        "Tinkatink",
+        "Vulpix",
+        "Zorua"
+      ],
+      "spawnForms": [
+        {
+          "name": "Alolan Vulpix",
+          "dex": 37,
+          "region": "alola",
+          "types": [
+            "ice"
+          ]
+        },
+        {
+          "name": "Vulpix",
+          "dex": 37,
+          "region": null,
+          "types": [
+            "fire"
+          ]
+        },
+        {
+          "name": "Piplup",
+          "dex": 393,
+          "region": null,
+          "types": [
+            "water"
+          ]
+        },
+        {
+          "name": "Gible",
+          "dex": 443,
+          "region": null,
+          "types": [
+            "dragon",
+            "ground"
+          ]
+        },
+        {
+          "name": "Zorua",
+          "dex": 570,
+          "region": null,
+          "types": [
+            "dark"
+          ]
+        },
+        {
+          "name": "Pawniard",
+          "dex": 624,
+          "region": null,
+          "types": [
+            "dark",
+            "steel"
+          ]
+        },
+        {
+          "name": "Deino",
+          "dex": 633,
+          "region": null,
+          "types": [
+            "dark",
+            "dragon"
+          ]
+        },
+        {
+          "name": "Grookey",
+          "dex": 810,
+          "region": null,
+          "types": [
+            "grass"
+          ]
+        },
+        {
+          "name": "Scorbunny",
+          "dex": 813,
+          "region": null,
+          "types": [
+            "fire"
+          ]
+        },
+        {
+          "name": "Sobble",
+          "dex": 816,
+          "region": null,
+          "types": [
+            "water"
+          ]
+        },
+        {
+          "name": "Nickit",
+          "dex": 827,
+          "region": null,
+          "types": [
+            "dark"
+          ]
+        },
+        {
+          "name": "Lechonk",
+          "dex": 915,
+          "region": null,
+          "types": [
+            "normal"
+          ]
+        },
+        {
+          "name": "Tinkatink",
+          "dex": 957,
+          "region": null,
+          "types": [
+            "fairy",
+            "steel"
+          ]
+        },
+        {
+          "name": "Frigibax",
+          "dex": 996,
+          "region": null,
+          "types": [
+            "dragon",
+            "ice"
+          ]
+        }
+      ],
+      "researchDex": [],
+      "research": [],
+      "unresolved": [],
+      "hasCostumes": false
     }
   ],
   "eggPools": [
@@ -834,27 +365,6 @@
   ],
   "signals": [
     {
-      "id": "max|max-battles-eternamax-eternatus-returns-2026-11-21t11-00-00",
-      "kind": "max",
-      "title": "Eternamax Eternatus Returns",
-      "start": "2026-11-21T11:00:00",
-      "end": "2026-11-21T14:00:00"
-    },
-    {
-      "id": "community_day|community-day-pawniard-community-day-2026-11-21t14-00-00",
-      "kind": "community_day",
-      "title": "Pawniard Community Day",
-      "start": "2026-11-21T14:00:00",
-      "end": "2026-11-21T17:00:00"
-    },
-    {
-      "id": "max|max-mondays-dynamax-espurr-during-max-monday-2026-11-23t06-00-00",
-      "kind": "max",
-      "title": "Dynamax Espurr during Max Monday",
-      "start": "2026-11-23T06:00:00",
-      "end": "2026-11-23T21:00:00"
-    },
-    {
       "id": "max|max-mondays-dynamax-cryogonal-during-max-monday-2026-11-30t06-00-00",
       "kind": "max",
       "title": "Dynamax Cryogonal during Max Monday",
@@ -867,6 +377,13 @@
       "title": "Max Battle Day",
       "start": "2026-12-05T14:00:00",
       "end": "2026-12-05T17:00:00"
+    },
+    {
+      "id": "community_day|community-day-december-community-day-2026-2026-12-12t14-00-00",
+      "kind": "community_day",
+      "title": "December Community Day 2026",
+      "start": "2026-12-12T14:00:00",
+      "end": "2026-12-13T17:00:00"
     }
   ],
   "bonuses": [
@@ -908,68 +425,6 @@
       ]
     },
     {
-      "id": "event-minior-showers-leonids-2026-2026-11-14t17-00-00",
-      "title": "Minior Showers: Leonids 2026",
-      "category": "Event",
-      "start": "2026-11-14T17:00:00",
-      "end": "2026-11-19T23:59:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "Increased Stardust for catching Minior",
-        "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
-      ]
-    },
-    {
-      "id": "event-dynamax-trails-2026-11-16t10-00-00",
-      "title": "Dynamax Trails",
-      "category": "Event",
-      "start": "2026-11-16T10:00:00",
-      "end": "2026-11-23T20:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "1/2 Candy and Stardust cost to activate the Dynamax Cannon Adventure Effect",
-        "2× Catch Stardust",
-        "Additional Candy and Candy XL from Max Battles",
-        "Chance to receive Max Particles when catching event-themed Pokémon in the wild or after Max Battles",
-        "More Power Spots than usual will be active"
-      ]
-    },
-    {
-      "id": "max-battles-eternamax-eternatus-returns-2026-11-21t11-00-00",
-      "title": "Eternamax Eternatus Returns",
-      "category": "Max Battles",
-      "start": "2026-11-21T11:00:00",
-      "end": "2026-11-21T14:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "8× Max Particles from Power Spots",
-        "Max Particle collection limit increased to 2,400",
-        "Power Spots will refresh more frequently"
-      ]
-    },
-    {
-      "id": "community-day-pawniard-community-day-2026-11-21t14-00-00",
-      "title": "Pawniard Community Day",
-      "category": "Community Day",
-      "start": "2026-11-21T14:00:00",
-      "end": "2026-11-21T17:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "1-hour Lures*",
-        "1/4 Egg Hatch Distance",
-        "2x Catch Candy",
-        "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
-        "3-hour Incense",
-        "Increased Spawns",
-        "One additional Special Trade can be made for a maximum of two for the day*",
-        "Trades made will require 50% less Stardust*"
-      ]
-    },
-    {
       "id": "event-twilight-wishes-2026-11-24t10-00-00",
       "title": "Twilight Wishes",
       "category": "Event",
@@ -1002,6 +457,40 @@
         "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
         "Receive up to six free Raid Passes from spinning Gym Photo Discs",
         "Remote Raid limit increased to 20 from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST"
+      ]
+    },
+    {
+      "id": "event-minior-showers-geminids-2026-2026-12-11t17-00-00",
+      "title": "Minior Showers: Geminids 2026",
+      "category": "Event",
+      "start": "2026-12-11T17:00:00",
+      "end": "2026-12-16T23:59:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "Increased Stardust for catching Minior",
+        "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
+      ]
+    },
+    {
+      "id": "community-day-december-community-day-2026-2026-12-12t14-00-00",
+      "title": "December Community Day 2026",
+      "category": "Community Day",
+      "start": "2026-12-12T14:00:00",
+      "end": "2026-12-13T17:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "1-hour Lures*",
+        "1/2 Hatch Distance when Eggs are placed into Incubators during the event period",
+        "2x Catch Candy",
+        "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
+        "2x Stardust for catching Pokémon",
+        "2x XP for catching Pokémon",
+        "3-hour Incense**",
+        "Increased Spawns",
+        "Trades made will require 50% less Stardust*",
+        "Up to two Special Trades can be made per day*"
       ]
     }
   ]

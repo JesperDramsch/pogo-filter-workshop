@@ -1,7 +1,73 @@
 {
-  "fetchedAt": "2026-11-21T14:45:36.829Z",
+  "fetchedAt": "2026-12-01T23:54:17.957Z",
   "signatureLearners": 5,
   "moves": [
+    {
+      "move": "BLEAKWIND_STORM",
+      "change": "changed",
+      "at": "2026-12-01T23:54:17.957Z",
+      "learners": [
+        641
+      ]
+    },
+    {
+      "move": "CHILLING_WATER_PLUS",
+      "change": "added",
+      "at": "2026-12-01T23:54:17.957Z",
+      "learners": []
+    },
+    {
+      "move": "PSYSTRIKE",
+      "change": "changed",
+      "at": "2026-12-01T23:54:17.957Z",
+      "learners": [
+        150,
+        235
+      ]
+    },
+    {
+      "move": "SANDSEAR_STORM",
+      "change": "changed",
+      "at": "2026-12-01T23:54:17.957Z",
+      "learners": [
+        645
+      ]
+    },
+    {
+      "move": "SYNCHRONOISE",
+      "change": "changed",
+      "at": "2026-12-01T23:54:17.957Z",
+      "learners": [
+        55,
+        235,
+        282,
+        475
+      ]
+    },
+    {
+      "move": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
+      "change": "changed",
+      "at": "2026-12-01T23:54:17.957Z",
+      "learners": [
+        36
+      ]
+    },
+    {
+      "move": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO",
+      "change": "added",
+      "at": "2026-12-01T23:54:17.957Z",
+      "learners": [
+        80
+      ]
+    },
+    {
+      "move": "WILDBOLT_STORM",
+      "change": "changed",
+      "at": "2026-12-01T23:54:17.957Z",
+      "learners": [
+        642
+      ]
+    },
     {
       "move": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0609_POKEMON_CHANDELURE",
       "change": "changed",
@@ -20,13 +86,17 @@
       "move": "SOAK",
       "change": "added",
       "at": "2026-11-13T22:58:31.023Z",
-      "learners": []
+      "learners": [
+        771
+      ]
     },
     {
       "move": "V0616_MOVE_SOAK_FAST",
       "change": "added",
       "at": "2026-11-13T22:58:31.023Z",
-      "learners": []
+      "learners": [
+        771
+      ]
     },
     {
       "move": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",

@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-11-24T17:54:33.601Z",
-  "gameMasterTimestamp": "1795106468140",
+  "fetchedAt": "2026-12-01T23:54:16.297Z",
+  "gameMasterTimestamp": "1796156190750",
   "sources": {
     "mechanics": "alexelgt/game_masters",
-    "mechanicsBatch": "2026-11-19T16:41:08.140Z",
+    "mechanicsBatch": "2026-12-01T20:16:30.750Z",
     "roster": "pvpoke/pvpoke",
-    "rosterBatch": "2026-11-24 16:56:51"
+    "rosterBatch": "2026-12-02 00:20:53"
   },
   "model": {
     "attackerLevel": 40,
@@ -60,12 +60,13 @@
     "xurkitree",
     "articuno",
     "tapu lele",
-    "kartana",
     "cinderace",
-    "gigalith",
+    "kartana",
     "lunala",
+    "gigalith",
     "darmanitan",
     "kyogre",
+    "kingambit",
     "glimmora",
     "dragapult",
     "shaymin",
@@ -73,8 +74,8 @@
     "inteleon",
     "garchomp",
     "decidueye",
-    "volcarona",
     "emboar",
+    "volcarona",
     "tapu koko",
     "victini",
     "zarude",
@@ -88,12 +89,12 @@
     "nihilego",
     "tyranitar",
     "hydreigon",
-    "rhyperior",
     "quaquaval",
+    "rhyperior",
     "meloetta",
     "urshifu",
-    "latios",
     "chandelure",
+    "latios",
     "rampardos",
     "aegislash",
     "tapu bulu",
@@ -109,7 +110,6 @@
     "meowscarada",
     "electivire",
     "exeggutor",
-    "kingambit",
     "xerneas",
     "absol",
     "gengar",
@@ -121,8 +121,8 @@
     "heracross",
     "revavroom",
     "genesect",
-    "overqwil",
     "slaking",
+    "overqwil",
     "grimmsnarl",
     "glaceon",
     "vikavolt",
@@ -135,8 +135,8 @@
     "regigigas",
     "mewtwo",
     "thundurus",
-    "reshiram",
     "salamence",
+    "reshiram",
     "landorus",
     "zekrom",
     "toucannon",
@@ -164,8 +164,8 @@
     "heatran",
     "chandelure",
     "hydreigon",
-    "darkrai",
     "rampardos",
+    "darkrai",
     "rhyperior",
     "mamoswine",
     "latios",
@@ -194,9 +194,10 @@
     "magnezone",
     "typhlosion",
     "ursaring",
-    "torterra",
     "slaking",
+    "torterra",
     "aurorus",
+    "regirock",
     "venusaur",
     "tangrowth",
     "cacturne",
@@ -205,7 +206,6 @@
     "golurk",
     "unfezant",
     "vikavolt",
-    "arcanine",
     "banette",
     "exploud",
     "snorlax",
@@ -234,6 +234,7 @@
     "moltres": "legendary",
     "mewtwo": "legendary",
     "raikou": "legendary",
+    "regirock": "legendary",
     "latios": "legendary",
     "kyogre": "legendary",
     "groudon": "legendary",
@@ -272,8 +273,8 @@
     "lugia",
     "gengar",
     "gallade",
-    "alakazam",
     "raikou",
+    "alakazam",
     "azelf",
     "espeon",
     "electivire",
@@ -290,12 +291,13 @@
     "unfezant",
     "grimmsnarl",
     "glaceon",
+    "regirock",
     "duraludon",
     "latias",
     "jolteon",
     "leafeon",
-    "arcanine",
     "drampa",
+    "arcanine",
     "snorlax",
     "passimian",
     "hatterene",
@@ -316,7 +318,6 @@
     "malamar",
     "blissey",
     "falinks",
-    "regirock",
     "garbodor",
     "whimsicott",
     "butterfree",
@@ -354,9 +355,9 @@
       {
         "species": "regigigas",
         "dex": 486,
-        "rating": 54.65,
-        "dps": 27.27,
-        "tdo": 439.9,
+        "rating": 54.67,
+        "dps": 27.35,
+        "tdo": 436.5,
         "fast": "ZEN_HEADBUTT_FAST",
         "charged": "CRUSH_GRIP",
         "eliteMoves": [
@@ -366,18 +367,18 @@
       {
         "species": "meloetta",
         "dex": 648,
-        "rating": 35.08,
-        "dps": 16.97,
-        "tdo": 310,
+        "rating": 35,
+        "dps": 17.03,
+        "tdo": 303.8,
         "fast": "QUICK_ATTACK_FAST",
         "charged": "HYPER_BEAM"
       },
       {
         "species": "porygon-z",
         "dex": 474,
-        "rating": 34.41,
-        "dps": 18.89,
-        "tdo": 207.9,
+        "rating": 34.39,
+        "dps": 18.96,
+        "tdo": 205.3,
         "fast": "LOCK_ON_FAST",
         "charged": "HYPER_BEAM"
       },
@@ -385,26 +386,26 @@
         "species": "ursaring",
         "dex": 217,
         "rating": 30.69,
-        "dps": 16.78,
-        "tdo": 187.8,
+        "dps": 16.84,
+        "tdo": 185.5,
         "fast": "METAL_CLAW_FAST",
         "charged": "HYPER_BEAM"
       },
       {
         "species": "slaking",
         "dex": 289,
-        "rating": 29.66,
-        "dps": 14.59,
-        "tdo": 248.9,
+        "rating": 29.75,
+        "dps": 14.7,
+        "tdo": 246.4,
         "fast": "YAWN_FAST",
         "charged": "HYPER_BEAM"
       },
       {
         "species": "snorlax",
         "dex": 143,
-        "rating": 28.53,
-        "dps": 13.52,
-        "tdo": 268.2,
+        "rating": 28.51,
+        "dps": 13.54,
+        "tdo": 266.2,
         "fast": "LICK_FAST",
         "charged": "HYPER_BEAM"
       },
@@ -412,8 +413,8 @@
         "species": "unfezant",
         "dex": 521,
         "rating": 28.33,
-        "dps": 15.76,
-        "tdo": 164.5,
+        "dps": 15.82,
+        "tdo": 162.6,
         "fast": "AIR_SLASH_FAST",
         "charged": "HYPER_BEAM"
       }
@@ -422,18 +423,18 @@
       {
         "species": "pheromosa",
         "dex": 795,
-        "rating": 39.84,
-        "dps": 25.39,
-        "tdo": 154.1,
+        "rating": 39.89,
+        "dps": 25.54,
+        "tdo": 151.9,
         "fast": "BUG_BITE_FAST",
         "charged": "FOCUS_BLAST"
       },
       {
         "species": "lucario",
         "dex": 448,
-        "rating": 39.72,
-        "dps": 22.69,
-        "tdo": 213.2,
+        "rating": 39.71,
+        "dps": 22.77,
+        "tdo": 210.6,
         "fast": "FORCE_PALM_FAST",
         "charged": "AURA_SPHERE",
         "eliteMoves": [
@@ -443,9 +444,9 @@
       {
         "species": "terrakion",
         "dex": 639,
-        "rating": 39.15,
-        "dps": 19.99,
-        "tdo": 294.1,
+        "rating": 39.1,
+        "dps": 20.07,
+        "tdo": 289.3,
         "fast": "DOUBLE_KICK_FAST",
         "charged": "SACRED_SWORD",
         "eliteMoves": [
@@ -455,27 +456,27 @@
       {
         "species": "blaziken",
         "dex": 257,
-        "rating": 38.78,
-        "dps": 21.66,
-        "tdo": 222.6,
+        "rating": 38.8,
+        "dps": 21.76,
+        "tdo": 220.1,
         "fast": "COUNTER_FAST",
         "charged": "AURA_SPHERE"
       },
       {
         "species": "keldeo",
         "dex": 647,
-        "rating": 36.82,
-        "dps": 18.8,
-        "tdo": 276.7,
+        "rating": 36.8,
+        "dps": 18.88,
+        "tdo": 272.3,
         "fast": "LOW_KICK_FAST",
         "charged": "SACRED_SWORD"
       },
       {
         "species": "decidueye",
         "dex": 724,
-        "rating": 36.52,
-        "dps": 19.29,
-        "tdo": 247.9,
+        "rating": 36.5,
+        "dps": 19.37,
+        "tdo": 244.4,
         "fast": "PSYCHO_CUT_FAST",
         "charged": "AURA_SPHERE",
         "form": "DECIDUEYE_HISUIAN"
@@ -483,9 +484,9 @@
       {
         "species": "urshifu",
         "dex": 892,
-        "rating": 34.92,
-        "dps": 18,
-        "tdo": 255,
+        "rating": 34.88,
+        "dps": 18.06,
+        "tdo": 251.2,
         "fast": "COUNTER_FAST",
         "charged": "DYNAMIC_PUNCH"
       }
@@ -494,27 +495,27 @@
       {
         "species": "salamence",
         "dex": 373,
-        "rating": 42.05,
-        "dps": 22.03,
-        "tdo": 292.4,
+        "rating": 42.04,
+        "dps": 22.12,
+        "tdo": 288.4,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "FLY"
       },
       {
         "species": "enamorus",
         "dex": 905,
-        "rating": 41.34,
-        "dps": 22.72,
-        "tdo": 249.1,
+        "rating": 41.33,
+        "dps": 22.81,
+        "tdo": 245.7,
         "fast": "FAIRY_WIND_FAST",
         "charged": "FLY"
       },
       {
         "species": "toucannon",
         "dex": 733,
-        "rating": 39.18,
-        "dps": 21.8,
-        "tdo": 227.6,
+        "rating": 39.21,
+        "dps": 21.9,
+        "tdo": 225.1,
         "fast": "PECK_FAST",
         "charged": "BEAK_BLAST",
         "eliteMoves": [
@@ -524,9 +525,9 @@
       {
         "species": "yveltal",
         "dex": 717,
-        "rating": 39.13,
-        "dps": 19.33,
-        "tdo": 324.4,
+        "rating": 39.08,
+        "dps": 19.41,
+        "tdo": 319.2,
         "fast": "SNARL_FAST",
         "charged": "OBLIVION_WING",
         "eliteMoves": [
@@ -536,9 +537,9 @@
       {
         "species": "zapdos",
         "dex": 145,
-        "rating": 38.92,
-        "dps": 19.98,
-        "tdo": 287.7,
+        "rating": 38.88,
+        "dps": 20.06,
+        "tdo": 283.1,
         "fast": "COUNTER_FAST",
         "charged": "FLY",
         "form": "ZAPDOS_GALARIAN"
@@ -546,18 +547,18 @@
       {
         "species": "moltres",
         "dex": 146,
-        "rating": 38.78,
-        "dps": 20.33,
-        "tdo": 269.2,
+        "rating": 38.77,
+        "dps": 20.37,
+        "tdo": 267.3,
         "fast": "FIRE_SPIN_FAST",
         "charged": "FLY"
       },
       {
         "species": "articuno",
         "dex": 144,
-        "rating": 38.04,
-        "dps": 19.42,
-        "tdo": 285.6,
+        "rating": 38,
+        "dps": 19.51,
+        "tdo": 280.9,
         "fast": "CONFUSION_FAST",
         "charged": "FLY",
         "form": "ARTICUNO_GALARIAN"
@@ -577,54 +578,54 @@
       {
         "species": "nihilego",
         "dex": 793,
-        "rating": 35.41,
-        "dps": 17.33,
-        "tdo": 302.1,
+        "rating": 35.38,
+        "dps": 17.36,
+        "tdo": 299.4,
         "fast": "POISON_JAB_FAST",
         "charged": "SLUDGE_BOMB"
       },
       {
         "species": "naganadel",
         "dex": 804,
-        "rating": 33.64,
-        "dps": 18.81,
-        "tdo": 192.3,
+        "rating": 33.62,
+        "dps": 18.88,
+        "tdo": 189.8,
         "fast": "POISON_JAB_FAST",
         "charged": "SLUDGE_BOMB"
       },
       {
         "species": "gengar",
         "dex": 94,
-        "rating": 31.93,
-        "dps": 18.59,
-        "tdo": 161.8,
+        "rating": 31.91,
+        "dps": 18.65,
+        "tdo": 159.8,
         "fast": "SUCKER_PUNCH_FAST",
         "charged": "SLUDGE_BOMB"
       },
       {
         "species": "roserade",
         "dex": 407,
-        "rating": 30.35,
-        "dps": 16.7,
-        "tdo": 182.3,
+        "rating": 30.31,
+        "dps": 16.76,
+        "tdo": 179.3,
         "fast": "MAGICAL_LEAF_FAST",
         "charged": "SLUDGE_BOMB"
       },
       {
         "species": "revavroom",
         "dex": 966,
-        "rating": 30.11,
-        "dps": 16.24,
-        "tdo": 191.9,
+        "rating": 30.08,
+        "dps": 16.3,
+        "tdo": 189.1,
         "fast": "POISON_JAB_FAST",
         "charged": "GUNK_SHOT"
       },
       {
         "species": "overqwil",
         "dex": 904,
-        "rating": 29.74,
-        "dps": 15.86,
-        "tdo": 196.1,
+        "rating": 29.71,
+        "dps": 15.92,
+        "tdo": 193.3,
         "fast": "POISON_JAB_FAST",
         "charged": "SLUDGE_BOMB"
       }
@@ -633,9 +634,9 @@
       {
         "species": "landorus",
         "dex": 645,
-        "rating": 43.26,
-        "dps": 22.74,
-        "tdo": 297.8,
+        "rating": 43.25,
+        "dps": 22.84,
+        "tdo": 293.5,
         "fast": "MUD_SHOT_FAST",
         "charged": "SANDSEAR_STORM",
         "form": "LANDORUS_THERIAN",
@@ -646,9 +647,9 @@
       {
         "species": "groudon",
         "dex": 383,
-        "rating": 39.72,
-        "dps": 19.64,
-        "tdo": 328.5,
+        "rating": 39.69,
+        "dps": 19.68,
+        "tdo": 325.3,
         "fast": "MUD_SHOT_FAST",
         "charged": "PRECIPICE_BLADES",
         "eliteMoves": [
@@ -658,18 +659,18 @@
       {
         "species": "garchomp",
         "dex": 445,
-        "rating": 36.69,
-        "dps": 18.17,
-        "tdo": 302.2,
+        "rating": 36.63,
+        "dps": 18.23,
+        "tdo": 297.1,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "EARTHQUAKE"
       },
       {
         "species": "ursaluna",
         "dex": 901,
-        "rating": 35.88,
-        "dps": 17.56,
-        "tdo": 305.7,
+        "rating": 35.86,
+        "dps": 17.6,
+        "tdo": 303.4,
         "fast": "SCRATCH_FAST",
         "charged": "HIGH_HORSEPOWER",
         "eliteMoves": [
@@ -679,27 +680,27 @@
       {
         "species": "excadrill",
         "dex": 530,
-        "rating": 35.64,
-        "dps": 19.26,
-        "tdo": 225.7,
+        "rating": 35.62,
+        "dps": 19.32,
+        "tdo": 223.2,
         "fast": "METAL_CLAW_FAST",
         "charged": "EARTHQUAKE"
       },
       {
         "species": "mamoswine",
         "dex": 473,
-        "rating": 34.34,
-        "dps": 18.05,
-        "tdo": 236.2,
+        "rating": 34.33,
+        "dps": 18.12,
+        "tdo": 233.3,
         "fast": "MUD_SLAP_FAST",
         "charged": "HIGH_HORSEPOWER"
       },
       {
         "species": "rhyperior",
         "dex": 464,
-        "rating": 33.87,
-        "dps": 16.61,
-        "tdo": 287.1,
+        "rating": 33.82,
+        "dps": 16.67,
+        "tdo": 282.3,
         "fast": "MUD_SLAP_FAST",
         "charged": "EARTHQUAKE"
       }
@@ -708,9 +709,9 @@
       {
         "species": "gigalith",
         "dex": 526,
-        "rating": 37.6,
-        "dps": 19.35,
-        "tdo": 276,
+        "rating": 37.55,
+        "dps": 19.42,
+        "tdo": 271.3,
         "fast": "LOCK_ON_FAST",
         "charged": "METEOR_BEAM",
         "eliteMoves": [
@@ -720,27 +721,27 @@
       {
         "species": "glimmora",
         "dex": 970,
-        "rating": 37.25,
-        "dps": 19.86,
-        "tdo": 245.7,
+        "rating": 37.24,
+        "dps": 19.95,
+        "tdo": 242.3,
         "fast": "ROCK_THROW_FAST",
         "charged": "METEOR_BEAM"
       },
       {
         "species": "tyrantrum",
         "dex": 697,
-        "rating": 35.68,
-        "dps": 18.62,
-        "tdo": 251.2,
+        "rating": 35.66,
+        "dps": 18.65,
+        "tdo": 249.2,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "METEOR_BEAM"
       },
       {
         "species": "rhyperior",
         "dex": 464,
-        "rating": 35.24,
-        "dps": 17.29,
-        "tdo": 298.7,
+        "rating": 35.2,
+        "dps": 17.35,
+        "tdo": 293.9,
         "fast": "MUD_SLAP_FAST",
         "charged": "ROCK_WRECKER",
         "eliteMoves": [
@@ -750,27 +751,27 @@
       {
         "species": "rampardos",
         "dex": 409,
-        "rating": 34.74,
-        "dps": 20.02,
-        "tdo": 181.3,
+        "rating": 34.75,
+        "dps": 20.12,
+        "tdo": 179,
         "fast": "SMACK_DOWN_FAST",
         "charged": "ROCK_SLIDE"
       },
       {
         "species": "nihilego",
         "dex": 793,
-        "rating": 32.5,
-        "dps": 15.91,
-        "tdo": 277.3,
+        "rating": 32.46,
+        "dps": 15.93,
+        "tdo": 274.7,
         "fast": "POISON_JAB_FAST",
         "charged": "ROCK_SLIDE"
       },
       {
         "species": "terrakion",
         "dex": 639,
-        "rating": 31.92,
-        "dps": 16.3,
-        "tdo": 239.8,
+        "rating": 31.86,
+        "dps": 16.35,
+        "tdo": 235.8,
         "fast": "DOUBLE_KICK_FAST",
         "charged": "ROCK_SLIDE"
       }
@@ -779,63 +780,63 @@
       {
         "species": "pheromosa",
         "dex": 795,
-        "rating": 36.4,
-        "dps": 23.19,
-        "tdo": 140.8,
+        "rating": 36.43,
+        "dps": 23.33,
+        "tdo": 138.8,
         "fast": "BUG_BITE_FAST",
         "charged": "BUG_BUZZ"
       },
       {
         "species": "volcarona",
         "dex": 637,
-        "rating": 32.48,
-        "dps": 16.84,
-        "tdo": 232.9,
+        "rating": 32.42,
+        "dps": 16.9,
+        "tdo": 229,
         "fast": "FIRE_SPIN_FAST",
         "charged": "BUG_BUZZ"
       },
       {
         "species": "heracross",
         "dex": 214,
-        "rating": 30.14,
-        "dps": 16.1,
-        "tdo": 197.4,
+        "rating": 30.1,
+        "dps": 16.16,
+        "tdo": 194.5,
         "fast": "FURY_CUTTER_FAST",
         "charged": "MEGAHORN"
       },
       {
         "species": "genesect",
         "dex": 649,
-        "rating": 30.06,
-        "dps": 15.98,
-        "tdo": 200.1,
+        "rating": 30.03,
+        "dps": 16.01,
+        "tdo": 198.3,
         "fast": "METAL_CLAW_FAST",
         "charged": "X_SCISSOR"
       },
       {
         "species": "vikavolt",
         "dex": 738,
-        "rating": 28.84,
-        "dps": 16.01,
-        "tdo": 168.7,
+        "rating": 28.82,
+        "dps": 16.06,
+        "tdo": 166.5,
         "fast": "BUG_BITE_FAST",
         "charged": "X_SCISSOR"
       },
       {
         "species": "escavalier",
         "dex": 589,
-        "rating": 28.76,
-        "dps": 15.46,
-        "tdo": 185.1,
+        "rating": 28.73,
+        "dps": 15.49,
+        "tdo": 183.6,
         "fast": "BUG_BITE_FAST",
         "charged": "MEGAHORN"
       },
       {
         "species": "kleavor",
         "dex": 900,
-        "rating": 28.31,
-        "dps": 15.57,
-        "tdo": 170,
+        "rating": 28.27,
+        "dps": 15.62,
+        "tdo": 167.5,
         "fast": "FURY_CUTTER_FAST",
         "charged": "X_SCISSOR"
       }
@@ -844,18 +845,18 @@
       {
         "species": "blacephalon",
         "dex": 806,
-        "rating": 39.26,
-        "dps": 23.3,
-        "tdo": 187.7,
+        "rating": 39.25,
+        "dps": 23.39,
+        "tdo": 185.4,
         "fast": "INCINERATE_FAST",
         "charged": "SHADOW_BALL"
       },
       {
         "species": "giratina",
         "dex": 487,
-        "rating": 39.06,
-        "dps": 18.65,
-        "tdo": 358.6,
+        "rating": 39.04,
+        "dps": 18.69,
+        "tdo": 355.7,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "SHADOW_FORCE",
         "form": "GIRATINA_ORIGIN",
@@ -866,45 +867,45 @@
       {
         "species": "lunala",
         "dex": 792,
-        "rating": 37.59,
-        "dps": 18.22,
-        "tdo": 329.9,
+        "rating": 37.57,
+        "dps": 18.26,
+        "tdo": 327.2,
         "fast": "CONFUSION_FAST",
         "charged": "SHADOW_BALL"
       },
       {
         "species": "dragapult",
         "dex": 887,
-        "rating": 37.02,
-        "dps": 19.6,
-        "tdo": 249.5,
+        "rating": 36.99,
+        "dps": 19.67,
+        "tdo": 245.9,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "SHADOW_BALL"
       },
       {
         "species": "hoopa",
         "dex": 720,
-        "rating": 34.9,
-        "dps": 18.73,
-        "tdo": 225.8,
+        "rating": 34.87,
+        "dps": 18.76,
+        "tdo": 223.9,
         "fast": "CONFUSION_FAST",
         "charged": "SHADOW_BALL"
       },
       {
         "species": "chandelure",
         "dex": 609,
-        "rating": 34.86,
-        "dps": 19.49,
-        "tdo": 199.5,
+        "rating": 34.83,
+        "dps": 19.56,
+        "tdo": 196.6,
         "fast": "FIRE_SPIN_FAST",
         "charged": "SHADOW_BALL"
       },
       {
         "species": "aegislash",
         "dex": 681,
-        "rating": 34.65,
-        "dps": 22.15,
-        "tdo": 132.7,
+        "rating": 34.7,
+        "dps": 22.27,
+        "tdo": 131.2,
         "fast": "PSYCHO_CUT_FAST",
         "charged": "SHADOW_BALL",
         "form": "AEGISLASH_BLADE"
@@ -915,8 +916,8 @@
         "species": "tinkaton",
         "dex": 959,
         "rating": 41.93,
-        "dps": 21.63,
-        "tdo": 305.3,
+        "dps": 21.74,
+        "tdo": 300.6,
         "fast": "FAIRY_WIND_FAST",
         "charged": "GIGATON_HAMMER",
         "eliteMoves": [
@@ -926,9 +927,9 @@
       {
         "species": "metagross",
         "dex": 376,
-        "rating": 39.08,
-        "dps": 19.64,
-        "tdo": 307.6,
+        "rating": 39.04,
+        "dps": 19.68,
+        "tdo": 304.6,
         "fast": "FURY_CUTTER_FAST",
         "charged": "METEOR_MASH",
         "eliteMoves": [
@@ -938,9 +939,9 @@
       {
         "species": "lucario",
         "dex": 448,
-        "rating": 35.66,
-        "dps": 20.37,
-        "tdo": 191.4,
+        "rating": 35.64,
+        "dps": 20.44,
+        "tdo": 189.1,
         "fast": "FORCE_PALM_FAST",
         "charged": "METEOR_MASH",
         "eliteMoves": [
@@ -950,9 +951,9 @@
       {
         "species": "melmetal",
         "dex": 809,
-        "rating": 35.46,
-        "dps": 17.19,
-        "tdo": 311.2,
+        "rating": 35.42,
+        "dps": 17.26,
+        "tdo": 306.2,
         "fast": "THUNDER_SHOCK_FAST",
         "charged": "DOUBLE_IRON_BASH",
         "eliteMoves": [
@@ -962,18 +963,18 @@
       {
         "species": "jirachi",
         "dex": 385,
-        "rating": 34.2,
-        "dps": 17,
-        "tdo": 278.6,
+        "rating": 34.18,
+        "dps": 17.03,
+        "tdo": 276.2,
         "fast": "CONFUSION_FAST",
         "charged": "DOOM_DESIRE"
       },
       {
         "species": "necrozma",
         "dex": 800,
-        "rating": 31.78,
-        "dps": 15.9,
-        "tdo": 253.7,
+        "rating": 31.73,
+        "dps": 15.92,
+        "tdo": 251.1,
         "fast": "METAL_CLAW_FAST",
         "charged": "IRON_HEAD",
         "form": "NECROZMA_DUSK_MANE"
@@ -981,9 +982,9 @@
       {
         "species": "dialga",
         "dex": 483,
-        "rating": 31.65,
-        "dps": 16.08,
-        "tdo": 241.3,
+        "rating": 31.61,
+        "dps": 16.1,
+        "tdo": 239,
         "fast": "METAL_CLAW_FAST",
         "charged": "IRON_HEAD"
       }
@@ -992,9 +993,9 @@
       {
         "species": "blacephalon",
         "dex": 806,
-        "rating": 47.5,
-        "dps": 28.19,
-        "tdo": 227.1,
+        "rating": 47.52,
+        "dps": 28.32,
+        "tdo": 224.5,
         "fast": "INCINERATE_FAST",
         "charged": "MIND_BLOWN",
         "eliteMoves": [
@@ -1004,9 +1005,9 @@
       {
         "species": "reshiram",
         "dex": 643,
-        "rating": 43.07,
-        "dps": 21.89,
-        "tdo": 328.4,
+        "rating": 43.05,
+        "dps": 21.93,
+        "tdo": 325.5,
         "fast": "FIRE_FANG_FAST",
         "charged": "FUSION_FLARE",
         "eliteMoves": [
@@ -1016,36 +1017,27 @@
       {
         "species": "cinderace",
         "dex": 815,
-        "rating": 37.61,
-        "dps": 20.38,
-        "tdo": 236.5,
+        "rating": 37.6,
+        "dps": 20.46,
+        "tdo": 233.3,
         "fast": "FIRE_SPIN_FAST",
         "charged": "PYROBALL"
       },
       {
         "species": "darmanitan",
         "dex": 555,
-        "rating": 37.38,
-        "dps": 20.92,
-        "tdo": 213.2,
+        "rating": 37.4,
+        "dps": 21.03,
+        "tdo": 210.3,
         "fast": "FIRE_FANG_FAST",
-        "charged": "OVERHEAT"
-      },
-      {
-        "species": "volcarona",
-        "dex": 637,
-        "rating": 36.38,
-        "dps": 18.87,
-        "tdo": 260.9,
-        "fast": "FIRE_SPIN_FAST",
         "charged": "OVERHEAT"
       },
       {
         "species": "emboar",
         "dex": 500,
-        "rating": 36.34,
-        "dps": 19.68,
-        "tdo": 228.9,
+        "rating": 36.35,
+        "dps": 19.75,
+        "tdo": 226.6,
         "fast": "LOW_KICK_FAST",
         "charged": "BLAST_BURN",
         "eliteMoves": [
@@ -1053,11 +1045,20 @@
         ]
       },
       {
+        "species": "volcarona",
+        "dex": 637,
+        "rating": 36.34,
+        "dps": 18.94,
+        "tdo": 256.6,
+        "fast": "FIRE_SPIN_FAST",
+        "charged": "OVERHEAT"
+      },
+      {
         "species": "victini",
         "dex": 494,
-        "rating": 36.2,
-        "dps": 17.99,
-        "tdo": 294.9,
+        "rating": 36.18,
+        "dps": 18.03,
+        "tdo": 292.4,
         "fast": "QUICK_ATTACK_FAST",
         "charged": "V_CREATE"
       }
@@ -1066,9 +1067,9 @@
       {
         "species": "palkia",
         "dex": 484,
-        "rating": 37.48,
-        "dps": 18.93,
-        "tdo": 291.1,
+        "rating": 37.44,
+        "dps": 18.96,
+        "tdo": 288.2,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "HYDRO_PUMP",
         "form": "PALKIA_ORIGIN"
@@ -1076,9 +1077,9 @@
       {
         "species": "kyogre",
         "dex": 382,
-        "rating": 37.38,
-        "dps": 18.48,
-        "tdo": 309.1,
+        "rating": 37.35,
+        "dps": 18.53,
+        "tdo": 306.1,
         "fast": "WATERFALL_FAST",
         "charged": "ORIGIN_PULSE",
         "eliteMoves": [
@@ -1088,9 +1089,9 @@
       {
         "species": "inteleon",
         "dex": 818,
-        "rating": 36.75,
-        "dps": 21.03,
-        "tdo": 196.1,
+        "rating": 36.76,
+        "dps": 21.12,
+        "tdo": 193.9,
         "fast": "POUND_FAST",
         "charged": "HYDRO_CANNON",
         "eliteMoves": [
@@ -1101,8 +1102,8 @@
         "species": "quaquaval",
         "dex": 914,
         "rating": 35.22,
-        "dps": 19.18,
-        "tdo": 218.1,
+        "dps": 19.26,
+        "tdo": 215.4,
         "fast": "WATER_GUN_FAST",
         "charged": "HYDRO_CANNON",
         "eliteMoves": [
@@ -1112,9 +1113,9 @@
       {
         "species": "primarina",
         "dex": 730,
-        "rating": 34.22,
-        "dps": 17.86,
-        "tdo": 240.6,
+        "rating": 34.21,
+        "dps": 17.9,
+        "tdo": 238.7,
         "fast": "CHARM_FAST",
         "charged": "HYDRO_CANNON",
         "eliteMoves": [
@@ -1124,9 +1125,9 @@
       {
         "species": "samurott",
         "dex": 503,
-        "rating": 34.21,
-        "dps": 18.3,
-        "tdo": 223.5,
+        "rating": 34.19,
+        "dps": 18.36,
+        "tdo": 220.7,
         "fast": "FURY_CUTTER_FAST",
         "charged": "HYDRO_CANNON",
         "eliteMoves": [
@@ -1137,8 +1138,8 @@
         "species": "greninja",
         "dex": 658,
         "rating": 33.21,
-        "dps": 18.72,
-        "tdo": 185.4,
+        "dps": 18.8,
+        "tdo": 183.2,
         "fast": "WATER_SHURIKEN_FAST",
         "charged": "HYDRO_CANNON",
         "eliteMoves": [
@@ -1150,18 +1151,18 @@
       {
         "species": "kartana",
         "dex": 798,
-        "rating": 37.64,
-        "dps": 21.59,
-        "tdo": 199.6,
+        "rating": 37.6,
+        "dps": 21.66,
+        "tdo": 196.5,
         "fast": "FURY_CUTTER_FAST",
         "charged": "LEAF_BLADE"
       },
       {
         "species": "shaymin",
         "dex": 492,
-        "rating": 36.97,
-        "dps": 19.23,
-        "tdo": 262.7,
+        "rating": 36.94,
+        "dps": 19.3,
+        "tdo": 259,
         "fast": "MAGICAL_LEAF_FAST",
         "charged": "GRASS_KNOT",
         "form": "SHAYMIN_SKY"
@@ -1169,18 +1170,18 @@
       {
         "species": "zarude",
         "dex": 893,
-        "rating": 36.09,
-        "dps": 17.75,
-        "tdo": 303.4,
+        "rating": 36.05,
+        "dps": 17.78,
+        "tdo": 300.6,
         "fast": "VINE_WHIP_FAST",
         "charged": "POWER_WHIP"
       },
       {
         "species": "rillaboom",
         "dex": 812,
-        "rating": 35.73,
-        "dps": 18.54,
-        "tdo": 255.6,
+        "rating": 35.74,
+        "dps": 18.63,
+        "tdo": 252.3,
         "fast": "RAZOR_LEAF_FAST",
         "charged": "FRENZY_PLANT",
         "eliteMoves": [
@@ -1190,9 +1191,9 @@
       {
         "species": "sceptile",
         "dex": 254,
-        "rating": 33.37,
-        "dps": 18.44,
-        "tdo": 197.7,
+        "rating": 33.36,
+        "dps": 18.48,
+        "tdo": 196.3,
         "fast": "FURY_CUTTER_FAST",
         "charged": "FRENZY_PLANT",
         "eliteMoves": [
@@ -1202,9 +1203,9 @@
       {
         "species": "meowscarada",
         "dex": 908,
-        "rating": 33.06,
-        "dps": 18.46,
-        "tdo": 190.1,
+        "rating": 33.08,
+        "dps": 18.54,
+        "tdo": 187.9,
         "fast": "LEAFAGE_FAST",
         "charged": "FRENZY_PLANT",
         "eliteMoves": [
@@ -1214,9 +1215,9 @@
       {
         "species": "exeggutor",
         "dex": 103,
-        "rating": 32.91,
-        "dps": 17.67,
-        "tdo": 212.4,
+        "rating": 32.89,
+        "dps": 17.74,
+        "tdo": 209.7,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "SOLAR_BEAM",
         "form": "EXEGGUTOR_ALOLA"
@@ -1226,9 +1227,9 @@
       {
         "species": "regieleki",
         "dex": 894,
-        "rating": 49.16,
-        "dps": 28.21,
-        "tdo": 260.1,
+        "rating": 49.18,
+        "dps": 28.37,
+        "tdo": 256.1,
         "fast": "LOCK_ON_FAST",
         "charged": "THUNDER_CAGE",
         "eliteMoves": [
@@ -1238,9 +1239,9 @@
       {
         "species": "thundurus",
         "dex": 642,
-        "rating": 43.39,
-        "dps": 23.63,
-        "tdo": 268.5,
+        "rating": 43.38,
+        "dps": 23.73,
+        "tdo": 265,
         "fast": "VOLT_SWITCH_FAST",
         "charged": "WILDBOLT_STORM",
         "form": "THUNDURUS_THERIAN",
@@ -1251,18 +1252,18 @@
       {
         "species": "zeraora",
         "dex": 807,
-        "rating": 41.58,
-        "dps": 21.91,
-        "tdo": 284.2,
+        "rating": 41.57,
+        "dps": 22,
+        "tdo": 280.2,
         "fast": "VOLT_SWITCH_FAST",
         "charged": "PLASMA_FISTS"
       },
       {
         "species": "zekrom",
         "dex": 644,
-        "rating": 41.29,
-        "dps": 20.98,
-        "tdo": 314.7,
+        "rating": 41.27,
+        "dps": 21.03,
+        "tdo": 312.1,
         "fast": "CHARGE_BEAM_FAST",
         "charged": "FUSION_BOLT",
         "eliteMoves": [
@@ -1272,27 +1273,27 @@
       {
         "species": "xurkitree",
         "dex": 796,
-        "rating": 38.13,
-        "dps": 21.16,
-        "tdo": 223.2,
+        "rating": 38.11,
+        "dps": 21.23,
+        "tdo": 220.5,
         "fast": "THUNDER_SHOCK_FAST",
         "charged": "DISCHARGE"
       },
       {
         "species": "raikou",
         "dex": 243,
-        "rating": 33.33,
-        "dps": 17.07,
-        "tdo": 248.3,
+        "rating": 33.31,
+        "dps": 17.1,
+        "tdo": 246.3,
         "fast": "THUNDER_SHOCK_FAST",
         "charged": "WILD_CHARGE"
       },
       {
         "species": "electivire",
         "dex": 466,
-        "rating": 32.98,
-        "dps": 18.09,
-        "tdo": 199.6,
+        "rating": 32.96,
+        "dps": 18.17,
+        "tdo": 196.9,
         "fast": "THUNDER_SHOCK_FAST",
         "charged": "WILD_CHARGE"
       }
@@ -1301,18 +1302,18 @@
       {
         "species": "deoxys",
         "dex": 386,
-        "rating": 49.85,
+        "rating": 49.69,
         "dps": 31.5,
-        "tdo": 197.6,
+        "tdo": 195.1,
         "fast": "ZEN_HEADBUTT_FAST",
         "charged": "PSYCHO_BOOST"
       },
       {
         "species": "mewtwo",
         "dex": 150,
-        "rating": 43.8,
-        "dps": 22.74,
-        "tdo": 312.8,
+        "rating": 43.76,
+        "dps": 22.83,
+        "tdo": 308.1,
         "fast": "PSYCHO_CUT_FAST",
         "charged": "PSYSTRIKE",
         "eliteMoves": [
@@ -1322,9 +1323,9 @@
       {
         "species": "hoopa",
         "dex": 720,
-        "rating": 39.26,
-        "dps": 21.01,
-        "tdo": 255.9,
+        "rating": 39.23,
+        "dps": 21.05,
+        "tdo": 253.8,
         "fast": "CONFUSION_FAST",
         "charged": "PSYCHIC",
         "form": "HOOPA_UNBOUND"
@@ -1332,9 +1333,9 @@
       {
         "species": "necrozma",
         "dex": 800,
-        "rating": 35.99,
-        "dps": 18.01,
-        "tdo": 287.3,
+        "rating": 35.94,
+        "dps": 18.04,
+        "tdo": 284.4,
         "fast": "PSYCHO_CUT_FAST",
         "charged": "FUTURESIGHT",
         "form": "NECROZMA_DAWN_WINGS"
@@ -1342,27 +1343,27 @@
       {
         "species": "lunala",
         "dex": 792,
-        "rating": 35.96,
-        "dps": 17.43,
-        "tdo": 315.6,
+        "rating": 35.94,
+        "dps": 17.47,
+        "tdo": 313,
         "fast": "CONFUSION_FAST",
         "charged": "PSYCHIC"
       },
       {
         "species": "latios",
         "dex": 381,
-        "rating": 34.87,
-        "dps": 17.96,
-        "tdo": 255.1,
+        "rating": 34.82,
+        "dps": 18.03,
+        "tdo": 250.7,
         "fast": "DRAGON_BREATH_FAST",
         "charged": "PSYCHIC"
       },
       {
         "species": "metagross",
         "dex": 376,
-        "rating": 34.28,
-        "dps": 17.23,
-        "tdo": 269.9,
+        "rating": 34.25,
+        "dps": 17.27,
+        "tdo": 267.2,
         "fast": "FURY_CUTTER_FAST",
         "charged": "PSYCHIC"
       }
@@ -1371,9 +1372,9 @@
       {
         "species": "kyurem",
         "dex": 646,
-        "rating": 43.36,
-        "dps": 21.8,
-        "tdo": 341.4,
+        "rating": 43.31,
+        "dps": 21.87,
+        "tdo": 336.2,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "BLIZZARD",
         "form": "KYUREM_BLACK"
@@ -1381,9 +1382,9 @@
       {
         "species": "darmanitan",
         "dex": 555,
-        "rating": 34.8,
-        "dps": 19.48,
-        "tdo": 198.5,
+        "rating": 34.83,
+        "dps": 19.59,
+        "tdo": 195.8,
         "fast": "TACKLE_FAST",
         "charged": "AVALANCHE",
         "form": "DARMANITAN_GALARIAN_STANDARD"
@@ -1391,45 +1392,45 @@
       {
         "species": "baxcalibur",
         "dex": 998,
-        "rating": 34.53,
-        "dps": 17.85,
-        "tdo": 250,
+        "rating": 34.51,
+        "dps": 17.92,
+        "tdo": 246.5,
         "fast": "DRAGON_BREATH_FAST",
         "charged": "AVALANCHE"
       },
       {
         "species": "mamoswine",
         "dex": 473,
-        "rating": 33.73,
-        "dps": 17.74,
-        "tdo": 232,
+        "rating": 33.72,
+        "dps": 17.8,
+        "tdo": 229.2,
         "fast": "MUD_SLAP_FAST",
         "charged": "AVALANCHE"
       },
       {
         "species": "weavile",
         "dex": 461,
-        "rating": 31.48,
-        "dps": 17.36,
-        "tdo": 187.8,
+        "rating": 31.44,
+        "dps": 17.42,
+        "tdo": 185,
         "fast": "SNARL_FAST",
         "charged": "AVALANCHE"
       },
       {
         "species": "cetitan",
         "dex": 975,
-        "rating": 30.46,
-        "dps": 15.34,
-        "tdo": 238.6,
+        "rating": 30.48,
+        "dps": 15.42,
+        "tdo": 235.2,
         "fast": "POWDER_SNOW_FAST",
         "charged": "AVALANCHE"
       },
       {
         "species": "glaceon",
         "dex": 471,
-        "rating": 29.36,
-        "dps": 15.77,
-        "tdo": 189.4,
+        "rating": 29.33,
+        "dps": 15.84,
+        "tdo": 186.3,
         "fast": "FROST_BREATH_FAST",
         "charged": "AVALANCHE"
       }
@@ -1451,9 +1452,9 @@
       {
         "species": "regidrago",
         "dex": 895,
-        "rating": 45.81,
-        "dps": 23.3,
-        "tdo": 348.2,
+        "rating": 45.91,
+        "dps": 23.45,
+        "tdo": 344.6,
         "fast": "DRAGON_BREATH_FAST",
         "charged": "DRAGON_ENERGY",
         "eliteMoves": [
@@ -1465,8 +1466,8 @@
         "species": "baxcalibur",
         "dex": 998,
         "rating": 44.21,
-        "dps": 22.85,
-        "tdo": 320,
+        "dps": 22.96,
+        "tdo": 315.8,
         "fast": "ICE_FANG_FAST",
         "charged": "GLAIVE_RUSH",
         "eliteMoves": [
@@ -1476,9 +1477,9 @@
       {
         "species": "kyurem",
         "dex": 646,
-        "rating": 41.39,
-        "dps": 20.8,
-        "tdo": 325.8,
+        "rating": 41.32,
+        "dps": 20.87,
+        "tdo": 320.8,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "OUTRAGE",
         "form": "KYUREM_BLACK"
@@ -1486,9 +1487,9 @@
       {
         "species": "rayquaza",
         "dex": 384,
-        "rating": 40.1,
-        "dps": 21.02,
-        "tdo": 278.5,
+        "rating": 40.07,
+        "dps": 21.1,
+        "tdo": 274.5,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "BREAKING_SWIPE",
         "eliteMoves": [
@@ -1498,9 +1499,9 @@
       {
         "species": "palkia",
         "dex": 484,
-        "rating": 39.94,
-        "dps": 20.17,
-        "tdo": 310.2,
+        "rating": 39.9,
+        "dps": 20.21,
+        "tdo": 307.1,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "DRACO_METEOR",
         "form": "PALKIA_ORIGIN"
@@ -1508,38 +1509,50 @@
       {
         "species": "reshiram",
         "dex": 643,
-        "rating": 39,
-        "dps": 19.81,
-        "tdo": 297.3,
+        "rating": 38.96,
+        "dps": 19.85,
+        "tdo": 294.7,
         "fast": "FIRE_FANG_FAST",
         "charged": "DRACO_METEOR"
       }
     ],
     "dark": [
       {
+        "species": "kingambit",
+        "dex": 983,
+        "rating": 37.25,
+        "dps": 18.66,
+        "tdo": 296.3,
+        "fast": "METAL_CLAW_FAST",
+        "charged": "KOWTOW_CLEAVE",
+        "eliteMoves": [
+          "kowtow cleave"
+        ]
+      },
+      {
         "species": "darkrai",
         "dex": 491,
-        "rating": 35.57,
-        "dps": 18.98,
-        "tdo": 234.3,
+        "rating": 35.54,
+        "dps": 19.01,
+        "tdo": 232.3,
         "fast": "SUCKER_PUNCH_FAST",
         "charged": "FOUL_PLAY"
       },
       {
         "species": "tyranitar",
         "dex": 248,
-        "rating": 35.38,
-        "dps": 17.59,
-        "tdo": 288.2,
+        "rating": 35.33,
+        "dps": 17.65,
+        "tdo": 283.3,
         "fast": "BITE_FAST",
         "charged": "BRUTAL_SWING"
       },
       {
         "species": "hydreigon",
         "dex": 635,
-        "rating": 35.28,
-        "dps": 18.08,
-        "tdo": 262.1,
+        "rating": 35.26,
+        "dps": 18.11,
+        "tdo": 260,
         "fast": "BITE_FAST",
         "charged": "BRUTAL_SWING",
         "eliteMoves": [
@@ -1549,28 +1562,19 @@
       {
         "species": "hoopa",
         "dex": 720,
-        "rating": 34.46,
-        "dps": 18.45,
-        "tdo": 224.7,
+        "rating": 34.42,
+        "dps": 18.47,
+        "tdo": 222.7,
         "fast": "CONFUSION_FAST",
         "charged": "DARK_PULSE",
         "form": "HOOPA_UNBOUND"
       },
       {
-        "species": "kingambit",
-        "dex": 983,
-        "rating": 32.77,
-        "dps": 16.33,
-        "tdo": 264.8,
-        "fast": "METAL_CLAW_FAST",
-        "charged": "FOUL_PLAY"
-      },
-      {
         "species": "absol",
         "dex": 359,
         "rating": 32.03,
-        "dps": 19.35,
-        "tdo": 145.4,
+        "dps": 19.44,
+        "tdo": 143.2,
         "fast": "SNARL_FAST",
         "charged": "BRUTAL_SWING",
         "eliteMoves": [
@@ -1580,9 +1584,9 @@
       {
         "species": "urshifu",
         "dex": 892,
-        "rating": 32.03,
-        "dps": 16.51,
-        "tdo": 233.9,
+        "rating": 31.98,
+        "dps": 16.56,
+        "tdo": 230.3,
         "fast": "COUNTER_FAST",
         "charged": "PAYBACK",
         "form": "URSHIFU_SINGLE_STRIKE"
@@ -1592,9 +1596,9 @@
       {
         "species": "zacian",
         "dex": 888,
-        "rating": 42.15,
-        "dps": 21.03,
-        "tdo": 339.5,
+        "rating": 42.1,
+        "dps": 21.07,
+        "tdo": 336,
         "fast": "METAL_CLAW_FAST",
         "charged": "PLAY_ROUGH",
         "form": "ZACIAN_CROWNED_SWORD"
@@ -1602,9 +1606,9 @@
       {
         "species": "tapu lele",
         "dex": 786,
-        "rating": 37.72,
-        "dps": 19.96,
-        "tdo": 254.5,
+        "rating": 37.68,
+        "dps": 20.05,
+        "tdo": 250.2,
         "fast": "CONFUSION_FAST",
         "charged": "NATURES_MADNESS",
         "eliteMoves": [
@@ -1614,9 +1618,9 @@
       {
         "species": "tapu koko",
         "dex": 785,
-        "rating": 36.24,
-        "dps": 19.84,
-        "tdo": 220.8,
+        "rating": 36.23,
+        "dps": 19.89,
+        "tdo": 219.2,
         "fast": "VOLT_SWITCH_FAST",
         "charged": "NATURES_MADNESS",
         "eliteMoves": [
@@ -1626,9 +1630,9 @@
       {
         "species": "tapu bulu",
         "dex": 787,
-        "rating": 34.65,
-        "dps": 18.29,
-        "tdo": 235.7,
+        "rating": 34.64,
+        "dps": 18.33,
+        "tdo": 233.7,
         "fast": "BULLET_SEED_FAST",
         "charged": "NATURES_MADNESS",
         "eliteMoves": [
@@ -1638,18 +1642,18 @@
       {
         "species": "enamorus",
         "dex": 905,
-        "rating": 34.35,
-        "dps": 18.88,
-        "tdo": 206.9,
+        "rating": 34.32,
+        "dps": 18.95,
+        "tdo": 204,
         "fast": "FAIRY_WIND_FAST",
         "charged": "DAZZLING_GLEAM"
       },
       {
         "species": "xerneas",
         "dex": 716,
-        "rating": 32.32,
-        "dps": 15.97,
-        "tdo": 268,
+        "rating": 32.26,
+        "dps": 16.02,
+        "tdo": 263.5,
         "fast": "GEOMANCY_FAST",
         "charged": "MOONBLAST",
         "eliteMoves": [
@@ -1659,9 +1663,9 @@
       {
         "species": "grimmsnarl",
         "dex": 861,
-        "rating": 29.59,
-        "dps": 16.26,
-        "tdo": 178.5,
+        "rating": 29.57,
+        "dps": 16.33,
+        "tdo": 175.4,
         "fast": "SUCKER_PUNCH_FAST",
         "charged": "PLAY_ROUGH"
       }
@@ -1672,9 +1676,9 @@
       {
         "species": "regigigas",
         "dex": 486,
-        "rating": 65.16,
-        "dps": 33.8,
-        "tdo": 467,
+        "rating": 65.24,
+        "dps": 33.99,
+        "tdo": 461.1,
         "fast": "ZEN_HEADBUTT_FAST",
         "charged": "CRUSH_GRIP",
         "eliteMoves": [
@@ -1684,9 +1688,9 @@
       {
         "species": "porygon-z",
         "dex": 474,
-        "rating": 40.51,
-        "dps": 23.34,
-        "tdo": 211.8,
+        "rating": 40.52,
+        "dps": 23.42,
+        "tdo": 209.8,
         "fast": "LOCK_ON_FAST",
         "charged": "HYPER_BEAM"
       },
@@ -1694,35 +1698,35 @@
         "species": "ursaring",
         "dex": 217,
         "rating": 37.32,
-        "dps": 21.39,
-        "tdo": 198.2,
+        "dps": 21.46,
+        "tdo": 196.3,
         "fast": "METAL_CLAW_FAST",
         "charged": "HYPER_BEAM"
       },
       {
         "species": "slaking",
         "dex": 289,
-        "rating": 36.96,
-        "dps": 19.1,
-        "tdo": 267.9,
+        "rating": 37.09,
+        "dps": 19.23,
+        "tdo": 265.8,
         "fast": "YAWN_FAST",
         "charged": "HYPER_BEAM"
       },
       {
         "species": "unfezant",
         "dex": 521,
-        "rating": 34.52,
-        "dps": 20.14,
-        "tdo": 173.9,
+        "rating": 34.53,
+        "dps": 20.21,
+        "tdo": 172.3,
         "fast": "AIR_SLASH_FAST",
         "charged": "HYPER_BEAM"
       },
       {
         "species": "exploud",
         "dex": 295,
-        "rating": 33.76,
-        "dps": 19.12,
-        "tdo": 185.8,
+        "rating": 33.81,
+        "dps": 19.24,
+        "tdo": 183.5,
         "fast": "BITE_FAST",
         "charged": "BOOMBURST"
       },
@@ -1730,8 +1734,8 @@
         "species": "snorlax",
         "dex": 143,
         "rating": 33.64,
-        "dps": 16.75,
-        "tdo": 272.7,
+        "dps": 16.81,
+        "tdo": 269.7,
         "fast": "PSYWAVE_FAST",
         "charged": "HYPER_BEAM"
       }
@@ -1740,54 +1744,54 @@
       {
         "species": "blaziken",
         "dex": 257,
-        "rating": 46.71,
-        "dps": 27.38,
-        "tdo": 231.9,
+        "rating": 46.74,
+        "dps": 27.49,
+        "tdo": 229.8,
         "fast": "COUNTER_FAST",
         "charged": "AURA_SPHERE"
       },
       {
         "species": "conkeldurr",
         "dex": 534,
-        "rating": 41.24,
-        "dps": 22.52,
-        "tdo": 253.4,
+        "rating": 41.22,
+        "dps": 22.58,
+        "tdo": 250.6,
         "fast": "FORCE_PALM_FAST",
         "charged": "FOCUS_BLAST"
       },
       {
         "species": "gallade",
         "dex": 475,
-        "rating": 40.79,
-        "dps": 22.77,
-        "tdo": 234.5,
+        "rating": 40.77,
+        "dps": 22.86,
+        "tdo": 231.3,
         "fast": "PSYCHO_CUT_FAST",
         "charged": "SACRED_SWORD"
       },
       {
         "species": "emboar",
         "dex": 500,
-        "rating": 38.51,
-        "dps": 21.83,
-        "tdo": 211.6,
+        "rating": 38.53,
+        "dps": 21.93,
+        "tdo": 208.9,
         "fast": "LOW_KICK_FAST",
         "charged": "FOCUS_BLAST"
       },
       {
         "species": "hariyama",
         "dex": 297,
-        "rating": 37.84,
-        "dps": 20.96,
-        "tdo": 222.5,
+        "rating": 37.85,
+        "dps": 21.05,
+        "tdo": 219.9,
         "fast": "FORCE_PALM_FAST",
         "charged": "DYNAMIC_PUNCH"
       },
       {
         "species": "machamp",
         "dex": 68,
-        "rating": 37.82,
-        "dps": 21.17,
-        "tdo": 215.4,
+        "rating": 37.81,
+        "dps": 21.24,
+        "tdo": 213.1,
         "fast": "KARATE_CHOP_FAST",
         "charged": "DYNAMIC_PUNCH",
         "eliteMoves": [
@@ -1797,9 +1801,9 @@
       {
         "species": "zapdos",
         "dex": 145,
-        "rating": 37.36,
-        "dps": 20.22,
-        "tdo": 235.6,
+        "rating": 37.32,
+        "dps": 20.28,
+        "tdo": 232.5,
         "fast": "COUNTER_FAST",
         "charged": "CLOSE_COMBAT",
         "form": "ZAPDOS_GALARIAN"
@@ -1809,18 +1813,18 @@
       {
         "species": "salamence",
         "dex": 373,
-        "rating": 51.09,
-        "dps": 28.12,
-        "tdo": 306.4,
+        "rating": 51.1,
+        "dps": 28.23,
+        "tdo": 303.1,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "FLY"
       },
       {
         "species": "toucannon",
         "dex": 733,
-        "rating": 47.4,
-        "dps": 27.65,
-        "tdo": 238.8,
+        "rating": 47.46,
+        "dps": 27.78,
+        "tdo": 236.7,
         "fast": "BULLET_SEED_FAST",
         "charged": "BEAK_BLAST",
         "eliteMoves": [
@@ -1830,9 +1834,9 @@
       {
         "species": "zapdos",
         "dex": 145,
-        "rating": 46.39,
-        "dps": 25.11,
-        "tdo": 292.6,
+        "rating": 46.38,
+        "dps": 25.21,
+        "tdo": 288.9,
         "fast": "COUNTER_FAST",
         "charged": "FLY",
         "form": "ZAPDOS_GALARIAN"
@@ -1840,27 +1844,27 @@
       {
         "species": "honchkrow",
         "dex": 430,
-        "rating": 46.17,
-        "dps": 27.98,
-        "tdo": 207.5,
+        "rating": 46.23,
+        "dps": 28.15,
+        "tdo": 204.8,
         "fast": "SNARL_FAST",
         "charged": "BRAVE_BIRD"
       },
       {
         "species": "moltres",
         "dex": 146,
-        "rating": 45.93,
-        "dps": 25.01,
-        "tdo": 284.4,
+        "rating": 45.92,
+        "dps": 25.11,
+        "tdo": 280.9,
         "fast": "FIRE_SPIN_FAST",
         "charged": "FLY"
       },
       {
         "species": "articuno",
         "dex": 144,
-        "rating": 45.93,
-        "dps": 24.41,
-        "tdo": 306,
+        "rating": 45.91,
+        "dps": 24.5,
+        "tdo": 301.8,
         "fast": "PSYCHO_CUT_FAST",
         "charged": "FLY",
         "form": "ARTICUNO_GALARIAN"
@@ -1868,9 +1872,9 @@
       {
         "species": "staraptor",
         "dex": 398,
-        "rating": 43.6,
-        "dps": 25.33,
-        "tdo": 222.4,
+        "rating": 43.63,
+        "dps": 25.47,
+        "tdo": 219.4,
         "fast": "QUICK_ATTACK_FAST",
         "charged": "FLY"
       }
@@ -1880,8 +1884,8 @@
         "species": "gengar",
         "dex": 94,
         "rating": 38.63,
-        "dps": 23.55,
-        "tdo": 170.5,
+        "dps": 23.67,
+        "tdo": 168,
         "fast": "LICK_FAST",
         "charged": "SLUDGE_BOMB",
         "eliteMoves": [
@@ -1891,18 +1895,18 @@
       {
         "species": "overqwil",
         "dex": 904,
-        "rating": 34.86,
-        "dps": 19.54,
-        "tdo": 198,
+        "rating": 34.85,
+        "dps": 19.61,
+        "tdo": 195.8,
         "fast": "POISON_JAB_FAST",
         "charged": "SLUDGE_BOMB"
       },
       {
         "species": "toxicroak",
         "dex": 454,
-        "rating": 33.39,
-        "dps": 19.81,
-        "tdo": 159.9,
+        "rating": 33.4,
+        "dps": 19.87,
+        "tdo": 158.5,
         "fast": "POISON_JAB_FAST",
         "charged": "SLUDGE_BOMB"
       },
@@ -1910,8 +1914,8 @@
         "species": "victreebel",
         "dex": 71,
         "rating": 32.7,
-        "dps": 19.43,
-        "tdo": 155.9,
+        "dps": 19.52,
+        "tdo": 153.8,
         "fast": "MAGICAL_LEAF_FAST",
         "charged": "SLUDGE_BOMB",
         "eliteMoves": [
@@ -1921,18 +1925,18 @@
       {
         "species": "venusaur",
         "dex": 3,
-        "rating": 32.51,
-        "dps": 17.94,
-        "tdo": 193.5,
+        "rating": 32.48,
+        "dps": 17.99,
+        "tdo": 190.9,
         "fast": "VINE_WHIP_FAST",
         "charged": "SLUDGE_BOMB"
       },
       {
         "species": "muk",
         "dex": 89,
-        "rating": 32.47,
-        "dps": 17.31,
-        "tdo": 214.2,
+        "rating": 32.44,
+        "dps": 17.4,
+        "tdo": 210.2,
         "fast": "SNARL_FAST",
         "charged": "GUNK_SHOT",
         "form": "MUK_ALOLA"
@@ -1941,8 +1945,8 @@
         "species": "vileplume",
         "dex": 45,
         "rating": 31.29,
-        "dps": 17.99,
-        "tdo": 164.7,
+        "dps": 18.06,
+        "tdo": 162.8,
         "fast": "RAZOR_LEAF_FAST",
         "charged": "SLUDGE_BOMB"
       }
@@ -1951,9 +1955,9 @@
       {
         "species": "landorus",
         "dex": 645,
-        "rating": 49.92,
-        "dps": 27.32,
-        "tdo": 304.6,
+        "rating": 49.94,
+        "dps": 27.44,
+        "tdo": 301.1,
         "fast": "EXTRASENSORY_FAST",
         "charged": "SANDSEAR_STORM",
         "form": "LANDORUS_THERIAN",
@@ -1964,9 +1968,9 @@
       {
         "species": "groudon",
         "dex": 383,
-        "rating": 44.69,
-        "dps": 23.06,
-        "tdo": 325,
+        "rating": 44.67,
+        "dps": 23.12,
+        "tdo": 322.5,
         "fast": "MUD_SHOT_FAST",
         "charged": "PRECIPICE_BLADES",
         "eliteMoves": [
@@ -1976,9 +1980,9 @@
       {
         "species": "garchomp",
         "dex": 445,
-        "rating": 43.25,
-        "dps": 22.59,
-        "tdo": 303.4,
+        "rating": 43.22,
+        "dps": 22.67,
+        "tdo": 299.4,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "EARTHQUAKE"
       },
@@ -1986,17 +1990,17 @@
         "species": "excadrill",
         "dex": 530,
         "rating": 42.58,
-        "dps": 24.06,
-        "tdo": 236,
+        "dps": 24.17,
+        "tdo": 232.9,
         "fast": "METAL_CLAW_FAST",
         "charged": "EARTHQUAKE"
       },
       {
         "species": "ursaluna",
         "dex": 901,
-        "rating": 41.75,
-        "dps": 21.23,
-        "tdo": 317.3,
+        "rating": 41.73,
+        "dps": 21.31,
+        "tdo": 313.4,
         "fast": "TACKLE_FAST",
         "charged": "HIGH_HORSEPOWER",
         "eliteMoves": [
@@ -2006,18 +2010,18 @@
       {
         "species": "mamoswine",
         "dex": 473,
-        "rating": 41.41,
-        "dps": 22.83,
-        "tdo": 247.1,
+        "rating": 41.42,
+        "dps": 22.91,
+        "tdo": 244.7,
         "fast": "MUD_SLAP_FAST",
         "charged": "HIGH_HORSEPOWER"
       },
       {
         "species": "rhyperior",
         "dex": 464,
-        "rating": 39.51,
-        "dps": 20.43,
-        "tdo": 285.6,
+        "rating": 39.49,
+        "dps": 20.51,
+        "tdo": 282,
         "fast": "MUD_SLAP_FAST",
         "charged": "EARTHQUAKE"
       }
@@ -2026,9 +2030,9 @@
       {
         "species": "gigalith",
         "dex": 526,
-        "rating": 43.72,
-        "dps": 23.42,
-        "tdo": 284.4,
+        "rating": 43.69,
+        "dps": 23.51,
+        "tdo": 280.4,
         "fast": "LOCK_ON_FAST",
         "charged": "METEOR_BEAM",
         "eliteMoves": [
@@ -2038,18 +2042,18 @@
       {
         "species": "rampardos",
         "dex": 409,
-        "rating": 41.55,
-        "dps": 25.02,
-        "tdo": 190.4,
+        "rating": 41.59,
+        "dps": 25.14,
+        "tdo": 188.4,
         "fast": "SMACK_DOWN_FAST",
         "charged": "ROCK_SLIDE"
       },
       {
         "species": "rhyperior",
         "dex": 464,
-        "rating": 41.52,
-        "dps": 21.47,
-        "tdo": 300.2,
+        "rating": 41.51,
+        "dps": 21.56,
+        "tdo": 296.5,
         "fast": "MUD_SLAP_FAST",
         "charged": "ROCK_WRECKER",
         "eliteMoves": [
@@ -2060,101 +2064,100 @@
         "species": "tyrantrum",
         "dex": 697,
         "rating": 41.14,
-        "dps": 22.59,
-        "tdo": 248.7,
+        "dps": 22.68,
+        "tdo": 245.6,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "METEOR_BEAM"
       },
       {
         "species": "tyranitar",
         "dex": 248,
-        "rating": 37.46,
-        "dps": 19.4,
-        "tdo": 269.8,
+        "rating": 37.41,
+        "dps": 19.46,
+        "tdo": 265.8,
         "fast": "BITE_FAST",
         "charged": "STONE_EDGE"
       },
       {
         "species": "aurorus",
         "dex": 699,
-        "rating": 36.8,
-        "dps": 19.37,
-        "tdo": 252.5,
+        "rating": 36.83,
+        "dps": 19.49,
+        "tdo": 248.6,
         "fast": "ROCK_THROW_FAST",
         "charged": "METEOR_BEAM"
       },
       {
-        "species": "arcanine",
-        "dex": 59,
-        "rating": 34.1,
-        "dps": 18.81,
-        "tdo": 203.4,
-        "fast": "FIRE_FANG_FAST",
-        "charged": "ROCK_SLIDE",
-        "form": "ARCANINE_HISUIAN"
+        "species": "regirock",
+        "dex": 377,
+        "rating": 36.74,
+        "dps": 18.24,
+        "tdo": 300.1,
+        "fast": "LOCK_ON_FAST",
+        "charged": "METEOR_BEAM"
       }
     ],
     "bug": [
       {
         "species": "vikavolt",
         "dex": 738,
-        "rating": 34.22,
-        "dps": 19.72,
-        "tdo": 178.7,
+        "rating": 34.2,
+        "dps": 19.78,
+        "tdo": 176.7,
         "fast": "BUG_BITE_FAST",
         "charged": "X_SCISSOR"
       },
       {
         "species": "scizor",
         "dex": 212,
-        "rating": 32.33,
-        "dps": 18.39,
-        "tdo": 175.7,
+        "rating": 32.3,
+        "dps": 18.45,
+        "tdo": 173.4,
         "fast": "FURY_CUTTER_FAST",
         "charged": "X_SCISSOR"
       },
       {
         "species": "escavalier",
         "dex": 589,
-        "rating": 32.23,
-        "dps": 18.26,
-        "tdo": 177.2,
+        "rating": 32.21,
+        "dps": 18.32,
+        "tdo": 175,
         "fast": "BUG_BITE_FAST",
         "charged": "MEGAHORN"
       },
       {
         "species": "pinsir",
         "dex": 127,
-        "rating": 32.12,
-        "dps": 18.5,
-        "tdo": 168.2,
+        "rating": 32.09,
+        "dps": 18.55,
+        "tdo": 166,
         "fast": "BUG_BITE_FAST",
         "charged": "X_SCISSOR"
       },
       {
         "species": "accelgor",
         "dex": 617,
-        "rating": 31.21,
-        "dps": 19,
-        "tdo": 138.3,
+        "rating": 31.23,
+        "dps": 19.09,
+        "tdo": 136.7,
         "fast": "INFESTATION_FAST",
         "charged": "BUG_BUZZ"
       },
       {
         "species": "scolipede",
         "dex": 545,
-        "rating": 30.28,
-        "dps": 17.7,
-        "tdo": 151.6,
+        "rating": 30.26,
+        "dps": 17.75,
+        "tdo": 149.7,
         "fast": "POISON_JAB_FAST",
         "charged": "MEGAHORN"
       },
       {
         "species": "golisopod",
         "dex": 768,
-        "rating": 29.62,
-        "dps": 15.74,
-        "tdo": 197.4,
+        "rating": 29.57,
+        "dps": 15.79,
+        "tdo": 194.2,
         "fast": "WATERFALL_FAST",
         "charged": "X_SCISSOR"
       }
@@ -2164,8 +2167,8 @@
         "species": "giratina",
         "dex": 487,
         "rating": 45.06,
-        "dps": 22.68,
-        "tdo": 353.4,
+        "dps": 22.77,
+        "tdo": 349.1,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "SHADOW_FORCE",
         "form": "GIRATINA_ORIGIN",
@@ -2176,18 +2179,18 @@
       {
         "species": "chandelure",
         "dex": 609,
-        "rating": 41.47,
-        "dps": 24.14,
-        "tdo": 210.2,
+        "rating": 41.46,
+        "dps": 24.23,
+        "tdo": 207.6,
         "fast": "FIRE_SPIN_FAST",
         "charged": "SHADOW_BALL"
       },
       {
         "species": "gengar",
         "dex": 94,
-        "rating": 40.32,
-        "dps": 24.58,
-        "tdo": 178,
+        "rating": 40.33,
+        "dps": 24.71,
+        "tdo": 175.4,
         "fast": "LICK_FAST",
         "charged": "SHADOW_BALL",
         "eliteMoves": [
@@ -2197,18 +2200,18 @@
       {
         "species": "annihilape",
         "dex": 979,
-        "rating": 38.06,
-        "dps": 20.01,
-        "tdo": 261.8,
+        "rating": 38.05,
+        "dps": 20.09,
+        "tdo": 258.6,
         "fast": "COUNTER_FAST",
         "charged": "SHADOW_BALL"
       },
       {
         "species": "typhlosion",
         "dex": 157,
-        "rating": 37.49,
-        "dps": 21.31,
-        "tdo": 204.1,
+        "rating": 37.5,
+        "dps": 21.44,
+        "tdo": 200.6,
         "fast": "HEX_FAST",
         "charged": "SHADOW_BALL",
         "form": "TYPHLOSION_HISUIAN"
@@ -2217,17 +2220,17 @@
         "species": "golurk",
         "dex": 623,
         "rating": 34.79,
-        "dps": 19.64,
-        "tdo": 193.4,
+        "dps": 19.71,
+        "tdo": 191.3,
         "fast": "MUD_SLAP_FAST",
         "charged": "POLTERGEIST"
       },
       {
         "species": "banette",
         "dex": 354,
-        "rating": 34.09,
-        "dps": 21.27,
-        "tdo": 140.4,
+        "rating": 34.11,
+        "dps": 21.34,
+        "tdo": 139.2,
         "fast": "SHADOW_CLAW_FAST",
         "charged": "SHADOW_BALL"
       }
@@ -2236,9 +2239,9 @@
       {
         "species": "metagross",
         "dex": 376,
-        "rating": 45.66,
-        "dps": 23.96,
-        "tdo": 316.1,
+        "rating": 45.64,
+        "dps": 24.01,
+        "tdo": 313.6,
         "fast": "FURY_CUTTER_FAST",
         "charged": "METEOR_MASH",
         "eliteMoves": [
@@ -2248,36 +2251,36 @@
       {
         "species": "dialga",
         "dex": 483,
-        "rating": 37.2,
-        "dps": 19.65,
-        "tdo": 252.5,
+        "rating": 37.14,
+        "dps": 19.71,
+        "tdo": 248.6,
         "fast": "METAL_CLAW_FAST",
         "charged": "IRON_HEAD"
       },
       {
         "species": "excadrill",
         "dex": 530,
-        "rating": 36.16,
-        "dps": 20.43,
-        "tdo": 200.4,
+        "rating": 36.13,
+        "dps": 20.51,
+        "tdo": 197.6,
         "fast": "METAL_CLAW_FAST",
         "charged": "IRON_HEAD"
       },
       {
         "species": "heatran",
         "dex": 485,
-        "rating": 35.19,
-        "dps": 18.48,
-        "tdo": 242.9,
+        "rating": 35.15,
+        "dps": 18.5,
+        "tdo": 241.1,
         "fast": "FIRE_SPIN_FAST",
         "charged": "IRON_HEAD"
       },
       {
         "species": "magnezone",
         "dex": 462,
-        "rating": 33.29,
-        "dps": 18.4,
-        "tdo": 197.2,
+        "rating": 33.26,
+        "dps": 18.46,
+        "tdo": 194.4,
         "fast": "VOLT_SWITCH_FAST",
         "charged": "MAGNET_BOMB",
         "eliteMoves": [
@@ -2287,18 +2290,18 @@
       {
         "species": "scizor",
         "dex": 212,
-        "rating": 30.83,
-        "dps": 17.54,
-        "tdo": 167.5,
+        "rating": 30.79,
+        "dps": 17.59,
+        "tdo": 165.3,
         "fast": "FURY_CUTTER_FAST",
         "charged": "IRON_HEAD"
       },
       {
         "species": "empoleon",
         "dex": 395,
-        "rating": 30.8,
-        "dps": 16.9,
-        "tdo": 186.4,
+        "rating": 30.77,
+        "dps": 16.95,
+        "tdo": 183.9,
         "fast": "STEEL_WING_FAST",
         "charged": "FLASH_CANNON"
       }
@@ -2307,9 +2310,9 @@
       {
         "species": "reshiram",
         "dex": 643,
-        "rating": 51.12,
-        "dps": 27,
-        "tdo": 346.9,
+        "rating": 51.09,
+        "dps": 27.11,
+        "tdo": 342.1,
         "fast": "FIRE_FANG_FAST",
         "charged": "FUSION_FLARE",
         "eliteMoves": [
@@ -2319,18 +2322,18 @@
       {
         "species": "darmanitan",
         "dex": 555,
-        "rating": 45.23,
-        "dps": 26.67,
-        "tdo": 220.7,
+        "rating": 45.28,
+        "dps": 26.8,
+        "tdo": 218.4,
         "fast": "FIRE_FANG_FAST",
         "charged": "OVERHEAT"
       },
       {
         "species": "emboar",
         "dex": 500,
-        "rating": 43.99,
-        "dps": 24.93,
-        "tdo": 241.7,
+        "rating": 44.04,
+        "dps": 25.07,
+        "tdo": 238.8,
         "fast": "LOW_KICK_FAST",
         "charged": "BLAST_BURN",
         "eliteMoves": [
@@ -2340,9 +2343,9 @@
       {
         "species": "blaziken",
         "dex": 257,
-        "rating": 42.27,
-        "dps": 24.78,
-        "tdo": 209.8,
+        "rating": 42.29,
+        "dps": 24.87,
+        "tdo": 207.9,
         "fast": "COUNTER_FAST",
         "charged": "BLAST_BURN",
         "eliteMoves": [
@@ -2352,18 +2355,18 @@
       {
         "species": "moltres",
         "dex": 146,
-        "rating": 42.1,
-        "dps": 22.93,
-        "tdo": 260.6,
+        "rating": 42.08,
+        "dps": 23.01,
+        "tdo": 257.4,
         "fast": "FIRE_SPIN_FAST",
         "charged": "OVERHEAT"
       },
       {
         "species": "heatran",
         "dex": 485,
-        "rating": 41.74,
-        "dps": 21.92,
-        "tdo": 288.2,
+        "rating": 41.72,
+        "dps": 21.96,
+        "tdo": 286.1,
         "fast": "FIRE_SPIN_FAST",
         "charged": "MAGMA_STORM",
         "eliteMoves": [
@@ -2373,9 +2376,9 @@
       {
         "species": "chandelure",
         "dex": 609,
-        "rating": 41.7,
-        "dps": 24.28,
-        "tdo": 211.3,
+        "rating": 41.69,
+        "dps": 24.37,
+        "tdo": 208.8,
         "fast": "FIRE_SPIN_FAST",
         "charged": "OVERHEAT"
       }
@@ -2384,9 +2387,9 @@
       {
         "species": "kyogre",
         "dex": 382,
-        "rating": 44.44,
-        "dps": 22.94,
-        "tdo": 323.3,
+        "rating": 44.43,
+        "dps": 22.99,
+        "tdo": 320.7,
         "fast": "WATERFALL_FAST",
         "charged": "ORIGIN_PULSE",
         "eliteMoves": [
@@ -2396,9 +2399,9 @@
       {
         "species": "palkia",
         "dex": 484,
-        "rating": 43.67,
-        "dps": 23.32,
-        "tdo": 286.8,
+        "rating": 43.61,
+        "dps": 23.4,
+        "tdo": 282.4,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "HYDRO_PUMP",
         "form": "PALKIA_ORIGIN"
@@ -2406,9 +2409,9 @@
       {
         "species": "samurott",
         "dex": 503,
-        "rating": 40.04,
-        "dps": 22.24,
-        "tdo": 233.7,
+        "rating": 40.05,
+        "dps": 22.32,
+        "tdo": 231.2,
         "fast": "FURY_CUTTER_FAST",
         "charged": "HYDRO_CANNON",
         "eliteMoves": [
@@ -2418,9 +2421,9 @@
       {
         "species": "greninja",
         "dex": 658,
-        "rating": 39.47,
-        "dps": 23.35,
-        "tdo": 190.5,
+        "rating": 39.48,
+        "dps": 23.44,
+        "tdo": 188.7,
         "fast": "WATER_SHURIKEN_FAST",
         "charged": "HYDRO_CANNON",
         "eliteMoves": [
@@ -2430,9 +2433,9 @@
       {
         "species": "empoleon",
         "dex": 395,
-        "rating": 39.27,
-        "dps": 21.55,
-        "tdo": 237.6,
+        "rating": 39.25,
+        "dps": 21.63,
+        "tdo": 234.7,
         "fast": "METAL_CLAW_FAST",
         "charged": "HYDRO_CANNON",
         "eliteMoves": [
@@ -2442,18 +2445,18 @@
       {
         "species": "kingler",
         "dex": 99,
-        "rating": 38.71,
-        "dps": 22.84,
-        "tdo": 188.4,
+        "rating": 38.7,
+        "dps": 22.93,
+        "tdo": 186.2,
         "fast": "BUBBLE_FAST",
         "charged": "CRABHAMMER"
       },
       {
         "species": "swampert",
         "dex": 260,
-        "rating": 38.17,
-        "dps": 20.47,
-        "tdo": 247.4,
+        "rating": 38.18,
+        "dps": 20.56,
+        "tdo": 244.6,
         "fast": "WATER_GUN_FAST",
         "charged": "HYDRO_CANNON",
         "eliteMoves": [
@@ -2466,8 +2469,8 @@
         "species": "exeggutor",
         "dex": 103,
         "rating": 39.24,
-        "dps": 22.16,
-        "tdo": 217.9,
+        "dps": 22.27,
+        "tdo": 214.7,
         "fast": "CONFUSION_FAST",
         "charged": "SOLAR_BEAM"
       },
@@ -2475,8 +2478,8 @@
         "species": "sceptile",
         "dex": 254,
         "rating": 39.23,
-        "dps": 22.78,
-        "tdo": 200.4,
+        "dps": 22.86,
+        "tdo": 198.2,
         "fast": "FURY_CUTTER_FAST",
         "charged": "FRENZY_PLANT",
         "eliteMoves": [
@@ -2486,9 +2489,9 @@
       {
         "species": "chesnaught",
         "dex": 652,
-        "rating": 37.91,
-        "dps": 20.11,
-        "tdo": 253.8,
+        "rating": 37.88,
+        "dps": 20.19,
+        "tdo": 250.2,
         "fast": "VINE_WHIP_FAST",
         "charged": "FRENZY_PLANT",
         "eliteMoves": [
@@ -2499,8 +2502,8 @@
         "species": "torterra",
         "dex": 389,
         "rating": 37.07,
-        "dps": 19.87,
-        "tdo": 240.7,
+        "dps": 19.95,
+        "tdo": 237.8,
         "fast": "MUD_SLAP_FAST",
         "charged": "FRENZY_PLANT",
         "eliteMoves": [
@@ -2510,9 +2513,9 @@
       {
         "species": "venusaur",
         "dex": 3,
-        "rating": 36.74,
-        "dps": 20.27,
-        "tdo": 218.6,
+        "rating": 36.72,
+        "dps": 20.35,
+        "tdo": 215.9,
         "fast": "VINE_WHIP_FAST",
         "charged": "FRENZY_PLANT",
         "eliteMoves": [
@@ -2522,18 +2525,18 @@
       {
         "species": "tangrowth",
         "dex": 465,
-        "rating": 36.4,
-        "dps": 19.41,
-        "tdo": 240.2,
+        "rating": 36.38,
+        "dps": 19.47,
+        "tdo": 237.2,
         "fast": "VINE_WHIP_FAST",
         "charged": "POWER_WHIP"
       },
       {
         "species": "cacturne",
         "dex": 332,
-        "rating": 35.58,
-        "dps": 22.32,
-        "tdo": 144.2,
+        "rating": 35.62,
+        "dps": 22.43,
+        "tdo": 142.6,
         "fast": "SUCKER_PUNCH_FAST",
         "charged": "GRASS_KNOT"
       }
@@ -2542,9 +2545,9 @@
       {
         "species": "thundurus",
         "dex": 642,
-        "rating": 51.99,
-        "dps": 29.72,
-        "tdo": 278.5,
+        "rating": 52.03,
+        "dps": 29.9,
+        "tdo": 274.2,
         "fast": "VOLT_SWITCH_FAST",
         "charged": "WILDBOLT_STORM",
         "form": "THUNDURUS_THERIAN",
@@ -2555,9 +2558,9 @@
       {
         "species": "zekrom",
         "dex": 644,
-        "rating": 49.13,
-        "dps": 25.95,
-        "tdo": 333.5,
+        "rating": 49.12,
+        "dps": 26.06,
+        "tdo": 328.9,
         "fast": "CHARGE_BEAM_FAST",
         "charged": "FUSION_BOLT",
         "eliteMoves": [
@@ -2567,27 +2570,27 @@
       {
         "species": "raikou",
         "dex": 243,
-        "rating": 40.58,
-        "dps": 21.62,
-        "tdo": 268.6,
+        "rating": 40.56,
+        "dps": 21.7,
+        "tdo": 264.9,
         "fast": "THUNDER_SHOCK_FAST",
         "charged": "WILD_CHARGE"
       },
       {
         "species": "electivire",
         "dex": 466,
-        "rating": 40.06,
-        "dps": 23.07,
-        "tdo": 209.6,
+        "rating": 40.05,
+        "dps": 23.2,
+        "tdo": 206.2,
         "fast": "THUNDER_SHOCK_FAST",
         "charged": "WILD_CHARGE"
       },
       {
         "species": "zapdos",
         "dex": 145,
-        "rating": 39.57,
-        "dps": 21.46,
-        "tdo": 248,
+        "rating": 39.56,
+        "dps": 21.54,
+        "tdo": 244.9,
         "fast": "THUNDER_SHOCK_FAST",
         "charged": "ZAP_CANNON",
         "eliteMoves": [
@@ -2598,17 +2601,17 @@
         "species": "luxray",
         "dex": 405,
         "rating": 37.87,
-        "dps": 21.69,
-        "tdo": 201.4,
+        "dps": 21.77,
+        "tdo": 199.3,
         "fast": "SNARL_FAST",
         "charged": "WILD_CHARGE"
       },
       {
         "species": "magnezone",
         "dex": 462,
-        "rating": 37.67,
-        "dps": 20.82,
-        "tdo": 223.2,
+        "rating": 37.65,
+        "dps": 20.9,
+        "tdo": 220.1,
         "fast": "VOLT_SWITCH_FAST",
         "charged": "WILD_CHARGE"
       }
@@ -2617,9 +2620,9 @@
       {
         "species": "mewtwo",
         "dex": 150,
-        "rating": 52.48,
-        "dps": 28.38,
-        "tdo": 331.8,
+        "rating": 52.46,
+        "dps": 28.48,
+        "tdo": 327.8,
         "fast": "PSYCHO_CUT_FAST",
         "charged": "PSYSTRIKE",
         "eliteMoves": [
@@ -2629,27 +2632,27 @@
       {
         "species": "latios",
         "dex": 381,
-        "rating": 41.26,
-        "dps": 22.15,
-        "tdo": 266.6,
+        "rating": 41.23,
+        "dps": 22.24,
+        "tdo": 262.8,
         "fast": "DRAGON_BREATH_FAST",
         "charged": "PSYCHIC"
       },
       {
         "species": "metagross",
         "dex": 376,
-        "rating": 39.85,
-        "dps": 20.91,
-        "tdo": 275.9,
+        "rating": 39.83,
+        "dps": 20.95,
+        "tdo": 273.7,
         "fast": "FURY_CUTTER_FAST",
         "charged": "PSYCHIC"
       },
       {
         "species": "alakazam",
         "dex": 65,
-        "rating": 39.5,
-        "dps": 23.83,
-        "tdo": 179.9,
+        "rating": 39.49,
+        "dps": 23.91,
+        "tdo": 177.9,
         "fast": "CONFUSION_FAST",
         "charged": "PSYCHIC",
         "eliteMoves": [
@@ -2659,9 +2662,9 @@
       {
         "species": "articuno",
         "dex": 144,
-        "rating": 38.66,
-        "dps": 20.55,
-        "tdo": 257.6,
+        "rating": 38.63,
+        "dps": 20.62,
+        "tdo": 254,
         "fast": "CONFUSION_FAST",
         "charged": "FUTURESIGHT",
         "form": "ARTICUNO_GALARIAN"
@@ -2670,17 +2673,17 @@
         "species": "exeggutor",
         "dex": 103,
         "rating": 37.46,
-        "dps": 21.15,
-        "tdo": 208,
+        "dps": 21.26,
+        "tdo": 204.9,
         "fast": "CONFUSION_FAST",
         "charged": "PSYCHIC"
       },
       {
         "species": "gallade",
         "dex": 475,
-        "rating": 36.04,
-        "dps": 20.12,
-        "tdo": 207.2,
+        "rating": 36.01,
+        "dps": 20.19,
+        "tdo": 204.3,
         "fast": "PSYCHO_CUT_FAST",
         "charged": "PSYCHIC"
       }
@@ -2689,9 +2692,9 @@
       {
         "species": "darmanitan",
         "dex": 555,
-        "rating": 41.91,
-        "dps": 24.71,
-        "tdo": 204.5,
+        "rating": 41.97,
+        "dps": 24.84,
+        "tdo": 202.4,
         "fast": "ICE_FANG_FAST",
         "charged": "AVALANCHE",
         "form": "DARMANITAN_GALARIAN_STANDARD"
@@ -2700,53 +2703,53 @@
         "species": "mamoswine",
         "dex": 473,
         "rating": 40.5,
-        "dps": 22.33,
-        "tdo": 241.6,
+        "dps": 22.4,
+        "tdo": 239.3,
         "fast": "MUD_SLAP_FAST",
         "charged": "AVALANCHE"
       },
       {
         "species": "weavile",
         "dex": 461,
-        "rating": 37.74,
-        "dps": 21.87,
-        "tdo": 193.9,
+        "rating": 37.72,
+        "dps": 21.94,
+        "tdo": 191.7,
         "fast": "SNARL_FAST",
         "charged": "AVALANCHE"
       },
       {
         "species": "aurorus",
         "dex": 699,
-        "rating": 32.76,
-        "dps": 17.24,
-        "tdo": 224.7,
+        "rating": 32.75,
+        "dps": 17.33,
+        "tdo": 221.1,
         "fast": "ROCK_THROW_FAST",
         "charged": "WEATHER_BALL_ICE"
       },
       {
         "species": "mr. rime",
         "dex": 866,
-        "rating": 31.84,
-        "dps": 17.71,
-        "tdo": 184.9,
+        "rating": 31.82,
+        "dps": 17.77,
+        "tdo": 182.6,
         "fast": "CONFUSION_FAST",
         "charged": "TRIPLE_AXEL"
       },
       {
         "species": "articuno",
         "dex": 144,
-        "rating": 30.17,
-        "dps": 15.45,
-        "tdo": 224.8,
+        "rating": 30.15,
+        "dps": 15.48,
+        "tdo": 222.9,
         "fast": "FROST_BREATH_FAST",
         "charged": "BLIZZARD"
       },
       {
         "species": "walrein",
         "dex": 365,
-        "rating": 30.1,
-        "dps": 15.86,
-        "tdo": 205.8,
+        "rating": 30.09,
+        "dps": 15.92,
+        "tdo": 203.3,
         "fast": "WATERFALL_FAST",
         "charged": "BLIZZARD"
       }
@@ -2755,9 +2758,9 @@
       {
         "species": "palkia",
         "dex": 484,
-        "rating": 46.86,
-        "dps": 25.02,
-        "tdo": 307.8,
+        "rating": 46.82,
+        "dps": 25.12,
+        "tdo": 303.2,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "DRACO_METEOR",
         "form": "PALKIA_ORIGIN"
@@ -2765,36 +2768,36 @@
       {
         "species": "salamence",
         "dex": 373,
-        "rating": 46.79,
-        "dps": 25.75,
-        "tdo": 280.6,
+        "rating": 46.78,
+        "dps": 25.84,
+        "tdo": 277.4,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "DRACO_METEOR"
       },
       {
         "species": "reshiram",
         "dex": 643,
-        "rating": 46.02,
-        "dps": 24.3,
-        "tdo": 312.3,
+        "rating": 45.98,
+        "dps": 24.39,
+        "tdo": 307.8,
         "fast": "FIRE_FANG_FAST",
         "charged": "DRACO_METEOR"
       },
       {
         "species": "dialga",
         "dex": 483,
-        "rating": 45.72,
-        "dps": 24.15,
-        "tdo": 310.3,
+        "rating": 45.68,
+        "dps": 24.24,
+        "tdo": 305.8,
         "fast": "METAL_CLAW_FAST",
         "charged": "DRACO_METEOR"
       },
       {
         "species": "haxorus",
         "dex": 612,
-        "rating": 45.44,
-        "dps": 25.62,
-        "tdo": 253.5,
+        "rating": 45.42,
+        "dps": 25.76,
+        "tdo": 249,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "BREAKING_SWIPE",
         "eliteMoves": [
@@ -2804,18 +2807,18 @@
       {
         "species": "garchomp",
         "dex": 445,
-        "rating": 44.36,
-        "dps": 23.17,
-        "tdo": 311.1,
+        "rating": 44.33,
+        "dps": 23.26,
+        "tdo": 307.1,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "BREAKING_SWIPE"
       },
       {
         "species": "dragonite",
         "dex": 149,
-        "rating": 44.3,
-        "dps": 23.47,
-        "tdo": 297.7,
+        "rating": 44.26,
+        "dps": 23.56,
+        "tdo": 293.5,
         "fast": "DRAGON_TAIL_FAST",
         "charged": "DRACO_METEOR",
         "eliteMoves": [
@@ -2827,18 +2830,18 @@
       {
         "species": "tyranitar",
         "dex": 248,
-        "rating": 41.83,
-        "dps": 21.66,
-        "tdo": 301.3,
+        "rating": 41.8,
+        "dps": 21.74,
+        "tdo": 297,
         "fast": "BITE_FAST",
         "charged": "BRUTAL_SWING"
       },
       {
         "species": "hydreigon",
         "dex": 635,
-        "rating": 41.65,
-        "dps": 22.45,
-        "tdo": 266,
+        "rating": 41.63,
+        "dps": 22.53,
+        "tdo": 262.6,
         "fast": "BITE_FAST",
         "charged": "BRUTAL_SWING",
         "eliteMoves": [
@@ -2848,18 +2851,18 @@
       {
         "species": "darkrai",
         "dex": 491,
-        "rating": 41.6,
-        "dps": 23.09,
-        "tdo": 243.2,
+        "rating": 41.55,
+        "dps": 23.17,
+        "tdo": 239.7,
         "fast": "SNARL_FAST",
         "charged": "FOUL_PLAY"
       },
       {
         "species": "absol",
         "dex": 359,
-        "rating": 38.5,
-        "dps": 24.31,
-        "tdo": 153,
+        "rating": 38.52,
+        "dps": 24.42,
+        "tdo": 151.1,
         "fast": "SNARL_FAST",
         "charged": "BRUTAL_SWING",
         "eliteMoves": [
@@ -2869,27 +2872,27 @@
       {
         "species": "weavile",
         "dex": 461,
-        "rating": 36.11,
-        "dps": 20.92,
-        "tdo": 185.5,
+        "rating": 36.08,
+        "dps": 20.99,
+        "tdo": 183.3,
         "fast": "SNARL_FAST",
         "charged": "FOUL_PLAY"
       },
       {
         "species": "greninja",
         "dex": 658,
-        "rating": 34.96,
-        "dps": 20.69,
-        "tdo": 168.8,
+        "rating": 34.97,
+        "dps": 20.76,
+        "tdo": 167.1,
         "fast": "WATER_SHURIKEN_FAST",
         "charged": "BRUTAL_SWING"
       },
       {
         "species": "honchkrow",
         "dex": 430,
-        "rating": 34.16,
-        "dps": 20.7,
-        "tdo": 153.5,
+        "rating": 34.17,
+        "dps": 20.81,
+        "tdo": 151.3,
         "fast": "SNARL_FAST",
         "charged": "DARK_PULSE"
       }
@@ -2898,18 +2901,18 @@
       {
         "species": "gardevoir",
         "dex": 282,
-        "rating": 34.96,
-        "dps": 19.51,
-        "tdo": 200.9,
+        "rating": 34.92,
+        "dps": 19.58,
+        "tdo": 198.1,
         "fast": "CONFUSION_FAST",
         "charged": "DAZZLING_GLEAM"
       },
       {
         "species": "granbull",
         "dex": 210,
-        "rating": 32.12,
-        "dps": 18.81,
-        "tdo": 160,
+        "rating": 32.14,
+        "dps": 18.9,
+        "tdo": 158,
         "fast": "CHARM_FAST",
         "charged": "PLAY_ROUGH"
       },
@@ -2917,8 +2920,8 @@
         "species": "rapidash",
         "dex": 78,
         "rating": 29.86,
-        "dps": 17.65,
-        "tdo": 144.7,
+        "dps": 17.71,
+        "tdo": 143.1,
         "fast": "FAIRY_WIND_FAST",
         "charged": "PLAY_ROUGH",
         "form": "RAPIDASH_GALARIAN"
@@ -2926,9 +2929,9 @@
       {
         "species": "weezing",
         "dex": 110,
-        "rating": 25.46,
-        "dps": 14.31,
-        "tdo": 143.5,
+        "rating": 25.44,
+        "dps": 14.36,
+        "tdo": 141.5,
         "fast": "FAIRY_WIND_FAST",
         "charged": "PLAY_ROUGH",
         "form": "WEEZING_GALARIAN"
@@ -2936,9 +2939,9 @@
       {
         "species": "ninetales",
         "dex": 38,
-        "rating": 25.43,
-        "dps": 14.25,
-        "tdo": 144.5,
+        "rating": 25.42,
+        "dps": 14.3,
+        "tdo": 142.6,
         "fast": "CHARM_FAST",
         "charged": "DAZZLING_GLEAM",
         "form": "NINETALES_ALOLA"
@@ -2947,17 +2950,17 @@
         "species": "mawile",
         "dex": 303,
         "rating": 21.96,
-        "dps": 13.87,
-        "tdo": 87,
+        "dps": 13.92,
+        "tdo": 86.2,
         "fast": "FAIRY_WIND_FAST",
         "charged": "PLAY_ROUGH"
       },
       {
         "species": "shiinotic",
         "dex": 756,
-        "rating": 19.73,
-        "dps": 11.73,
-        "tdo": 94.1,
+        "rating": 19.74,
+        "dps": 11.77,
+        "tdo": 93,
         "fast": "ASTONISH_FAST",
         "charged": "MOONBLAST"
       }
@@ -2969,43 +2972,43 @@
         "species": "exploud",
         "dex": 295,
         "rank": 8,
-        "rating": 27.65
+        "rating": 27.67
       },
       {
         "species": "bewear",
         "dex": 760,
         "rank": 9,
-        "rating": 26.54
+        "rating": 26.51
       },
       {
         "species": "ambipom",
         "dex": 424,
         "rank": 11,
-        "rating": 26.27
+        "rating": 26.26
       },
       {
         "species": "cinccino",
         "dex": 573,
         "rank": 12,
-        "rating": 26.25
-      },
-      {
-        "species": "obstagoon",
-        "dex": 862,
-        "rank": 13,
-        "rating": 24.93
+        "rating": 26.24
       },
       {
         "species": "sawsbuck",
         "dex": 586,
-        "rank": 14,
+        "rank": 13,
         "rating": 24.92
+      },
+      {
+        "species": "obstagoon",
+        "dex": 862,
+        "rank": 14,
+        "rating": 24.91
       },
       {
         "species": "bouffalant",
         "dex": 626,
         "rank": 15,
-        "rating": 24.82
+        "rating": 24.81
       }
     ],
     "fighting": [
@@ -3013,37 +3016,37 @@
         "species": "conkeldurr",
         "dex": 534,
         "rank": 8,
-        "rating": 34.04
+        "rating": 34.01
       },
       {
         "species": "gallade",
         "dex": 475,
         "rank": 9,
-        "rating": 33.4
+        "rating": 33.38
       },
       {
         "species": "zamazenta",
         "dex": 889,
         "rank": 10,
-        "rating": 32.9
+        "rating": 32.83
       },
       {
         "species": "marshadow",
         "dex": 802,
         "rank": 11,
-        "rating": 32.43
+        "rating": 32.37
       },
       {
         "species": "hawlucha",
         "dex": 701,
         "rank": 12,
-        "rating": 32.09
+        "rating": 32.11
       },
       {
         "species": "hariyama",
         "dex": 297,
         "rank": 13,
-        "rating": 31.94
+        "rating": 31.92
       }
     ],
     "flying": [
@@ -3051,7 +3054,7 @@
         "species": "honchkrow",
         "dex": 430,
         "rank": 8,
-        "rating": 37.76
+        "rating": 37.78
       },
       {
         "species": "staraptor",
@@ -3063,75 +3066,75 @@
         "species": "tornadus",
         "dex": 641,
         "rank": 10,
-        "rating": 35.97
+        "rating": 35.94
       },
       {
         "species": "ho-oh",
         "dex": 250,
         "rank": 12,
-        "rating": 35.39
+        "rating": 35.36
       },
       {
         "species": "braviary",
         "dex": 628,
         "rank": 13,
-        "rating": 34.55
+        "rating": 34.56
       },
       {
         "species": "lugia",
         "dex": 249,
         "rank": 14,
-        "rating": 34.03
+        "rating": 33.98
       },
       {
         "species": "flamigo",
         "dex": 973,
         "rank": 15,
-        "rating": 33.71
+        "rating": 33.7
       }
     ],
     "poison": [
       {
-        "species": "muk",
-        "dex": 89,
-        "rank": 9,
-        "rating": 27.76
-      },
-      {
         "species": "toxicroak",
         "dex": 454,
-        "rank": 10,
+        "rank": 9,
         "rating": 27.75
+      },
+      {
+        "species": "muk",
+        "dex": 89,
+        "rank": 10,
+        "rating": 27.74
       },
       {
         "species": "victreebel",
         "dex": 71,
         "rank": 11,
-        "rating": 27.42
+        "rating": 27.41
       },
       {
         "species": "venusaur",
         "dex": 3,
         "rank": 12,
-        "rating": 27.16
+        "rating": 27.12
       },
       {
         "species": "crobat",
         "dex": 169,
         "rank": 13,
-        "rating": 26.38
+        "rating": 26.36
       },
       {
         "species": "vileplume",
         "dex": 45,
         "rank": 14,
-        "rating": 26.19
+        "rating": 26.17
       },
       {
         "species": "skuntank",
         "dex": 435,
         "rank": 15,
-        "rating": 25.93
+        "rating": 25.92
       }
     ],
     "ground": [
@@ -3139,49 +3142,49 @@
         "species": "krookodile",
         "dex": 553,
         "rank": 8,
-        "rating": 31.77
+        "rating": 31.74
       },
       {
         "species": "zygarde",
         "dex": 718,
         "rank": 9,
-        "rating": 29.94
+        "rating": 29.88
       },
       {
         "species": "mudsdale",
         "dex": 750,
         "rank": 10,
-        "rating": 28.75
+        "rating": 28.72
       },
       {
         "species": "hippowdon",
         "dex": 450,
         "rank": 11,
-        "rating": 28.64
+        "rating": 28.62
       },
       {
         "species": "golurk",
         "dex": 623,
         "rank": 12,
-        "rating": 28.46
+        "rating": 28.43
       },
       {
         "species": "donphan",
         "dex": 232,
         "rank": 13,
-        "rating": 28.35
+        "rating": 28.31
       },
       {
         "species": "flygon",
         "dex": 330,
         "rank": 14,
-        "rating": 27.77
+        "rating": 27.74
       },
       {
         "species": "torterra",
         "dex": 389,
         "rank": 15,
-        "rating": 27.73
+        "rating": 27.71
       }
     ],
     "rock": [
@@ -3189,37 +3192,37 @@
         "species": "aurorus",
         "dex": 699,
         "rank": 9,
-        "rating": 31.41
+        "rating": 31.4
       },
       {
         "species": "aggron",
         "dex": 306,
         "rank": 10,
-        "rating": 30.06
+        "rating": 30.04
+      },
+      {
+        "species": "regirock",
+        "dex": 377,
+        "rank": 11,
+        "rating": 29.23
       },
       {
         "species": "arcanine",
         "dex": 59,
-        "rank": 12,
-        "rating": 28.64
+        "rank": 13,
+        "rating": 28.6
       },
       {
         "species": "archeops",
         "dex": 567,
-        "rank": 13,
-        "rating": 28.19
+        "rank": 14,
+        "rating": 28.16
       },
       {
         "species": "stonjourner",
         "dex": 874,
-        "rank": 14,
-        "rating": 28.06
-      },
-      {
-        "species": "lycanroc",
-        "dex": 745,
         "rank": 15,
-        "rating": 27.21
+        "rating": 28.02
       }
     ],
     "bug": [
@@ -3227,37 +3230,37 @@
         "species": "yanmega",
         "dex": 469,
         "rank": 8,
-        "rating": 28.25
+        "rating": 28.22
       },
       {
         "species": "centiskorch",
         "dex": 851,
         "rank": 9,
-        "rating": 27.87
+        "rating": 27.83
       },
       {
         "species": "frosmoth",
         "dex": 873,
         "rank": 10,
-        "rating": 27.28
+        "rating": 27.25
       },
       {
         "species": "pinsir",
         "dex": 127,
         "rank": 11,
-        "rating": 26.96
+        "rating": 26.92
       },
       {
         "species": "scizor",
         "dex": 212,
         "rank": 12,
-        "rating": 26.89
+        "rating": 26.87
       },
       {
         "species": "golisopod",
         "dex": 768,
         "rank": 13,
-        "rating": 26.38
+        "rating": 26.31
       },
       {
         "species": "accelgor",
@@ -3269,7 +3272,7 @@
         "species": "buzzwole",
         "dex": 794,
         "rank": 15,
-        "rating": 25.33
+        "rating": 25.27
       }
     ],
     "ghost": [
@@ -3277,7 +3280,7 @@
         "species": "gholdengo",
         "dex": 1000,
         "rank": 8,
-        "rating": 34.04
+        "rating": 34.01
       },
       {
         "species": "zoroark",
@@ -3286,60 +3289,60 @@
         "rating": 32.76
       },
       {
-        "species": "ceruledge",
-        "dex": 937,
-        "rank": 11,
-        "rating": 32.25
-      },
-      {
         "species": "annihilape",
         "dex": 979,
+        "rank": 11,
+        "rating": 32.23
+      },
+      {
+        "species": "ceruledge",
+        "dex": 937,
         "rank": 12,
-        "rating": 32.25
+        "rating": 32.22
       },
       {
         "species": "polteageist",
         "dex": 855,
         "rank": 13,
-        "rating": 31.63
+        "rating": 31.61
       },
       {
         "species": "typhlosion",
         "dex": 157,
         "rank": 14,
-        "rating": 31.26
+        "rating": 31.25
       },
       {
         "species": "sinistcha",
         "dex": 1013,
         "rank": 15,
-        "rating": 30.4
+        "rating": 30.38
       }
     ],
     "steel": [
       {
         "species": "zamazenta",
         "dex": 889,
-        "rank": 9,
-        "rating": 30.39
+        "rank": 10,
+        "rating": 30.29
       },
       {
         "species": "heatran",
         "dex": 485,
         "rank": 12,
-        "rating": 29.72
+        "rating": 29.64
       },
       {
         "species": "solgaleo",
         "dex": 791,
         "rank": 14,
-        "rating": 29.31
+        "rating": 29.29
       },
       {
         "species": "duraludon",
         "dex": 884,
         "rank": 15,
-        "rating": 29.17
+        "rating": 29.1
       }
     ],
     "fire": [
@@ -3347,31 +3350,31 @@
         "species": "heatran",
         "dex": 485,
         "rank": 9,
-        "rating": 35.1
+        "rating": 35.04
       },
       {
         "species": "entei",
         "dex": 244,
         "rank": 12,
-        "rating": 34.42
+        "rating": 34.4
       },
       {
         "species": "volcanion",
         "dex": 721,
         "rank": 13,
-        "rating": 34.17
+        "rating": 34.12
       },
       {
         "species": "delphox",
         "dex": 655,
         "rank": 14,
-        "rating": 33.56
+        "rating": 33.53
       },
       {
         "species": "incineroar",
         "dex": 727,
         "rank": 15,
-        "rating": 33.03
+        "rating": 33.02
       }
     ],
     "water": [
@@ -3379,43 +3382,43 @@
         "species": "empoleon",
         "dex": 395,
         "rank": 8,
-        "rating": 32.63
+        "rating": 32.6
       },
       {
         "species": "kingler",
         "dex": 99,
         "rank": 10,
-        "rating": 32.25
-      },
-      {
-        "species": "crawdaunt",
-        "dex": 342,
-        "rank": 11,
-        "rating": 32.19
+        "rating": 32.24
       },
       {
         "species": "swampert",
         "dex": 260,
-        "rank": 12,
+        "rank": 11,
         "rating": 32.19
+      },
+      {
+        "species": "crawdaunt",
+        "dex": 342,
+        "rank": 12,
+        "rating": 32.18
       },
       {
         "species": "volcanion",
         "dex": 721,
         "rank": 13,
-        "rating": 31.84
+        "rating": 31.78
       },
       {
         "species": "clawitzer",
         "dex": 693,
         "rank": 14,
-        "rating": 31.15
+        "rating": 31.13
       },
       {
         "species": "golisopod",
         "dex": 768,
         "rank": 15,
-        "rating": 30.76
+        "rating": 30.68
       }
     ],
     "grass": [
@@ -3423,31 +3426,31 @@
         "species": "breloom",
         "dex": 286,
         "rank": 8,
-        "rating": 32.13
+        "rating": 32.1
       },
       {
         "species": "torterra",
         "dex": 389,
         "rank": 12,
-        "rating": 31.51
+        "rating": 31.49
       },
       {
         "species": "chesnaught",
         "dex": 652,
         "rank": 13,
-        "rating": 31.44
+        "rating": 31.4
       },
       {
         "species": "celebi",
         "dex": 251,
         "rank": 14,
-        "rating": 31.02
+        "rating": 31
       },
       {
         "species": "venusaur",
         "dex": 3,
         "rank": 15,
-        "rating": 30.85
+        "rating": 30.81
       }
     ],
     "electric": [
@@ -3455,31 +3458,31 @@
         "species": "luxray",
         "dex": 405,
         "rank": 9,
-        "rating": 31.83
+        "rating": 31.82
       },
       {
         "species": "magnezone",
         "dex": 462,
         "rank": 10,
-        "rating": 31.67
+        "rating": 31.64
       },
       {
         "species": "pawmot",
         "dex": 923,
         "rank": 11,
-        "rating": 30.73
+        "rating": 30.72
       },
       {
         "species": "toxtricity",
         "dex": 849,
         "rank": 12,
-        "rating": 30.49
+        "rating": 30.48
       },
       {
         "species": "golem",
         "dex": 76,
         "rank": 14,
-        "rating": 29.59
+        "rating": 29.57
       }
     ],
     "psychic": [
@@ -3487,31 +3490,31 @@
         "species": "alakazam",
         "dex": 65,
         "rank": 8,
-        "rating": 33.33
+        "rating": 33.3
       },
       {
         "species": "azelf",
         "dex": 482,
         "rank": 9,
-        "rating": 33.27
+        "rating": 33.25
       },
       {
         "species": "espeon",
         "dex": 196,
         "rank": 10,
-        "rating": 33.12
+        "rating": 33.1
       },
       {
         "species": "gardevoir",
         "dex": 282,
         "rank": 14,
-        "rating": 30.45
+        "rating": 30.43
       },
       {
         "species": "gallade",
         "dex": 475,
         "rank": 15,
-        "rating": 30.45
+        "rating": 30.43
       }
     ],
     "ice": [
@@ -3519,25 +3522,25 @@
         "species": "avalugg",
         "dex": 713,
         "rank": 8,
-        "rating": 28.63
+        "rating": 28.6
       },
       {
         "species": "jynx",
         "dex": 124,
         "rank": 9,
-        "rating": 28.5
+        "rating": 28.49
       },
       {
         "species": "aurorus",
         "dex": 699,
         "rank": 10,
-        "rating": 27.91
+        "rating": 27.89
       },
       {
         "species": "frosmoth",
         "dex": 873,
         "rank": 11,
-        "rating": 27.28
+        "rating": 27.25
       },
       {
         "species": "vanilluxe",
@@ -3549,13 +3552,13 @@
         "species": "mr. rime",
         "dex": 866,
         "rank": 13,
-        "rating": 27.09
+        "rating": 27.06
       },
       {
         "species": "rotom",
         "dex": 479,
         "rank": 15,
-        "rating": 25.72
+        "rating": 25.69
       }
     ],
     "dragon": [
@@ -3563,13 +3566,13 @@
         "species": "haxorus",
         "dex": 612,
         "rank": 8,
-        "rating": 38.69
+        "rating": 38.68
       },
       {
         "species": "dragonite",
         "dex": 149,
         "rank": 12,
-        "rating": 37.33
+        "rating": 37.31
       }
     ],
     "dark": [
@@ -3577,19 +3580,19 @@
         "species": "guzzlord",
         "dex": 799,
         "rank": 8,
-        "rating": 31.69
+        "rating": 31.71
       },
       {
         "species": "incineroar",
         "dex": 727,
         "rank": 9,
-        "rating": 31.34
+        "rating": 31.33
       },
       {
         "species": "zoroark",
         "dex": 571,
         "rank": 14,
-        "rating": 29.5
+        "rating": 29.48
       }
     ],
     "fairy": [
@@ -3597,43 +3600,43 @@
         "species": "gardevoir",
         "dex": 282,
         "rank": 8,
-        "rating": 29.18
+        "rating": 29.16
       },
       {
         "species": "togekiss",
         "dex": 468,
         "rank": 9,
-        "rating": 28.7
+        "rating": 28.66
       },
       {
         "species": "hatterene",
         "dex": 858,
         "rank": 10,
-        "rating": 28.17
+        "rating": 28.14
       },
       {
         "species": "tapu fini",
         "dex": 788,
         "rank": 11,
-        "rating": 27.74
+        "rating": 27.72
       },
       {
         "species": "granbull",
         "dex": 210,
         "rank": 13,
-        "rating": 26.94
+        "rating": 26.93
       },
       {
         "species": "sylveon",
         "dex": 700,
         "rank": 14,
-        "rating": 26.82
+        "rating": 26.78
       },
       {
         "species": "florges",
         "dex": 671,
         "rank": 15,
-        "rating": 26.21
+        "rating": 26.17
       }
     ]
   },

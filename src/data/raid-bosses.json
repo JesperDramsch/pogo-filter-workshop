@@ -1,44 +1,136 @@
 {
-  "fetchedAt": "2026-11-24T17:54:30.152Z",
+  "fetchedAt": "2026-12-01T23:54:14.190Z",
   "raids": {
     "mega": [
       {
-        "id": "BANETTE",
-        "form": "BANETTE_MEGA",
+        "id": "BEEDRILL",
+        "form": "BEEDRILL_MEGA",
         "names": {
-          "en": "Mega Banette",
-          "de": "Mega-Banette",
-          "fr": "Méga-Branette",
-          "it": "MegaBanette",
-          "ja": "メガジュペッタ",
-          "ko": "메가다크펫",
-          "es": "Mega-Banette"
+          "en": "Mega Beedrill",
+          "de": "Mega-Bibor",
+          "fr": "Méga-Dardargnan",
+          "it": "MegaBeedrill",
+          "ja": "メガスピアー",
+          "ko": "메가독침붕",
+          "es": "Mega-Beedrill"
         },
         "types": [
+          "bug",
+          "poison"
+        ],
+        "resistorTypes": [
+          "fighting",
+          "flying",
+          "poison",
+          "ground",
+          "rock",
+          "ghost",
+          "steel",
+          "fire"
+        ],
+        "seMoveTypes": [
+          "fire",
+          "flying",
+          "psychic",
+          "rock"
+        ]
+      },
+      {
+        "id": "HOUNDOOM",
+        "form": "HOUNDOOM_MEGA",
+        "names": {
+          "en": "Mega Houndoom",
+          "de": "Mega-Hundemon",
+          "fr": "Méga-Démolosse",
+          "it": "MegaHoundoom",
+          "ja": "メガヘルガー",
+          "ko": "메가헬가",
+          "es": "Mega-Houndoom"
+        },
+        "types": [
+          "dark",
+          "fire"
+        ],
+        "resistorTypes": [
+          "fighting",
+          "rock",
+          "fire",
+          "water",
+          "dragon",
+          "dark",
+          "fairy"
+        ],
+        "seMoveTypes": [
+          "fighting",
+          "ground",
+          "rock",
+          "water"
+        ]
+      },
+      {
+        "id": "SABLEYE",
+        "form": "SABLEYE_MEGA",
+        "names": {
+          "en": "Mega Sableye",
+          "de": "Mega-Zobiris",
+          "fr": "Méga-Ténéfix",
+          "it": "MegaSableye",
+          "ja": "メガヤミラミ",
+          "ko": "메가깜까미",
+          "es": "Mega-Sableye"
+        },
+        "types": [
+          "dark",
           "ghost"
         ],
         "resistorTypes": [
           "normal",
-          "dark"
+          "fighting",
+          "dark",
+          "fairy"
         ],
         "seMoveTypes": [
-          "dark",
-          "ghost"
+          "fairy"
+        ]
+      },
+      {
+        "id": "MANECTRIC",
+        "form": "MANECTRIC_MEGA",
+        "names": {
+          "en": "Mega Manectric",
+          "de": "Mega-Voltenso",
+          "fr": "Méga-Élecsprint",
+          "it": "MegaManectric",
+          "ja": "メガライボルト",
+          "ko": "메가썬더볼트",
+          "es": "Mega-Manectric"
+        },
+        "types": [
+          "electric"
+        ],
+        "resistorTypes": [
+          "ground",
+          "grass",
+          "electric",
+          "dragon"
+        ],
+        "seMoveTypes": [
+          "ground"
         ]
       }
     ],
     "lvl5": [
       {
-        "id": "CRESSELIA",
-        "form": "CRESSELIA",
+        "id": "DEOXYS",
+        "form": "DEOXYS_ATTACK",
         "names": {
-          "en": "Cresselia",
-          "de": "Cresselia",
-          "fr": "Cresselia",
-          "it": "Cresselia",
-          "ja": "クレセリア",
-          "ko": "크레세리아",
-          "es": "Cresselia"
+          "en": "Deoxys (Attack Forme)",
+          "de": "Deoxys (Angriffsform)",
+          "fr": "Deoxys (Attack Forme)",
+          "it": "Deoxys (Forma Attacco)",
+          "ja": "デオキシス (アタックフォルム)",
+          "ko": "테오키스 (Attack Forme)",
+          "es": "Deoxys (Forma Ataque)"
         },
         "types": [
           "psychic"
@@ -55,76 +147,122 @@
         ]
       },
       {
-        "id": "DARKRAI",
-        "form": "DARKRAI",
+        "id": "DEOXYS",
+        "form": "DEOXYS_DEFENSE",
         "names": {
-          "en": "Darkrai",
-          "de": "Darkrai",
-          "fr": "Darkrai",
-          "it": "Darkrai",
-          "ja": "ダークライ",
-          "ko": "다크라이",
-          "es": "Darkrai"
+          "en": "Deoxys (Defense Forme)",
+          "de": "Deoxys (Verteidigungsform)",
+          "fr": "Deoxys (Defense Forme)",
+          "it": "Deoxys (Forma Difesa)",
+          "ja": "デオキシス (ディフェンスフォルム)",
+          "ko": "테오키스 (Defense Forme)",
+          "es": "Deoxys (Forma Defensa)"
         },
         "types": [
-          "dark"
+          "psychic"
         ],
         "resistorTypes": [
-          "fighting",
-          "dark",
-          "fairy"
+          "steel",
+          "psychic",
+          "dark"
         ],
         "seMoveTypes": [
           "bug",
-          "fairy",
-          "fighting"
+          "dark",
+          "ghost"
+        ]
+      },
+      {
+        "id": "DEOXYS",
+        "form": "DEOXYS_SPEED",
+        "names": {
+          "en": "Deoxys (Speed Forme)",
+          "de": "Deoxys (Initiativeform)",
+          "fr": "Deoxys (Speed Forme)",
+          "it": "Deoxys (Forma Velocità)",
+          "ja": "デオキシス (スピードフォルム)",
+          "ko": "테오키스 (Speed Forme)",
+          "es": "Deoxys (Forma Velocidad)"
+        },
+        "types": [
+          "psychic"
+        ],
+        "resistorTypes": [
+          "steel",
+          "psychic",
+          "dark"
+        ],
+        "seMoveTypes": [
+          "bug",
+          "dark",
+          "ghost"
+        ]
+      },
+      {
+        "id": "DEOXYS",
+        "form": "DEOXYS",
+        "names": {
+          "en": "Deoxys",
+          "de": "Deoxys",
+          "fr": "Deoxys",
+          "it": "Deoxys",
+          "ja": "デオキシス",
+          "ko": "테오키스",
+          "es": "Deoxys"
+        },
+        "types": [
+          "psychic"
+        ],
+        "resistorTypes": [
+          "steel",
+          "psychic",
+          "dark"
+        ],
+        "seMoveTypes": [
+          "bug",
+          "dark",
+          "ghost"
         ]
       }
     ],
     "lvl3": [
       {
-        "id": "MAROWAK",
-        "form": "MAROWAK_ALOLA",
+        "id": "ESPEON",
+        "form": "ESPEON_GOFEST_2024_SSCARF",
         "names": {
-          "en": "Alolan Marowak",
-          "de": "Alola-Knogga",
-          "fr": "Ossatueur d'Alola",
-          "it": "Marowak di Alola",
-          "ja": "アローラ ガラガラ",
-          "ko": "알로라 텅구리",
-          "es": "Marowak de Alola"
+          "en": "Espeon",
+          "de": "Psiana",
+          "fr": "Mentali",
+          "it": "Espeon",
+          "ja": "エーフィ",
+          "ko": "에브이",
+          "es": "Espeon"
         },
         "types": [
-          "fire",
-          "ghost"
+          "psychic"
         ],
         "resistorTypes": [
-          "normal",
-          "rock",
-          "fire",
-          "water",
-          "dragon",
+          "steel",
+          "psychic",
           "dark"
         ],
         "seMoveTypes": [
+          "bug",
           "dark",
-          "ghost",
-          "ground",
-          "rock",
-          "water"
+          "ghost"
         ]
       },
       {
-        "id": "LIEPARD",
-        "form": "LIEPARD",
+        "id": "UMBREON",
+        "form": "UMBREON_GOFEST_2024_MSCARF",
         "names": {
-          "en": "Liepard",
-          "de": "Kleoparda",
-          "fr": "Léopardus",
-          "it": "Liepard",
-          "ja": "レパルダス",
-          "ko": "레파르다스",
-          "es": "Liepard"
+          "en": "Umbreon",
+          "de": "Nachtara",
+          "fr": "Noctali",
+          "it": "Umbreon",
+          "ja": "ブラッキー",
+          "ko": "블래키",
+          "es": "Umbreon"
         },
         "types": [
           "dark"
@@ -138,151 +276,58 @@
           "bug",
           "fairy",
           "fighting"
-        ]
-      },
-      {
-        "id": "GOLURK",
-        "form": "GOLURK",
-        "names": {
-          "en": "Golurk",
-          "de": "Golgantes",
-          "fr": "Golemastoc",
-          "it": "Golurk",
-          "ja": "ゴルーグ",
-          "ko": "골루그",
-          "es": "Golurk"
-        },
-        "types": [
-          "ground",
-          "ghost"
-        ],
-        "resistorTypes": [
-          "normal",
-          "flying",
-          "bug",
-          "grass",
-          "dark"
-        ],
-        "seMoveTypes": [
-          "dark",
-          "ghost",
-          "grass",
-          "ice",
-          "water"
         ]
       }
     ],
     "lvl1": [
       {
-        "id": "MEOWTH",
-        "form": "MEOWTH_ALOLA",
+        "id": "PIKACHU",
+        "form": "PIKACHU_GOFEST_2024_MTIARA",
         "names": {
-          "en": "Alolan Meowth",
-          "de": "Alola-Mauzi",
-          "fr": "Miaouss d'Alola",
-          "it": "Meowth di Alola",
-          "ja": "アローラ ニャース",
-          "ko": "알로라 나옹",
-          "es": "Meowth de Alola"
+          "en": "Pikachu",
+          "de": "Pikachu",
+          "fr": "Pikachu",
+          "it": "Pikachu",
+          "ja": "ピカチュウ",
+          "ko": "피카츄",
+          "es": "Pikachu"
         },
         "types": [
-          "dark"
+          "electric"
         ],
         "resistorTypes": [
-          "fighting",
-          "dark",
-          "fairy"
-        ],
-        "seMoveTypes": [
-          "bug",
-          "fairy",
-          "fighting"
-        ]
-      },
-      {
-        "id": "MISDREAVUS",
-        "form": "MISDREAVUS",
-        "names": {
-          "en": "Misdreavus",
-          "de": "Traunfugil",
-          "fr": "Feuforêve",
-          "it": "Misdreavus",
-          "ja": "ムウマ",
-          "ko": "무우마",
-          "es": "Misdreavus"
-        },
-        "types": [
-          "ghost"
-        ],
-        "resistorTypes": [
-          "normal",
-          "dark"
-        ],
-        "seMoveTypes": [
-          "dark",
-          "ghost"
-        ]
-      },
-      {
-        "id": "YAMASK",
-        "form": "YAMASK_GALARIAN",
-        "names": {
-          "en": "Galarian Yamask",
-          "de": "Galar-Makabaja",
-          "fr": "Tutafeh de Galar",
-          "it": "Yamask di Galar",
-          "ja": "ガラル デスマス",
-          "ko": "가라르 데스마스",
-          "es": "Yamask de Galar"
-        },
-        "types": [
           "ground",
-          "ghost"
-        ],
-        "resistorTypes": [
-          "normal",
-          "flying",
-          "bug",
           "grass",
-          "dark"
+          "electric",
+          "dragon"
         ],
         "seMoveTypes": [
-          "dark",
-          "ghost",
-          "grass",
-          "ice",
-          "water"
+          "ground"
         ]
       },
       {
-        "id": "SANDYGAST",
-        "form": "SANDYGAST",
+        "id": "PIKACHU",
+        "form": "PIKACHU_GOFEST_2024_STIARA",
         "names": {
-          "en": "Sandygast",
-          "de": "Sankabuh",
-          "fr": "Bacabouh",
-          "it": "Sandygast",
-          "ja": "スナバァ",
-          "ko": "모래꿍",
-          "es": "Sandygast"
+          "en": "Pikachu",
+          "de": "Pikachu",
+          "fr": "Pikachu",
+          "it": "Pikachu",
+          "ja": "ピカチュウ",
+          "ko": "피카츄",
+          "es": "Pikachu"
         },
         "types": [
-          "ghost",
-          "ground"
+          "electric"
         ],
         "resistorTypes": [
-          "normal",
-          "flying",
-          "bug",
+          "ground",
           "grass",
-          "dark"
+          "electric",
+          "dragon"
         ],
         "seMoveTypes": [
-          "dark",
-          "ghost",
-          "grass",
-          "ice",
-          "water"
+          "ground"
         ]
       }
     ],
@@ -513,158 +558,130 @@
   "maxBattles": {},
   "eventRaids": [
     {
-      "eventID": "deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
-      "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
+      "eventID": "mega-slowbro-in-mega-raids-december-2026",
+      "name": "Mega Slowbro in Mega Raids",
       "eventType": "raid-battles",
-      "start": "2026-11-25T06:00:00.000",
-      "end": "2026-12-01T22:00:00.000",
+      "start": "2026-12-02T06:00:00.000",
+      "end": "2026-12-08T22:00:00.000",
       "isShadow": false,
-      "isMega": false,
+      "isMega": true,
       "bosses": [
         {
-          "id": "DEOXYS",
-          "form": "DEOXYS_NORMAL",
+          "id": "SLOWBRO",
+          "form": null,
           "names": {
-            "en": "Deoxys"
+            "en": "Mega Slowbro"
           },
           "types": [
+            "water",
             "psychic"
           ],
           "resistorTypes": [
             "steel",
+            "water",
+            "grass",
             "psychic",
+            "dragon",
             "dark"
           ],
           "seMoveTypes": [
             "bug",
             "ghost",
-            "dark"
-          ]
-        },
-        {
-          "id": "DEOXYS",
-          "form": "DEOXYS_DEFENSE",
-          "names": {
-            "en": "Deoxys"
-          },
-          "types": [
-            "psychic"
-          ],
-          "resistorTypes": [
-            "steel",
-            "psychic",
-            "dark"
-          ],
-          "seMoveTypes": [
-            "bug",
-            "ghost",
-            "dark"
-          ]
-        },
-        {
-          "id": "DEOXYS",
-          "form": "DEOXYS_ATTACK",
-          "names": {
-            "en": "Deoxys"
-          },
-          "types": [
-            "psychic"
-          ],
-          "resistorTypes": [
-            "steel",
-            "psychic",
-            "dark"
-          ],
-          "seMoveTypes": [
-            "bug",
-            "ghost",
-            "dark"
-          ]
-        },
-        {
-          "id": "DEOXYS",
-          "form": "DEOXYS_SPEED",
-          "names": {
-            "en": "Deoxys"
-          },
-          "types": [
-            "psychic"
-          ],
-          "resistorTypes": [
-            "steel",
-            "psychic",
-            "dark"
-          ],
-          "seMoveTypes": [
-            "bug",
-            "ghost",
+            "grass",
+            "electric",
             "dark"
           ]
         }
       ]
     },
     {
-      "eventID": "mega-metagross-in-mega-raids-november-2026",
-      "name": "Mega Metagross in Mega Raids",
+      "eventID": "regidrago-in-5-star-raid-battles-december-2026",
+      "name": "Regidrago in 5-star Raid Battles",
       "eventType": "raid-battles",
-      "start": "2026-11-25T06:00:00.000",
-      "end": "2026-12-01T22:00:00.000",
+      "start": "2026-12-02T06:00:00.000",
+      "end": "2026-12-08T22:00:00.000",
       "isShadow": false,
-      "isMega": true,
+      "isMega": false,
       "bosses": [
         {
-          "id": "METAGROSS",
-          "form": null,
+          "id": "REGIDRAGO",
+          "form": "REGIDRAGO_NORMAL",
           "names": {
-            "en": "Mega Metagross"
+            "en": "Regidrago"
+          },
+          "types": [
+            "dragon"
+          ],
+          "resistorTypes": [
+            "steel",
+            "fairy"
+          ],
+          "seMoveTypes": [
+            "ice",
+            "dragon",
+            "fairy"
+          ]
+        }
+      ]
+    },
+    {
+      "eventID": "shadow-dialga-in-shadow-raids-december-2026",
+      "name": "Shadow Dialga in Shadow Raids",
+      "eventType": "raid-battles",
+      "start": "2026-12-02T06:00:00.000",
+      "end": "2027-01-05T22:00:00.000",
+      "isShadow": true,
+      "isMega": false,
+      "bosses": [
+        {
+          "id": "DIALGA",
+          "form": "DIALGA_NORMAL",
+          "names": {
+            "en": "Dialga"
           },
           "types": [
             "steel",
-            "psychic"
+            "dragon"
           ],
           "resistorTypes": [
             "steel",
             "fire",
             "water",
-            "electric",
-            "psychic",
-            "dark"
+            "electric"
           ],
           "seMoveTypes": [
-            "ground",
-            "ghost",
-            "fire",
-            "dark"
+            "fighting",
+            "ground"
           ]
         }
       ]
     },
     {
-      "eventID": "clefable-super-mega-raid-day-2026",
-      "name": "Clefable Super Mega Raid Day",
-      "eventType": "raid-day",
-      "start": "2026-11-28T14:00:00.000",
-      "end": "2026-11-28T17:00:00.000",
+      "eventID": "raidhour20261202",
+      "name": "Regidrago Raid Hour",
+      "eventType": "raid-hour",
+      "start": "2026-12-02T18:00:00.000",
+      "end": "2026-12-02T19:00:00.000",
       "isShadow": false,
       "isMega": false,
       "bosses": [
         {
-          "id": "CLEFABLE",
-          "form": "CLEFABLE_NORMAL",
+          "id": "REGIDRAGO",
+          "form": "REGIDRAGO_NORMAL",
           "names": {
-            "en": "Clefable"
+            "en": "Regidrago"
           },
           "types": [
-            "fairy"
+            "dragon"
           ],
           "resistorTypes": [
-            "poison",
             "steel",
-            "fire"
+            "fairy"
           ],
           "seMoveTypes": [
-            "poison",
-            "steel"
+            "ice",
+            "dragon",
+            "fairy"
           ]
         }
       ]
@@ -672,32 +689,63 @@
   ],
   "eventMaxBattles": [
     {
-      "eventID": "max-mondays-2026-11-30",
-      "name": "Dynamax Cryogonal during Max Monday",
-      "eventType": "max-mondays",
-      "start": "2026-11-30T06:00:00.000",
-      "end": "2026-11-30T21:00:00.000",
+      "eventID": "gigantamax-inteleon-max-battle-day-2026",
+      "name": "Gigantamax Inteleon Max Battle Day",
+      "eventType": "max-battles",
+      "start": "2026-12-05T14:00:00.000",
+      "end": "2026-12-05T17:00:00.000",
       "bosses": [
         {
-          "id": "CRYOGONAL",
-          "form": "CRYOGONAL_NORMAL",
+          "id": "INTELEON",
+          "form": "INTELEON_NORMAL",
           "names": {
-            "en": "Cryogonal"
+            "en": "Inteleon"
           },
           "types": [
-            "ice"
+            "water"
           ],
           "resistorTypes": [
-            "steel",
-            "fire",
             "water",
-            "ice"
+            "grass",
+            "dragon"
+          ],
+          "seMoveTypes": [
+            "grass",
+            "electric"
+          ],
+          "gigantamax": true
+        }
+      ]
+    },
+    {
+      "eventID": "max-mondays-2026-12-07",
+      "name": "Dynamax Deino during Max Monday",
+      "eventType": "max-mondays",
+      "start": "2026-12-07T06:00:00.000",
+      "end": "2026-12-07T21:00:00.000",
+      "bosses": [
+        {
+          "id": "DEINO",
+          "form": "DEINO_NORMAL",
+          "names": {
+            "en": "Deino"
+          },
+          "types": [
+            "dark",
+            "dragon"
+          ],
+          "resistorTypes": [
+            "fighting",
+            "steel",
+            "dark",
+            "fairy"
           ],
           "seMoveTypes": [
             "fighting",
-            "rock",
-            "steel",
-            "fire"
+            "bug",
+            "ice",
+            "dragon",
+            "fairy"
           ]
         }
       ]
