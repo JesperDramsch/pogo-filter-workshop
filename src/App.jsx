@@ -5066,10 +5066,27 @@ export function buildFilters(
 			skipped: false,
 		};
 	};
+	// One box per battle the player prepares differently. A list can hold a
+	// species several times: Deoxys stood in 5-star raids as its Normal, Attack,
+	// Defense and Speed formes, all Psychic. Those built four boxes with the
+	// same species, the same label and the same string. Entries that agree on
+	// all three are one box, the first one's. Formes that differ in anything a
+	// reader can see stay apart: Tauros's breeds by their types, an event's
+	// regional forms by their label, Mega Charizard X and Y by their name.
+	// The snapshot keeps every boss: the fetcher dedupes events by form.
+	const foldSameBoxes = (entries) => {
+		const seen = new Set();
+		return entries.filter((e) => {
+			const box = JSON.stringify([e.id, e.name, e.clause]);
+			if (seen.has(box)) return false;
+			seen.add(box);
+			return true;
+		});
+	};
 	const buildBossTiers = (tieredBosses, opts) => {
 		const out = {};
 		for (const [tier, list] of Object.entries(tieredBosses || {})) {
-			out[tier] = list.map((b) => buildBossEntry(b, opts));
+			out[tier] = foldSameBoxes(list.map((b) => buildBossEntry(b, opts)));
 		}
 		return out;
 	};
@@ -5087,7 +5104,7 @@ export function buildFilters(
 		eventType: event.eventType,
 		start: event.start,
 		end: event.end,
-		bosses: (event.bosses || []).map((b) => buildBossEntry(b, { ...opts, name: eventBossName(b) })),
+		bosses: foldSameBoxes((event.bosses || []).map((b) => buildBossEntry(b, { ...opts, name: eventBossName(b) }))),
 	});
 	const eventRaidFilters = (raidBosses.eventRaids || []).map((event) => ({
 		...eventBossGroup(event),
@@ -12119,7 +12136,8 @@ function BossCollapsible({
 		if (!raidPlan) return boxes;
 		const keys = bossBoxKeys(bosses);
 		return (bosses || []).map((boss, i) => {
-			// Formes listed back to back (Deoxys) share one answer: show it once.
+			// Bosses of one name listed back to back share one answer: show it
+			// once. (Formes with the same counter are already one box.)
 			const repeat = i > 0 && bosses[i - 1].names?.en && bosses[i - 1].names.en === boss.names?.en;
 			const line = repeat ? null : raidPlan.lineFor(boss);
 			return (

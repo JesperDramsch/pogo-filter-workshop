@@ -30,17 +30,14 @@ export function makeTFn(locale) {
   };
 }
 
-// One list of bosses as {key: clause}, one entry per boss.
+// One list of the app's boss boxes as {key: clause}, one entry per box.
 //
-// The key is bossBoxKeys', the one the raid and Max Battle panels give each
-// box, because a boss's id is its species and one list can hold a species
-// several times: four Deoxys formes stood in lvl5 from 2026-11-27, Mega
-// Charizard X and Y shared an event on 2026-10-21. Keyed by the bare id, as
-// this was, those collapsed into one entry. The app had built every boss, but
-// D2 counts these keys, read the lost ones as bosses the app dropped, and
-// failed the daily sync for seven days. Where no id repeats the keys are the
-// bare ids, as before. Do not key a boss list by `id` anywhere: D20 runs a
-// rotation that repeats species on purpose.
+// A boss's id is its species, and one list can hold a species several times
+// (formes, breeds, a Mega X and Y). Never key a boss list by `id`: the entries
+// collapse, and a check that counts keys then reports bosses the app built as
+// dropped. The key is bossBoxKeys', the one the raid and Max Battle panels
+// give each box, which is the bare id wherever no id repeats.
+// check-data-filters D20 runs a rotation that repeats species on purpose.
 function bossClauses(list) {
   const keys = bossBoxKeys(list);
   return Object.fromEntries((list || []).map((b, i) => [keys[i], b.clause]));

@@ -419,34 +419,47 @@ function isStanding(standing, key, form) {
 // raid-battles events ship with extraData.raidbattles.bosses[] — preferred
 // since the names are already canonical. raid-day / raid-hour / raid-weekend
 // entries only have a marketing title, so we strip the event-type tail
-// ("Raid Day"/"Raid Hour"/"Raid Weekend"), the "Super Mega" community-day
-// qualifier (which is not a Mega-tier marker) and the leading Shadow prefix
-// (which IS a tier flag), and split multi-boss titles like
-// "Buzzwole, Pheromosa, and Xurkitree Raid Hour". A leading Mega stays on the
-// name, as it is in a raid-battles boss list: it is part of the Mega's name,
-// which buildEventEntry looks the boss up by.
+// ("Raid Day"/"Raid Hour"/"Raid Weekend"), the "Super Mega" tier words and
+// the leading Shadow prefix (a tier flag too), and split multi-boss titles
+// like "Buzzwole, Pheromosa, and Xurkitree Raid Hour". A leading Mega stays on
+// the name, as it is in a raid-battles boss list: it is part of the Mega's
+// name, which buildEventEntry looks the boss up by.
+//
+// "Super Mega" is a Mega tier. A Super Mega Raid is a raid against a
+// Mega-Evolved Pokémon (pokemongo.com/news/mega-evolution-2026-update, read
+// 2026-12-01), and its title names the species: "Clefable Super Mega Raid
+// Day" was Mega Clefable's debut. So the event is a Mega raid and each boss
+// is its species' Mega, spelled the way a raid-battles list spells one
+// ("Mega Clefable") and resolved by that name like any other event Mega. A
+// Mega the game master has no override for yet stays unresolved, as it does
+// there. The words used to be stripped as a qualifier that marks no tier,
+// which stored that event as plain Clefable, Fairy rather than Fairy/Flying,
+// outside the Mega panel.
+const SUPER_MEGA = /\bSuper\s+Mega\b/i;
+const megaNamed = (name) => (/^(?:Mega|Primal)\s/i.test(name) ? name : `Mega ${name}`);
 function parseEventBosses(event) {
   const title = event.name || "";
-  // "Super Mega" is a community-day qualifier ("Falinks Super Mega Raid Day"),
-  // not a Mega-tier marker, and a forme in brackets is part of a name
-  // ("Calyrex (Shadow Rider)"), not a Shadow one. Strip both before testing
-  // so neither trips a tier flag.
-  const cleanTitle = title.replace(/\bSuper\s+Mega\b/gi, " ").replace(/\([^()]*\)/g, " ");
+  // A forme in brackets is part of a name ("Calyrex (Shadow Rider)"), not a
+  // Shadow tier word. Strip it before testing so it trips no tier flag.
+  const cleanTitle = title.replace(/\([^()]*\)/g, " ");
   const isShadow = /\bShadow\b/i.test(cleanTitle);
   const isMega   = /\bMega\b/i.test(cleanTitle);
+  const named = SUPER_MEGA.test(cleanTitle) ? (names) => names.map(megaNamed) : (names) => names;
 
   const fromExtra = event?.extraData?.raidbattles?.bosses;
   if (Array.isArray(fromExtra) && fromExtra.length > 0) {
     return {
       isShadow, isMega,
-      names: fromExtra.map(b => b.name).filter(Boolean),
+      names: named(fromExtra.map(b => b.name).filter(Boolean)),
     };
   }
 
   // Fallback: parse the event title for raid-day / raid-hour / raid-weekend.
+  // A title that is the tier words alone ("Super Mega Raid Day", as the feed
+  // announces one before its boss is known) names no boss.
   let s = title
     .replace(/\s+Raid\s+(Day|Hour|Weekend)$/i, "")
-    .replace(/\s+Super\s+Mega$/i, "")
+    .replace(/(?:^|\s+)Super\s+Mega$/i, "")
     .replace(/^Super\s+Mega\s+/i, "")
     .replace(/^Shadow\s+/i, "");
   // Multi-boss split — try ", and ", " and ", then ", " in that order so
@@ -455,7 +468,7 @@ function parseEventBosses(event) {
     .split(/,\s*and\s+|\s+and\s+|,\s*/i)
     .map(n => n.trim())
     .filter(Boolean);
-  return { isShadow, isMega, names };
+  return { isShadow, isMega, names: named(names) };
 }
 
 // Pulls the bosses out of a Max Battle event. ScrapedDuck's max-mondays and
@@ -522,7 +535,10 @@ function resolveEventBosses(event, picks, nameIdx, allTypes, typeIdx, standing) 
 // drop the event entirely so the UI doesn't render an empty accordion.
 function buildEventEntry(event, nameIdx, allTypes, typeIdx, standing) {
   const { isShadow, isMega, names } = parseEventBosses(event);
-  if (names.length === 0) return { entry: null, status: "unresolved" };
+  if (names.length === 0) {
+    console.warn(`  ⚠ event "${event.name}": no boss named in the title, skipped`);
+    return { entry: null, status: "unresolved" };
+  }
 
   // Dedupe against the standing tier rotation so e.g. Shadow Latios doesn't
   // appear twice (once in shadow_lvl5, once as a raid-battles event).
