@@ -58,6 +58,13 @@
 //         while plain dupes still match, so the view is never empty by design;
 //         ③a (safe) is ③ AND the ladder's negations, so it still shows the
 //         plain dupe and hides a shiny
+//   D20 — a rotation that holds one species several times in one list (four
+//         Deoxys formes, both Giratina formes, three Tauros breeds, Mega
+//         Charizard X and Y) loses no boss between the fetcher's derivation,
+//         the app's builder and this file's own flattened view, in any
+//         locale. The committed snapshot only holds such a list when the game
+//         happens to run one, so without this the case is first met by the
+//         daily sync
 
 import { readFileSync } from "node:fs";
 import RAID_BOSSES from "../src/data/raid-bosses.json";
@@ -99,6 +106,19 @@ function check(label, cond, detail = "") {
 // committed snapshot's standing ones through this; D16 checks `form` itself.
 const bossShape = (boss) => Object.keys(boss).filter((k) => k !== "gigantamax" && k !== "form").sort().join(",");
 
+// The lists of a tier→boss[] family (or eventID→boss[]) whose flattened
+// {key: clause} map holds another number of entries than the data has bosses,
+// each spelled out: what the data holds, by form where a boss has one, and
+// the keys that were built. D2 and D20 report through it.
+function tiersLosingBosses(dataByList, clausesByList) {
+  return Object.entries(dataByList || {}).flatMap(([name, list]) => {
+    const keys = Object.keys(clausesByList?.[name] || {});
+    if (keys.length === list.length) return [];
+    const held = list.map((b) => b.form ?? b.id ?? b.name).join(", ");
+    return [`${name}: ${list.length} in data (${held}) → ${keys.length} built (${keys.join(", ") || "none"})`];
+  });
+}
+
 const localeNames = Object.keys(LOCALES);
 const byLocale = Object.fromEntries(localeNames.map((l) => [l, buildDataFilters(l)]));
 const FAMILIES = Object.keys(byLocale.en);
@@ -139,11 +159,15 @@ console.log("D1 — every generated clause is well formed");
 
 console.log("\nD2 — every boss / leader / cup in the data produces a clause");
 {
-  const raidBossIds = Object.values(RAID_BOSSES.raids || {}).flat().map((b) => b.id ?? b.name);
-  const raidClauseIds = Object.values(byLocale.en.raidFilters).flatMap((t) => Object.keys(t));
-  check(`raids: ${raidBossIds.length} bosses in data → ${raidClauseIds.length} clauses`,
-    raidBossIds.length > 0 && raidClauseIds.length === raidBossIds.length,
-    raidClauseIds.length !== raidBossIds.length ? "count mismatch — a boss was dropped" : "");
+  // Counted tier by tier, and a tier that comes up short is named with what
+  // went in and what came out: "20 bosses → 16 clauses" alone took a local
+  // reproduction to read, on a host the raid upstream cannot be fetched from.
+  const raidBossCount = Object.values(RAID_BOSSES.raids || {}).flat().length;
+  const raidClauseCount = Object.values(byLocale.en.raidFilters).flatMap((t) => Object.keys(t)).length;
+  const shortTiers = tiersLosingBosses(RAID_BOSSES.raids, byLocale.en.raidFilters);
+  check(`raids: ${raidBossCount} bosses in data → ${raidClauseCount} clauses`,
+    raidBossCount > 0 && shortTiers.length === 0,
+    shortTiers.length > 0 ? `a boss was dropped — ${shortTiers.join(" | ")}` : "");
   check("no raid clause is empty",
     leaves(byLocale.en.raidFilters).every((l) => l.clause.length > 0));
 
@@ -1809,6 +1833,89 @@ console.log("\nD19 — the event costume string: the trash string with exactly t
     if (!/\{title\}/.test(LOCALES[loc].messages["app.events.costume_relief.title"] || "")) bad.push("the title has no {title}");
     check(`${loc}: trash unchanged, string differs in the two scoped clauses, verdicts hold, copy present`, bad.length === 0, bad.slice(0, 4).join(" | "));
   }
+}
+
+console.log("\nD20 — a rotation that repeats a species within one list loses no boss, in any locale");
+{
+  // A boss's id is its species, and formes are where one species is several
+  // bosses. Every list keyed by the bare id is correct until the rotation puts
+  // two formes side by side, which the committed snapshot rarely does: the
+  // four Deoxys formes that entered lvl5 on 2026-11-27 collapsed into one key
+  // in this file's flattened view (scripts/lib/fixture.mjs) and D2 failed the
+  // daily sync for seven days, on bosses the app had built correctly. So this
+  // rotation repeats a species in every list, in each way the game does it:
+  // formes that share their types (Deoxys, Giratina), breeds that do not
+  // (Paldean Tauros), and two Megas of one species (Charizard). The species
+  // are picked by dex for that layout, not for any place in the rotation. The
+  // form enums are the game master's, as lily-dex-api relays them; the Mega X
+  // and Y spellings are this check's own, and nothing downstream reads them.
+  const en = (dex) => POKEMON_NAMES_DICT[String(dex)].en;
+  const ID = (dex) => en(dex).toUpperCase();
+  const lily = (dex, form, ...types) => ({ id: ID(dex), form: `${ID(dex)}_${form}`, names: { English: en(dex) }, types });
+  const raw = {
+    mega: [lily(6, "MEGA_X", "Fire", "Dragon"), lily(6, "MEGA_Y", "Fire", "Flying")],
+    lvl5: [
+      ...["NORMAL", "ATTACK", "DEFENSE", "SPEED"].map((f) => lily(386, f, "Psychic")),
+      lily(487, "ALTERED", "Ghost", "Dragon"), lily(487, "ORIGIN", "Ghost", "Dragon"),
+    ],
+    lvl3: [lily(128, "PALDEA_COMBAT", "Fighting"), lily(128, "PALDEA_BLAZE", "Fighting", "Fire"), lily(128, "PALDEA_AQUA", "Fighting", "Water")],
+  };
+  const count = (byList) => Object.values(byList).flat().length;
+
+  const raids = deriveTiered(raw, LILY_TYPES);
+  const derivedShort = Object.entries(raw).filter(([tier, list]) => (raids[tier] || []).length !== list.length).map(([tier]) => tier);
+  check(`the fetcher derives all ${count(raw)} standing bosses, a species' formes side by side`,
+    derivedShort.length === 0 && new Set(Object.values(raids).flat().map((b) => b.form)).size === count(raw),
+    derivedShort.join(", "));
+
+  // The same bosses through every list the flattened view carries: the
+  // standing raid tiers, a standing Max Battle tier and an event Max Battle.
+  const everyBoss = Object.values(raids).flat();
+  const worst = {
+    ...RAID_BOSSES,
+    raids,
+    maxBattles: { tier_5: raids.lvl5 },
+    eventMaxBattles: [{ eventID: "zz-worst", name: "worst", eventType: "max-battles", start: null, end: null, bosses: everyBoss }],
+  };
+  const DATA = {
+    raidFilters: raids,
+    maxBattleFilters: worst.maxBattles,
+    eventMaxBattleFilters: { "zz-worst": everyBoss },
+  };
+  const flat = Object.fromEntries(localeNames.map((l) => [l, buildDataFilters(l, { raidBosses: worst })]));
+
+  const lost = localeNames.flatMap((l) => Object.entries(DATA).flatMap(([fam, data]) =>
+    tiersLosingBosses(data, flat[l][fam]).map((p) => `${l}.${fam}.${p}`)));
+  check(`every locale keeps all ${count(raids)} standing raid, ${count(worst.maxBattles)} standing Max Battle and ${everyBoss.length} event Max Battle bosses`,
+    lost.length === 0, lost.slice(0, 3).join(" | "));
+
+  const pathsOf = (l) => Object.keys(DATA).flatMap((fam) => leaves(flat[l][fam], fam).map((x) => x.path)).sort().join("|");
+  const offKey = localeNames.filter((l) => pathsOf(l) !== pathsOf("en"));
+  check("the key set is identical across locales, repeats included", offKey.length === 0, offKey.join(", "));
+
+  // A key that survives must still carry its own boss's clause: an entry per
+  // boss in the app's order, none of them empty.
+  const built = buildResult("en", { raidBosses: worst });
+  const BUILT = {
+    raidFilters: built.raidFilters,
+    maxBattleFilters: built.maxBattleFilters,
+    eventMaxBattleFilters: Object.fromEntries((built.eventMaxBattleFilters || []).map((g) => [g.eventID, g.bosses])),
+  };
+  const unpaired = Object.entries(BUILT).flatMap(([fam, byList]) => Object.entries(byList || {})
+    .filter(([name, list]) => {
+      const clauses = Object.values(flat.en[fam]?.[name] || {});
+      return clauses.some((c) => !c) || clauses.join("\n") !== list.map((b) => b.clause).join("\n");
+    })
+    .map(([name]) => `${fam}.${name}`));
+  check("each key carries its own boss's clause, in the app's order, none empty",
+    Object.values(BUILT).every((byList) => Object.keys(byList || {}).length > 0) && unpaired.length === 0, unpaired.join(", "));
+
+  // Not one boss repeated: where a species' forms differ in type the counters
+  // differ, and where they share their types the counter is the same one.
+  const distinct = (tier, dex) => new Set(built.raidFilters[tier].filter((b) => b.id === ID(dex)).map((b) => b.clause)).size;
+  const shape = { tauros: distinct("lvl3", 128), megas: distinct("mega", 6), deoxys: distinct("lvl5", 386), giratina: distinct("lvl5", 487) };
+  check("three Tauros breeds and two Charizard Megas get a counter each; four Deoxys formes and two Giratina formes share theirs",
+    shape.tauros === 3 && shape.megas === 2 && shape.deoxys === 1 && shape.giratina === 1, JSON.stringify(shape));
 }
 
 console.log("\nD13 — panel titles are sentence case, panels carry a subtitle");

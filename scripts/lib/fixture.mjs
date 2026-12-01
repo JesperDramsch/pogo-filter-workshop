@@ -9,7 +9,7 @@
 // them with garbage did not fail CI.
 
 import {
-  buildFilters, mergeImportedConfig,
+  bossBoxKeys, buildFilters, mergeImportedConfig,
   DEFAULT_CONFIG, DEFAULT_HUNDOS, DEFAULT_LUCKIES,
 } from "../../src/App.jsx";
 import { LOCALES } from "../../src/i18n/index.js";
@@ -30,19 +30,32 @@ export function makeTFn(locale) {
   };
 }
 
-// Flattens a tier→boss[] map to tier→{bossId: clause} for compact snapshots.
+// One list of bosses as {key: clause}, one entry per boss.
+//
+// The key is bossBoxKeys', the one the raid and Max Battle panels give each
+// box, because a boss's id is its species and one list can hold a species
+// several times: four Deoxys formes stood in lvl5 from 2026-11-27, Mega
+// Charizard X and Y shared an event on 2026-10-21. Keyed by the bare id, as
+// this was, those collapsed into one entry. The app had built every boss, but
+// D2 counts these keys, read the lost ones as bosses the app dropped, and
+// failed the daily sync for seven days. Where no id repeats the keys are the
+// bare ids, as before. Do not key a boss list by `id` anywhere: D20 runs a
+// rotation that repeats species on purpose.
+function bossClauses(list) {
+  const keys = bossBoxKeys(list);
+  return Object.fromEntries((list || []).map((b, i) => [keys[i], b.clause]));
+}
+
+// Flattens a tier→boss[] map to tier→{bossKey: clause} for compact snapshots.
 function flattenBossMap(byTier) {
   const out = {};
-  for (const [tier, list] of Object.entries(byTier || {})) {
-    out[tier] = Object.fromEntries((list || []).map(b => [b.id, b.clause]));
-  }
+  for (const [tier, list] of Object.entries(byTier || {})) out[tier] = bossClauses(list);
   return out;
 }
 
-// Flattens dated event groups to eventID→{bossId: clause}, the same leaf shape.
+// Flattens dated event groups to eventID→{bossKey: clause}, the same leaf shape.
 function flattenEventGroups(groups) {
-  return Object.fromEntries((groups || []).map(g =>
-    [g.eventID, Object.fromEntries((g.bosses || []).map(b => [b.id, b.clause]))]));
+  return Object.fromEntries((groups || []).map(g => [g.eventID, bossClauses(g.bosses)]));
 }
 
 // The config every real user actually runs. App.jsx loads persisted config
@@ -131,9 +144,10 @@ function typedGruntClauses(g) {
 }
 
 // The data-derived filter families, exposed for the property checks. Shapes
-// mirror what the UI consumes.
-export function buildDataFilters(locale) {
-  const result = buildResult(locale);
+// mirror what the UI consumes. `opts` are buildResult's, so a check can build
+// the families off a stand-in for raid-bosses.json.
+export function buildDataFilters(locale, opts) {
+  const result = buildResult(locale, opts);
   return {
     raidFilters: flattenBossMap(result.raidFilters),
     maxBattleFilters: flattenBossMap(result.maxBattleFilters),
