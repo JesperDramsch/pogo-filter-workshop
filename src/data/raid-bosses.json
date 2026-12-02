@@ -1,120 +1,35 @@
 {
-  "fetchedAt": "2026-12-01T23:54:14.190Z",
+  "fetchedAt": "2026-12-02T02:55:10.884Z",
   "raids": {
     "mega": [
       {
-        "id": "BEEDRILL",
-        "form": "BEEDRILL_MEGA",
+        "id": "METAGROSS",
+        "form": "METAGROSS_MEGA",
         "names": {
-          "en": "Mega Beedrill",
-          "de": "Mega-Bibor",
-          "fr": "Méga-Dardargnan",
-          "it": "MegaBeedrill",
-          "ja": "メガスピアー",
-          "ko": "메가독침붕",
-          "es": "Mega-Beedrill"
+          "en": "Mega Metagross",
+          "de": "Mega-Metagross",
+          "fr": "Méga-Métalosse",
+          "it": "MegaMetagross",
+          "ja": "メガメタグロス",
+          "ko": "메가메타그로스",
+          "es": "Mega-Metagross"
         },
         "types": [
-          "bug",
-          "poison"
-        ],
-        "resistorTypes": [
-          "fighting",
-          "flying",
-          "poison",
-          "ground",
-          "rock",
-          "ghost",
           "steel",
-          "fire"
-        ],
-        "seMoveTypes": [
-          "fire",
-          "flying",
-          "psychic",
-          "rock"
-        ]
-      },
-      {
-        "id": "HOUNDOOM",
-        "form": "HOUNDOOM_MEGA",
-        "names": {
-          "en": "Mega Houndoom",
-          "de": "Mega-Hundemon",
-          "fr": "Méga-Démolosse",
-          "it": "MegaHoundoom",
-          "ja": "メガヘルガー",
-          "ko": "메가헬가",
-          "es": "Mega-Houndoom"
-        },
-        "types": [
-          "dark",
-          "fire"
+          "psychic"
         ],
         "resistorTypes": [
-          "fighting",
-          "rock",
+          "steel",
           "fire",
           "water",
-          "dragon",
-          "dark",
-          "fairy"
-        ],
-        "seMoveTypes": [
-          "fighting",
-          "ground",
-          "rock",
-          "water"
-        ]
-      },
-      {
-        "id": "SABLEYE",
-        "form": "SABLEYE_MEGA",
-        "names": {
-          "en": "Mega Sableye",
-          "de": "Mega-Zobiris",
-          "fr": "Méga-Ténéfix",
-          "it": "MegaSableye",
-          "ja": "メガヤミラミ",
-          "ko": "메가깜까미",
-          "es": "Mega-Sableye"
-        },
-        "types": [
-          "dark",
-          "ghost"
-        ],
-        "resistorTypes": [
-          "normal",
-          "fighting",
-          "dark",
-          "fairy"
-        ],
-        "seMoveTypes": [
-          "fairy"
-        ]
-      },
-      {
-        "id": "MANECTRIC",
-        "form": "MANECTRIC_MEGA",
-        "names": {
-          "en": "Mega Manectric",
-          "de": "Mega-Voltenso",
-          "fr": "Méga-Élecsprint",
-          "it": "MegaManectric",
-          "ja": "メガライボルト",
-          "ko": "메가썬더볼트",
-          "es": "Mega-Manectric"
-        },
-        "types": [
-          "electric"
-        ],
-        "resistorTypes": [
-          "ground",
-          "grass",
           "electric",
-          "dragon"
+          "psychic",
+          "dark"
         ],
         "seMoveTypes": [
+          "dark",
+          "fire",
+          "ghost",
           "ground"
         ]
       }
@@ -227,16 +142,125 @@
     ],
     "lvl3": [
       {
-        "id": "ESPEON",
-        "form": "ESPEON_GOFEST_2024_SSCARF",
+        "id": "CLEFABLE",
+        "form": "CLEFABLE",
         "names": {
-          "en": "Espeon",
-          "de": "Psiana",
-          "fr": "Mentali",
-          "it": "Espeon",
-          "ja": "エーフィ",
-          "ko": "에브이",
-          "es": "Espeon"
+          "en": "Clefable",
+          "de": "Pixi",
+          "fr": "Mélodelfe",
+          "it": "Clefable",
+          "ja": "ピクシー",
+          "ko": "픽시",
+          "es": "Clefable"
+        },
+        "types": [
+          "fairy"
+        ],
+        "resistorTypes": [
+          "poison",
+          "steel",
+          "fire"
+        ],
+        "seMoveTypes": [
+          "poison",
+          "steel"
+        ]
+      },
+      {
+        "id": "DRAMPA",
+        "form": "DRAMPA",
+        "names": {
+          "en": "Drampa",
+          "de": "Sen-Long",
+          "fr": "Draïeul",
+          "it": "Drampa",
+          "ja": "ジジーロン",
+          "ko": "할비롱",
+          "es": "Drampa"
+        },
+        "types": [
+          "normal",
+          "dragon"
+        ],
+        "resistorTypes": [
+          "rock",
+          "ghost",
+          "steel",
+          "fairy"
+        ],
+        "seMoveTypes": [
+          "dragon",
+          "fairy",
+          "fighting",
+          "ice"
+        ]
+      },
+      {
+        "id": "WYRDEER",
+        "form": "WYRDEER",
+        "names": {
+          "en": "Wyrdeer",
+          "de": "Damythir",
+          "fr": "Cerbyllin",
+          "it": "Wyrdeer",
+          "ja": "アヤシシ",
+          "ko": "신비록",
+          "es": "Wyrdeer"
+        },
+        "types": [
+          "normal",
+          "psychic"
+        ],
+        "resistorTypes": [
+          "rock",
+          "ghost",
+          "steel",
+          "psychic",
+          "dark"
+        ],
+        "seMoveTypes": [
+          "bug",
+          "dark"
+        ]
+      }
+    ],
+    "lvl1": [
+      {
+        "id": "STARYU",
+        "form": "STARYU",
+        "names": {
+          "en": "Staryu",
+          "de": "Sterndu",
+          "fr": "Stari",
+          "it": "Staryu",
+          "ja": "ヒトデマン",
+          "ko": "별가사리",
+          "es": "Staryu"
+        },
+        "types": [
+          "water"
+        ],
+        "resistorTypes": [
+          "water",
+          "grass",
+          "dragon"
+        ],
+        "seMoveTypes": [
+          "electric",
+          "grass"
+        ]
+      },
+      {
+        "id": "MUNNA",
+        "form": "MUNNA",
+        "names": {
+          "en": "Munna",
+          "de": "Somniam",
+          "fr": "Munna",
+          "it": "Munna",
+          "ja": "ムンナ",
+          "ko": "몽나",
+          "es": "Munna"
         },
         "types": [
           "psychic"
@@ -253,81 +277,53 @@
         ]
       },
       {
-        "id": "UMBREON",
-        "form": "UMBREON_GOFEST_2024_MSCARF",
+        "id": "GOTHITA",
+        "form": "GOTHITA",
         "names": {
-          "en": "Umbreon",
-          "de": "Nachtara",
-          "fr": "Noctali",
-          "it": "Umbreon",
-          "ja": "ブラッキー",
-          "ko": "블래키",
-          "es": "Umbreon"
+          "en": "Gothita",
+          "de": "Mollimorba",
+          "fr": "Scrutella",
+          "it": "Gothita",
+          "ja": "ゴチム",
+          "ko": "고디탱",
+          "es": "Gothita"
         },
         "types": [
-          "dark"
+          "psychic"
         ],
         "resistorTypes": [
-          "fighting",
-          "dark",
-          "fairy"
+          "steel",
+          "psychic",
+          "dark"
         ],
         "seMoveTypes": [
           "bug",
-          "fairy",
-          "fighting"
-        ]
-      }
-    ],
-    "lvl1": [
-      {
-        "id": "PIKACHU",
-        "form": "PIKACHU_GOFEST_2024_MTIARA",
-        "names": {
-          "en": "Pikachu",
-          "de": "Pikachu",
-          "fr": "Pikachu",
-          "it": "Pikachu",
-          "ja": "ピカチュウ",
-          "ko": "피카츄",
-          "es": "Pikachu"
-        },
-        "types": [
-          "electric"
-        ],
-        "resistorTypes": [
-          "ground",
-          "grass",
-          "electric",
-          "dragon"
-        ],
-        "seMoveTypes": [
-          "ground"
+          "dark",
+          "ghost"
         ]
       },
       {
-        "id": "PIKACHU",
-        "form": "PIKACHU_GOFEST_2024_STIARA",
+        "id": "KOMALA",
+        "form": "KOMALA",
         "names": {
-          "en": "Pikachu",
-          "de": "Pikachu",
-          "fr": "Pikachu",
-          "it": "Pikachu",
-          "ja": "ピカチュウ",
-          "ko": "피카츄",
-          "es": "Pikachu"
+          "en": "Komala",
+          "de": "Koalelu",
+          "fr": "Dodoala",
+          "it": "Komala",
+          "ja": "ネッコアラ",
+          "ko": "자말라",
+          "es": "Komala"
         },
         "types": [
-          "electric"
+          "normal"
         ],
         "resistorTypes": [
-          "ground",
-          "grass",
-          "electric",
-          "dragon"
+          "rock",
+          "ghost",
+          "steel"
         ],
         "seMoveTypes": [
-          "ground"
+          "fighting"
         ]
       }
     ],
