@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Pulls the live event feed from zhenga8533/leak-duck, keeps events that carry
+// Pulls the live event feed from pokelitee/leak-duck, keeps events that carry
 // a wild-spawn list within a current/upcoming/just-ended window, resolves each
 // spawn's English name to a base dex number, and writes a slim artifact at
 // src/data/events.json that App.jsx imports at build time.
@@ -84,6 +84,14 @@
 // the sync summary shows against the Events row. Events that aged past
 // retention do not count as missing: the daily sync is meant to drop those.
 //
+// FEED HEALTH: a feed that keeps committing can still have stopped adding
+// events (scripts/lib/leak-duck.mjs has the November 2026 case). Each run reads
+// leak-duck's own update-job status, the README badge, and writes it as
+// `feedHealth: { status, since }`. A failing job prints a ⚠ line, which the
+// sync summary folds in, every day it stays red; the Sorting area shows it to
+// the user next to the event data's sync age. The read is soft: when it fails,
+// the previous record is kept and the sync goes on.
+//
 // Flags:
 //   --offline-ok     tolerate fetch failures, and a refused result, if
 //                    src/data/events.json exists (the build uses the cache).
@@ -103,6 +111,7 @@ import { isTakeoverEvent } from "./lib/rocket-takeover.mjs";
 import { fetchGameMaster, mechanicsBatchFloor, warnIfStale } from "./lib/game-master.mjs";
 import { buildNameIndex as buildFormIndex, resolveBossKey } from "./fetch-raid-bosses.mjs";
 import { unrecognisedBonuses } from "../src/bonus-nudges.js";
+import { LEAK_DUCK_EVENTS_URL, LEAK_DUCK_REPO, LEAK_DUCK_WORKFLOW, fetchLeakDuckStatus, nextFeedHealth } from "./lib/leak-duck.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
@@ -111,8 +120,7 @@ const OUT_PATH = resolve(DATA_DIR, "events.json");
 const CD_PATH = resolve(DATA_DIR, "community-days.json");
 const NAMES_PATH = resolve(ROOT, "src/locales/pokemon-names.json");
 
-const EVENTS_URL =
-  "https://raw.githubusercontent.com/zhenga8533/leak-duck/refs/heads/data/events.json";
+const EVENTS_URL = LEAK_DUCK_EVENTS_URL;
 
 // Single-species, weekly, 1-hour cards add noise without a real "sort my
 // collection" payoff — the user opted to exclude them.
@@ -500,6 +508,15 @@ function writeCommunityDays(feed, nameIdx, reportUnparseable) {
   return unresolved.filter((cd) => cd.date > LEGACY_THROUGH && !known.has(`${cd.date}|${cd.event.toLowerCase()}`));
 }
 
+// The sync-log line for a failing upstream job, or null. Starts with ⚠ so the
+// sync summary folds it into its warnings (collectWarnings), and stays short:
+// the summary caps a warning at 200 characters.
+export function feedHealthWarning(feedHealth) {
+  if (feedHealth?.status !== "failing") return null;
+  const since = typeof feedHealth.since === "string" ? feedHealth.since.slice(0, 10) : "?";
+  return `⚠  leak-duck's ${LEAK_DUCK_WORKFLOW} job is failing (seen since ${since}): new events may be missing. github.com/${LEAK_DUCK_REPO}/actions`;
+}
+
 // The shrink guard's decision, in the shape of the raid fetcher's
 // guardEmptiedFamilies: the measurement from shrunkEvents, plus whether to
 // write and how to exit. A refused result is never written; under --offline-ok
@@ -561,6 +578,18 @@ async function main() {
 
   const now = Date.now();
   const previous = readPreviousJson(OUT_PATH);
+
+  // Upstream's own health (FEED HEALTH in the header), before anything else
+  // can return early: a failing job is worth the ⚠ line even on a day the
+  // guards below keep the cache.
+  console.log("→ Reading leak-duck's update-job status");
+  const leakDuckStatus = await fetchLeakDuckStatus({
+    userAgent: "pogo-filter-workshop events-fetcher/1.0",
+    warn: (why) => console.warn(`⚠  leak-duck status unreadable (${why}); keeping the previous feedHealth`),
+  });
+  const feedHealth = nextFeedHealth(previous?.feedHealth, leakDuckStatus, new Date(now).toISOString());
+  const healthLine = feedHealthWarning(feedHealth);
+  if (healthLine) console.warn(healthLine);
 
   // Spawn types (see the header): soft, so a mirror outage carries the
   // previous snapshot's forms instead of failing the sync.
@@ -701,7 +730,9 @@ async function main() {
     console.log("  ↺ content unchanged — preserving previous fetchedAt");
   }
 
-  writeJson(OUT_PATH, { fetchedAt, ...newContent });
+  // feedHealth sits outside the fetchedAt comparison above: fetchedAt says when
+  // the events last moved, feedHealth whether the source can still move them.
+  writeJson(OUT_PATH, { fetchedAt, ...(feedHealth ? { feedHealth } : {}), ...newContent });
   console.log(`✓ wrote ${OUT_PATH}`);
   console.log(`  events: ${eventsOut.length} surfaced · ${events.carriedIds.length} carried over · ${skippedNoSpawns} without spawns · ${skippedWindow} outside window · ${skippedCategory} skipped categories · ${unparseable.size} unparseable windows · ${unmappedVenues.size} without venue · ${totalUnresolved} unresolved spawn names`);
   console.log(`  egg pools: ${eggPoolsOut.length} surfaced · ${eggPools.carriedIds.length} carried over`);

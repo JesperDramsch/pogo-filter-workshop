@@ -1723,6 +1723,8 @@
   "app.buddy_quest.filter_label_raids": "Copains possibles pour ces raids",
   "app.buddy_quest.filter_hint": "Tes Pokémon des espèces ci-dessus qui évoluent encore via une quête. Prends-en un comme copain avant de partir.",
   "app.sort.intro": "Les keepers d'abord : dans chaque pile, mets en favori ou étiquette ce qui a un rôle. La boîte des restes contient alors ce qu'aucune étape IV, chromatique, évolution, fond ou chanceux n'a gardé, prêt à transférer après un coup d'œil ; tout le reste sans favori ni étiquette attend derrière un volet.",
+  "app.sort.feed.synced": "Données d'événements : dernière sync {age}",
+  "app.sort.feed.failing": "La source des données d'événements signale une erreur depuis au moins {since}. Il se peut que de nouveaux événements manquent ici.",
   "app.sort.ends": "finit {when}",
   "app.sort.ended": "fini {when}",
   "app.sort.starts": "commence {when}",
@@ -1971,6 +1973,8 @@
   "app.filter.friend_collect_suggest_more": "autres sets",
   "app.changelog.entry.sync_link.title": "Passe ta configuration sur un autre appareil avec un lien",
   "app.changelog.entry.sync_link.body": "Les paramètres ont une nouvelle section, « Passer sur un autre appareil ». Copie le lien de transfert et envoie-le-toi : il contient les mêmes données que le fichier de sauvegarde, dans le lien lui-même, et n'atteint aucun serveur. Sur l'autre appareil, l'appli montre ce qui changerait (100% et chanceux par nom, copains d'échange, étiquettes, paramètres) et ne remplace les données que lorsque tu confirmes. Si cet appareil a des modifications plus récentes que le lien, elle te prévient d'abord. Sur iPhone et iPad, l'appli de l'écran d'accueil garde ses propres données : colle le lien dans ses paramètres.",
+  "app.changelog.entry.event_feed_health.title": "Tri indique quand des données d'événements peuvent manquer",
+  "app.changelog.entry.event_feed_health.body": "En haut de l'onglet Tri, on peut désormais voir la date de la dernière modification des données d'événements. Ces événements proviennent d'un scraper communautaire de Leek Duck. Lorsque la tâche de mise à jour de ce dernier échoue, l'application continue de se synchroniser mais les nouveaux événements cessent d'arriver, ce qui a masqué un événement entier pendant plusieurs jours fin novembre 2026. L'application vérifie désormais l'état du scraper à chaque synchronisation et affiche un message d'avertissement lorsqu'une erreur est signalée ; ainsi, un événement manquant ne donne plus l'impression d'une semaine calme.",
   "app.changelog.entry.friend_cleanup.title": "Nettoie les tags dont tes amis n’ont plus besoin, trouve les sets d’événement",
   "app.changelog.entry.friend_cleanup.body": "Quand le nouveau lien d’un ami retire des espèces de sa liste, l’app dit maintenant lesquelles, et chaque partenaire d’échange reçoit un second string sous Échanges & amis : tout ce qui est tagué pour cette personne et n’est plus sur sa liste. Retire le tag et il revient dans tes filtres habituels de tri et d’échange. Ton bloc « Fais collecter tes amis pour toi » ouvre maintenant le groupe Amis, avec un bouton vers ta liste. Dans ses réglages, les sets d’événements et d’œufs de la semaine sont en tête au lieu d’être cachés, et chaque string « attraper pour » a un bouton pour modifier sa liste."
 }

@@ -8380,6 +8380,7 @@ export default function App() {
 	const sortingView = (
 		<div className='space-y-8'>
 			<p className='mono text-xs text-[#8B98A5] leading-relaxed'>{t('app.sort.intro')}</p>
+			<EventFeedStatus fetchedAt={eventsFetchedAt} health={EVENTS.feedHealth} t={t} locale={locale} />
 			{(recentEvents.length > 0 || floatedHere.length > 0) && (
 				<section aria-labelledby='sort-now' className='rounded-lg p-3 sm:p-4 space-y-3 border border-[#5EAFC5]/30 bg-gradient-to-br from-[#5EAFC5]/10 via-transparent to-[#27AE60]/10'>
 					<h3 id='sort-now' className='mono text-xs uppercase tracking-widest text-[#5EAFC5] font-semibold'>
@@ -11818,6 +11819,31 @@ function formatSyncAge(iso, t) {
 	if (hours < 48) return t('app.filter.last_sync_hours', { params: { hours } });
 	const days = Math.floor(hours / 24);
 	return t('app.filter.last_sync_days', { params: { days } });
+}
+
+// How fresh the event data is, at the top of the Sorting area. `fetchedAt` is
+// when the events last moved (scripts/fetch-events.mjs keeps it while nothing
+// changes). `health` is the source's own update-job status at the last sync
+// (scripts/lib/leak-duck.mjs): when that job fails, our sync still runs and the
+// age still looks recent, but new events stop arriving. So a failing job gets
+// a notice of its own, shown whether or not any event pile is up.
+function EventFeedStatus({ fetchedAt, health, t, locale }) {
+	const age = formatSyncAge(fetchedAt, t);
+	const synced = age ? t('app.sort.feed.synced', { params: { age } }) : null;
+	if (health?.status === 'failing') {
+		const sinceMs = Date.parse(health.since);
+		const since = Number.isFinite(sinceMs)
+			? new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'short' }).format(sinceMs)
+			: String(health.since || '').slice(0, 10);
+		return (
+			<p className='mono text-xs text-[#E6EDF3] border border-[#E67E22]/40 bg-[#E67E22]/10 rounded-sm px-3 py-2 leading-relaxed'>
+				{t('app.sort.feed.failing', { params: { since } })}
+				{synced && <span className='text-[#8B98A5]'> · {synced}</span>}
+			</p>
+		);
+	}
+	if (!synced) return null;
+	return <p className='mono text-xs text-[#8090A0]'>{synced}</p>;
 }
 
 // Formats a raid-event time window as a short teaser string for the

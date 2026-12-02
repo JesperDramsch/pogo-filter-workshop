@@ -1,5 +1,9 @@
 {
   "fetchedAt": "2026-12-01T23:54:17.182Z",
+  "feedHealth": {
+    "status": "failing",
+    "since": "2026-12-02T15:26:04.189Z"
+  },
   "events": [
     {
       "id": "timed-research-pok-mon-go-and-duolingo-timed-research-2026-11-17t10-00-00",

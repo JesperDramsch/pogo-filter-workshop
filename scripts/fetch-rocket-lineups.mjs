@@ -89,6 +89,7 @@ import {
   warnIfStale,
 } from "./lib/game-master.mjs";
 import { loadNameDict } from "./lib/species-dex.mjs";
+import { LEAK_DUCK_EVENTS_URL } from "./lib/leak-duck.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
@@ -101,7 +102,7 @@ const ENDPOINTS = {
   types:  "https://mknepprath.github.io/lily-dex-api/types.json",
   // Only read for takeover detection: leak-duck's feed carries each event's
   // bonus list, which is the steadier takeover signal (see rocket-takeover.mjs).
-  events: "https://raw.githubusercontent.com/zhenga8533/leak-duck/refs/heads/data/events.json",
+  events: LEAK_DUCK_EVENTS_URL,
   // Fallback for takeover detection (titles only).
   eventsFallback: "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/events.min.json",
 };
