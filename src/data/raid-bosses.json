@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T02:55:10.884Z",
+  "fetchedAt": "2026-12-03T07:43:18.034Z",
   "raids": {
     "mega": [
       {
@@ -142,100 +142,16 @@
     ],
     "lvl3": [
       {
-        "id": "CLEFABLE",
-        "form": "CLEFABLE",
+        "id": "PYUKUMUKU",
+        "form": "PYUKUMUKU",
         "names": {
-          "en": "Clefable",
-          "de": "Pixi",
-          "fr": "Mélodelfe",
-          "it": "Clefable",
-          "ja": "ピクシー",
-          "ko": "픽시",
-          "es": "Clefable"
-        },
-        "types": [
-          "fairy"
-        ],
-        "resistorTypes": [
-          "poison",
-          "steel",
-          "fire"
-        ],
-        "seMoveTypes": [
-          "poison",
-          "steel"
-        ]
-      },
-      {
-        "id": "DRAMPA",
-        "form": "DRAMPA",
-        "names": {
-          "en": "Drampa",
-          "de": "Sen-Long",
-          "fr": "Draïeul",
-          "it": "Drampa",
-          "ja": "ジジーロン",
-          "ko": "할비롱",
-          "es": "Drampa"
-        },
-        "types": [
-          "normal",
-          "dragon"
-        ],
-        "resistorTypes": [
-          "rock",
-          "ghost",
-          "steel",
-          "fairy"
-        ],
-        "seMoveTypes": [
-          "dragon",
-          "fairy",
-          "fighting",
-          "ice"
-        ]
-      },
-      {
-        "id": "WYRDEER",
-        "form": "WYRDEER",
-        "names": {
-          "en": "Wyrdeer",
-          "de": "Damythir",
-          "fr": "Cerbyllin",
-          "it": "Wyrdeer",
-          "ja": "アヤシシ",
-          "ko": "신비록",
-          "es": "Wyrdeer"
-        },
-        "types": [
-          "normal",
-          "psychic"
-        ],
-        "resistorTypes": [
-          "rock",
-          "ghost",
-          "steel",
-          "psychic",
-          "dark"
-        ],
-        "seMoveTypes": [
-          "bug",
-          "dark"
-        ]
-      }
-    ],
-    "lvl1": [
-      {
-        "id": "STARYU",
-        "form": "STARYU",
-        "names": {
-          "en": "Staryu",
-          "de": "Sterndu",
-          "fr": "Stari",
-          "it": "Staryu",
-          "ja": "ヒトデマン",
-          "ko": "별가사리",
-          "es": "Staryu"
+          "en": "Pyukumuku",
+          "de": "Gufa",
+          "fr": "Concombaffe",
+          "it": "Pyukumuku",
+          "ja": "ナマコブシ",
+          "ko": "해무기",
+          "es": "Pyukumuku"
         },
         "types": [
           "water"
@@ -249,70 +165,229 @@
           "electric",
           "grass"
         ]
-      },
+      }
+    ],
+    "lvl1": [
       {
-        "id": "MUNNA",
-        "form": "MUNNA",
+        "id": "DIGLETT",
+        "form": "DIGLETT_ALOLA",
         "names": {
-          "en": "Munna",
-          "de": "Somniam",
-          "fr": "Munna",
-          "it": "Munna",
-          "ja": "ムンナ",
-          "ko": "몽나",
-          "es": "Munna"
+          "en": "Alolan Diglett",
+          "de": "Alola-Digda",
+          "fr": "Taupiqueur d'Alola",
+          "it": "Diglett di Alola",
+          "ja": "アローラ ディグダ",
+          "ko": "알로라 디그다",
+          "es": "Diglett de Alola"
         },
         "types": [
-          "psychic"
+          "ground",
+          "steel"
         ],
         "resistorTypes": [
-          "steel",
-          "psychic",
-          "dark"
+          "flying",
+          "bug",
+          "water",
+          "grass"
         ],
         "seMoveTypes": [
-          "bug",
-          "dark",
-          "ghost"
+          "fighting",
+          "fire",
+          "ground",
+          "water"
         ]
       },
       {
-        "id": "GOTHITA",
-        "form": "GOTHITA",
+        "id": "FRILLISH",
+        "form": "FRILLISH_FEMALE",
         "names": {
-          "en": "Gothita",
-          "de": "Mollimorba",
-          "fr": "Scrutella",
-          "it": "Gothita",
-          "ja": "ゴチム",
-          "ko": "고디탱",
-          "es": "Gothita"
+          "en": "Frillish (Female)",
+          "de": "Quabbel (Weiblich)",
+          "fr": "Viskuse (Femelle)",
+          "it": "Frillish (Femmina)",
+          "ja": "プルリル (メス)",
+          "ko": "탱그릴 (암컷의 모습)",
+          "es": "Frillish (Hembra)"
         },
         "types": [
-          "psychic"
+          "water",
+          "ghost"
         ],
         "resistorTypes": [
-          "steel",
-          "psychic",
+          "normal",
+          "water",
+          "grass",
+          "dragon",
           "dark"
         ],
         "seMoveTypes": [
-          "bug",
           "dark",
-          "ghost"
+          "electric",
+          "ghost",
+          "grass"
         ]
       },
       {
-        "id": "KOMALA",
-        "form": "KOMALA",
+        "id": "FRILLISH",
+        "form": "FRILLISH",
         "names": {
-          "en": "Komala",
-          "de": "Koalelu",
-          "fr": "Dodoala",
-          "it": "Komala",
-          "ja": "ネッコアラ",
-          "ko": "자말라",
-          "es": "Komala"
+          "en": "Frillish",
+          "de": "Quabbel",
+          "fr": "Viskuse",
+          "it": "Frillish",
+          "ja": "プルリル",
+          "ko": "탱그릴",
+          "es": "Frillish"
+        },
+        "types": [
+          "water",
+          "ghost"
+        ],
+        "resistorTypes": [
+          "normal",
+          "water",
+          "grass",
+          "dragon",
+          "dark"
+        ],
+        "seMoveTypes": [
+          "dark",
+          "electric",
+          "ghost",
+          "grass"
+        ]
+      },
+      {
+        "id": "SANDYGAST",
+        "form": "SANDYGAST",
+        "names": {
+          "en": "Sandygast",
+          "de": "Sankabuh",
+          "fr": "Bacabouh",
+          "it": "Sandygast",
+          "ja": "スナバァ",
+          "ko": "모래꿍",
+          "es": "Sandygast"
+        },
+        "types": [
+          "ghost",
+          "ground"
+        ],
+        "resistorTypes": [
+          "normal",
+          "flying",
+          "bug",
+          "grass",
+          "dark"
+        ],
+        "seMoveTypes": [
+          "dark",
+          "ghost",
+          "grass",
+          "ice",
+          "water"
+        ]
+      }
+    ],
+    "shadow_lvl5": [
+      {
+        "id": "DIALGA",
+        "form": "DIALGA",
+        "names": {
+          "en": "Dialga",
+          "de": "Dialga",
+          "fr": "Dialga",
+          "it": "Dialga",
+          "ja": "ディアルガ",
+          "ko": "디아루가",
+          "es": "Dialga"
+        },
+        "types": [
+          "steel",
+          "dragon"
+        ],
+        "resistorTypes": [
+          "steel",
+          "fire",
+          "water",
+          "electric"
+        ],
+        "seMoveTypes": [
+          "fighting",
+          "ground"
+        ]
+      }
+    ],
+    "shadow_lvl3": [
+      {
+        "id": "ONIX",
+        "form": "ONIX",
+        "names": {
+          "en": "Onix",
+          "de": "Onix",
+          "fr": "Onix",
+          "it": "Onix",
+          "ja": "イワーク",
+          "ko": "롱스톤",
+          "es": "Onix"
+        },
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "resistorTypes": [
+          "fighting",
+          "ground",
+          "grass"
+        ],
+        "seMoveTypes": [
+          "grass",
+          "water",
+          "fighting",
+          "ground",
+          "ice",
+          "steel"
+        ]
+      },
+      {
+        "id": "LAPRAS",
+        "form": "LAPRAS",
+        "names": {
+          "en": "Lapras",
+          "de": "Lapras",
+          "fr": "Lokhlass",
+          "it": "Lapras",
+          "ja": "ラプラス",
+          "ko": "라프라스",
+          "es": "Lapras"
+        },
+        "types": [
+          "water",
+          "ice"
+        ],
+        "resistorTypes": [
+          "steel",
+          "water",
+          "ice"
+        ],
+        "seMoveTypes": [
+          "electric",
+          "fighting",
+          "grass",
+          "rock"
+        ]
+      },
+      {
+        "id": "STANTLER",
+        "form": "STANTLER",
+        "names": {
+          "en": "Stantler",
+          "de": "Damhirplex",
+          "fr": "Cerfrousse",
+          "it": "Stantler",
+          "ja": "オドシシ",
+          "ko": "노라키",
+          "es": "Stantler"
         },
         "types": [
           "normal"
@@ -327,226 +402,88 @@
         ]
       }
     ],
-    "shadow_lvl5": [
-      {
-        "id": "TORNADUS",
-        "form": "TORNADUS_INCARNATE",
-        "names": {
-          "en": "Tornadus (Incarnate Forme)",
-          "de": "Boreos (Inkarnationsform)",
-          "fr": "Boréas (Forme Avatar)",
-          "it": "Tornadus (Forma Incarnazione)",
-          "ja": "トルネロス (けしんフォルム)",
-          "ko": "토네로스 (화신폼)",
-          "es": "Tornadus (Forma Avatar)"
-        },
-        "types": [
-          "flying"
-        ],
-        "resistorTypes": [
-          "rock",
-          "steel",
-          "electric"
-        ],
-        "seMoveTypes": [
-          "electric",
-          "ice",
-          "rock"
-        ]
-      }
-    ],
-    "shadow_lvl3": [
-      {
-        "id": "POLIWHIRL",
-        "form": "POLIWHIRL",
-        "names": {
-          "en": "Poliwhirl",
-          "de": "Quaputzi",
-          "fr": "Têtarte",
-          "it": "Poliwhirl",
-          "ja": "ニョロゾ",
-          "ko": "슈륙챙이",
-          "es": "Poliwhirl"
-        },
-        "types": [
-          "water"
-        ],
-        "resistorTypes": [
-          "water",
-          "grass",
-          "dragon"
-        ],
-        "seMoveTypes": [
-          "electric",
-          "grass"
-        ]
-      },
-      {
-        "id": "PILOSWINE",
-        "form": "PILOSWINE",
-        "names": {
-          "en": "Piloswine",
-          "de": "Keifel",
-          "fr": "Cochignon",
-          "it": "Piloswine",
-          "ja": "イノムー",
-          "ko": "메꾸리",
-          "es": "Piloswine"
-        },
-        "types": [
-          "ice",
-          "ground"
-        ],
-        "resistorTypes": [
-          "bug",
-          "water",
-          "ice"
-        ],
-        "seMoveTypes": [
-          "fighting",
-          "fire",
-          "grass",
-          "steel",
-          "water"
-        ]
-      },
-      {
-        "id": "PRINPLUP",
-        "form": "PRINPLUP",
-        "names": {
-          "en": "Prinplup",
-          "de": "Pliprin",
-          "fr": "Prinplouf",
-          "it": "Prinplup",
-          "ja": "ポッタイシ",
-          "ko": "팽태자",
-          "es": "Prinplup"
-        },
-        "types": [
-          "water"
-        ],
-        "resistorTypes": [
-          "water",
-          "grass",
-          "dragon"
-        ],
-        "seMoveTypes": [
-          "electric",
-          "grass"
-        ]
-      }
-    ],
     "shadow_lvl1": [
       {
-        "id": "LARVITAR",
-        "form": "LARVITAR",
+        "id": "DRATINI",
+        "form": "DRATINI",
         "names": {
-          "en": "Larvitar",
-          "de": "Larvitar",
-          "fr": "Embrylex",
-          "it": "Larvitar",
-          "ja": "ヨーギラス",
-          "ko": "애버라스",
-          "es": "Larvitar"
+          "en": "Dratini",
+          "de": "Dratini",
+          "fr": "Minidraco",
+          "it": "Dratini",
+          "ja": "ミニリュウ",
+          "ko": "미뇽",
+          "es": "Dratini"
         },
         "types": [
-          "rock",
-          "ground"
-        ],
-        "resistorTypes": [
-          "fighting",
-          "ground",
-          "grass"
-        ],
-        "seMoveTypes": [
-          "grass",
-          "water",
-          "fighting",
-          "ground",
-          "ice",
-          "steel"
-        ]
-      },
-      {
-        "id": "MUDKIP",
-        "form": "MUDKIP",
-        "names": {
-          "en": "Mudkip",
-          "de": "Hydropi",
-          "fr": "Gobou",
-          "it": "Mudkip",
-          "ja": "ミズゴロウ",
-          "ko": "물짱이",
-          "es": "Mudkip"
-        },
-        "types": [
-          "water"
-        ],
-        "resistorTypes": [
-          "water",
-          "grass",
           "dragon"
         ],
+        "resistorTypes": [
+          "steel",
+          "fairy"
+        ],
         "seMoveTypes": [
-          "electric",
-          "grass"
+          "dragon",
+          "fairy",
+          "ice"
         ]
       },
       {
-        "id": "MAKUHITA",
-        "form": "MAKUHITA",
+        "id": "CACNEA",
+        "form": "CACNEA",
         "names": {
-          "en": "Makuhita",
-          "de": "Makuhita",
-          "fr": "Makuhita",
-          "it": "Makuhita",
-          "ja": "マクノシタ",
-          "ko": "마크탕",
-          "es": "Makuhita"
+          "en": "Cacnea",
+          "de": "Tuska",
+          "fr": "Cacnea",
+          "it": "Cacnea",
+          "ja": "サボネア",
+          "ko": "선인왕",
+          "es": "Cacnea"
         },
         "types": [
-          "fighting"
+          "grass"
         ],
         "resistorTypes": [
           "flying",
           "poison",
           "bug",
-          "ghost",
-          "psychic",
-          "fairy"
+          "steel",
+          "fire",
+          "grass",
+          "dragon"
         ],
         "seMoveTypes": [
-          "fairy",
+          "bug",
+          "fire",
           "flying",
-          "psychic"
+          "ice",
+          "poison"
         ]
       },
       {
-        "id": "CRANIDOS",
-        "form": "CRANIDOS",
+        "id": "INKAY",
+        "form": "INKAY",
         "names": {
-          "en": "Cranidos",
-          "de": "Koknodon",
-          "fr": "Kranidos",
-          "it": "Cranidos",
-          "ja": "ズガイドス",
-          "ko": "두개도스",
-          "es": "Cranidos"
+          "en": "Inkay",
+          "de": "Iscalar",
+          "fr": "Sepiatop",
+          "it": "Inkay",
+          "ja": "マーイーカ",
+          "ko": "오케이징",
+          "es": "Inkay"
         },
         "types": [
-          "rock"
+          "dark",
+          "psychic"
         ],
         "resistorTypes": [
-          "fighting",
-          "ground",
-          "steel"
+          "steel",
+          "dark",
+          "fairy"
         ],
         "seMoveTypes": [
-          "fighting",
-          "grass",
-          "ground",
-          "steel",
-          "water"
+          "bug",
+          "fairy"
         ]
       }
     ]
@@ -621,46 +558,225 @@
       ]
     },
     {
-      "eventID": "shadow-dialga-in-shadow-raids-december-2026",
-      "name": "Shadow Dialga in Shadow Raids",
+      "eventID": "mega-gengar-in-mega-raids-december-2026",
+      "name": "Mega Gengar in Mega Raids",
       "eventType": "raid-battles",
-      "start": "2026-12-02T06:00:00.000",
-      "end": "2027-01-05T22:00:00.000",
-      "isShadow": true,
-      "isMega": false,
+      "start": "2026-12-09T06:00:00.000",
+      "end": "2026-12-15T22:00:00.000",
+      "isShadow": false,
+      "isMega": true,
       "bosses": [
         {
-          "id": "DIALGA",
-          "form": "DIALGA_NORMAL",
+          "id": "GENGAR",
+          "form": null,
           "names": {
-            "en": "Dialga"
+            "en": "Mega Gengar"
           },
           "types": [
-            "steel",
-            "dragon"
+            "ghost",
+            "poison"
           ],
           "resistorTypes": [
+            "normal",
+            "poison",
+            "ground",
+            "rock",
             "steel",
-            "fire",
-            "water",
-            "electric"
+            "dark"
           ],
           "seMoveTypes": [
-            "fighting",
-            "ground"
+            "ground",
+            "ghost",
+            "psychic",
+            "dark"
           ]
         }
       ]
     },
     {
-      "eventID": "raidhour20261202",
-      "name": "Regidrago Raid Hour",
-      "eventType": "raid-hour",
-      "start": "2026-12-02T18:00:00.000",
-      "end": "2026-12-02T19:00:00.000",
+      "eventID": "pokemon-champions-celebration-5-star-raid-battles-december-2026",
+      "name": "Pokémon Champions Celebration 5-star Raid Battles",
+      "eventType": "raid-battles",
+      "start": "2026-12-09T06:00:00.000",
+      "end": "2026-12-15T22:00:00.000",
       "isShadow": false,
       "isMega": false,
       "bosses": [
+        {
+          "id": "LATIAS",
+          "form": "LATIAS_NORMAL",
+          "names": {
+            "en": "Latias"
+          },
+          "types": [
+            "dragon",
+            "psychic"
+          ],
+          "resistorTypes": [
+            "steel",
+            "psychic",
+            "dark",
+            "fairy"
+          ],
+          "seMoveTypes": [
+            "bug",
+            "ghost",
+            "ice",
+            "dragon",
+            "dark",
+            "fairy"
+          ]
+        },
+        {
+          "id": "LATIOS",
+          "form": "LATIOS_NORMAL",
+          "names": {
+            "en": "Latios"
+          },
+          "types": [
+            "dragon",
+            "psychic"
+          ],
+          "resistorTypes": [
+            "steel",
+            "psychic",
+            "dark",
+            "fairy"
+          ],
+          "seMoveTypes": [
+            "bug",
+            "ghost",
+            "ice",
+            "dragon",
+            "dark",
+            "fairy"
+          ]
+        },
+        {
+          "id": "HEATRAN",
+          "form": "HEATRAN_NORMAL",
+          "names": {
+            "en": "Heatran"
+          },
+          "types": [
+            "fire",
+            "steel"
+          ],
+          "resistorTypes": [
+            "fire",
+            "water",
+            "electric",
+            "dragon"
+          ],
+          "seMoveTypes": [
+            "fighting",
+            "ground",
+            "water"
+          ]
+        },
+        {
+          "id": "COBALION",
+          "form": "COBALION_NORMAL",
+          "names": {
+            "en": "Cobalion"
+          },
+          "types": [
+            "steel",
+            "fighting"
+          ],
+          "resistorTypes": [
+            "flying",
+            "poison",
+            "bug",
+            "ghost",
+            "fire",
+            "water",
+            "electric",
+            "psychic"
+          ],
+          "seMoveTypes": [
+            "fighting",
+            "ground",
+            "fire"
+          ]
+        },
+        {
+          "id": "TERRAKION",
+          "form": "TERRAKION_NORMAL",
+          "names": {
+            "en": "Terrakion"
+          },
+          "types": [
+            "rock",
+            "fighting"
+          ],
+          "resistorTypes": [
+            "fighting",
+            "poison",
+            "ground",
+            "ghost",
+            "psychic",
+            "fairy"
+          ],
+          "seMoveTypes": [
+            "fighting",
+            "ground",
+            "steel",
+            "water",
+            "grass",
+            "psychic",
+            "fairy"
+          ]
+        },
+        {
+          "id": "VIRIZION",
+          "form": "VIRIZION_NORMAL",
+          "names": {
+            "en": "Virizion"
+          },
+          "types": [
+            "grass",
+            "fighting"
+          ],
+          "resistorTypes": [
+            "flying",
+            "poison",
+            "bug",
+            "ghost",
+            "fire",
+            "grass",
+            "psychic",
+            "dragon",
+            "fairy"
+          ],
+          "seMoveTypes": [
+            "flying",
+            "poison",
+            "fire",
+            "psychic",
+            "ice",
+            "fairy"
+          ]
+        },
+        {
+          "id": "REGIELEKI",
+          "form": "REGIELEKI_NORMAL",
+          "names": {
+            "en": "Regieleki"
+          },
+          "types": [
+            "electric"
+          ],
+          "resistorTypes": [
+            "ground",
+            "grass",
+            "electric",
+            "dragon"
+          ],
+          "seMoveTypes": [
+            "ground"
+          ]
+        },
         {
           "id": "REGIDRAGO",
           "form": "REGIDRAGO_NORMAL",
