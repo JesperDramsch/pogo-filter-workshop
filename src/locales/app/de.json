@@ -1723,6 +1723,8 @@
   "app.buddy_quest.filter_label_raids": "Kumpel-Kandidaten für diese Raids",
   "app.buddy_quest.filter_hint": "Deine Pokémon der Arten oben, die sich noch per Quest entwickeln. Nimm einen davon als Kumpel mit.",
   "app.sort.intro": "Keeper zuerst: In jedem Stapel favorisierst oder taggst du, was einen Job hat. Die Reste-Box enthält dann, was kein IV-, Schillernd-, Entwickeln-, Hintergrund- oder Glücks-Schritt behalten hat, nach einem Blick fertig zum Verschicken; alles andere ohne Favorit oder Tag wartet hinter einem Aufklapper.",
+  "app.sort.feed.synced": "Event-Daten: letzter Sync {age}",
+  "app.sort.feed.failing": "Die Quelle der Event-Daten meldet seit mindestens {since} einen Fehler. Hier könnten neue Events fehlen.",
   "app.sort.ends": "endet {when}",
   "app.sort.ended": "endete {when}",
   "app.sort.starts": "beginnt {when}",
@@ -1971,6 +1973,8 @@
   "app.filter.friend_collect_suggest_more": "weitere Sets",
   "app.changelog.entry.sync_link.title": "Dein Setup per Link auf ein anderes Gerät übertragen",
   "app.changelog.entry.sync_link.body": "In den Einstellungen gibt es den neuen Abschnitt \"Auf ein anderes Gerät übertragen\". Kopiere den Transfer-Link und schick ihn dir selbst: Er enthält dieselben Daten wie die Sicherungsdatei, direkt im Link, und landet auf keinem Server. Auf dem anderen Gerät zeigt die App, was sich ändern würde (Hundos und Glücks-Pokémon mit Namen, Tausch-Kumpel, Tags, Einstellungen), und ersetzt die Daten erst, wenn du bestätigst. Hat das Gerät neuere Änderungen als der Link, warnt sie dich vorher. Auf iPhone und iPad hat die App auf dem Startbildschirm eigene Daten. Füge den Link dort in den Einstellungen ein.",
+  "app.changelog.entry.event_feed_health.title": "Sortieren zeigt, wenn Event-Daten fehlen könnten",
+  "app.changelog.entry.event_feed_health.body": "Oben im Tab Sortieren steht jetzt, wann sich die Event-Daten zuletzt geändert haben. Die Events stammen von einem Community-Scraper von Leek Duck. Wenn dessen Update-Job fehlschlägt, synchronisiert sich die App zwar weiter, es kommen aber keine neuen Events mehr an. Ende November 2026 fehlte dadurch tagelang ein ganzes Event. Die App liest jetzt bei jedem Sync den Status des Scrapers und zeigt einen Hinweis, solange er einen Fehler meldet. So sieht ein fehlendes Event nicht mehr wie eine ruhige Woche aus.",
   "app.changelog.entry.friend_cleanup.title": "Tags aufräumen, die Freunde nicht mehr brauchen, Event-Sets schneller finden",
   "app.changelog.entry.friend_cleanup.body": "Fallen durch einen neuen Wunschlisten-Link Spezies weg, sagt die App jetzt, welche. Jeder Tausch-Kumpel bekommt unter Tausch & Freunde einen zweiten String: alles, was für diese Person getaggt ist, aber nicht mehr auf ihrer Liste steht. Nimm den Tag ab, dann landet es wieder in deinen normalen Trash- und Tausch-Filtern. Dein eigener Block „Lass Freunde für dich sammeln“ steht jetzt oben in der Freunde-Gruppe, mit einem Knopf direkt zu deiner Liste. In den Einstellungen stehen die Event- und Eier-Sets dieser Woche vorne statt hinter einem Schalter, und jeder „fangen für“-String hat einen Knopf, um die Liste des Kumpels zu bearbeiten."
 }

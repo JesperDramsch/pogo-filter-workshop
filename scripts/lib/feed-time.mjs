@@ -1,6 +1,6 @@
 // The two spellings of a time in leak-duck's event feed, read as one.
 //
-// Every `start_time` / `end_time` in zhenga8533/leak-duck's events.json comes
+// Every `start_time` / `end_time` in pokelitee/leak-duck's events.json comes
 // in one of two forms, and `is_local_time` decides which:
 //
 //   is_local_time: true   a naive local wall-clock string, "2026-11-14T10:00:00",

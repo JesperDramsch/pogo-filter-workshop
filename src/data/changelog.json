@@ -1,4 +1,5 @@
 [
+	{ "id": "event_feed_health", "date": "2026-12-02" },
 	{ "id": "sync_link", "date": "2026-11-24" },
 	{ "id": "friend_cleanup", "date": "2026-11-14" },
 	{ "id": "event_prep", "date": "2026-11-13" },

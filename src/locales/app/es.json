@@ -1723,6 +1723,8 @@
   "app.buddy_quest.filter_label_raids": "Candidatos a compañero para estas incursiones",
   "app.buddy_quest.filter_hint": "Tus Pokémon de las especies de arriba que aún evolucionan mediante una misión. Haz de uno tu compañero antes de salir.",
   "app.sort.intro": "Primero los que se quedan: en cada montón, marca como favorito o etiqueta lo que tiene una función. La caja de sobrantes reúne entonces lo que ningún paso de IV, variocolor, evolución, fondo o suerte conservó, listo para transferir tras un repaso; todo lo demás sin favorito ni etiqueta espera tras un desplegable.",
+  "app.sort.feed.synced": "Datos de eventos: última sync {age}",
+  "app.sort.feed.failing": "La fuente de los datos de eventos lleva mostrando un error desde al menos {since}. Es posible que falten aquí algunos eventos nuevos.",
   "app.sort.ends": "termina {when}",
   "app.sort.ended": "terminó {when}",
   "app.sort.starts": "empieza {when}",
@@ -1971,6 +1973,8 @@
   "app.filter.friend_collect_suggest_more": "más sets",
   "app.changelog.entry.sync_link.title": "Pasa tu configuración a otro dispositivo con un enlace",
   "app.changelog.entry.sync_link.body": "Los ajustes tienen una sección nueva, \"Pasar a otro dispositivo\". Copia el enlace de transferencia y envíatelo: lleva los mismos datos que el archivo de copia de seguridad dentro del propio enlace y no llega a ningún servidor. En el otro dispositivo la app muestra qué cambiaría (100% y afortunados por nombre, compañeros de intercambio, etiquetas, ajustes) y solo reemplaza los datos cuando confirmas. Si ese dispositivo tiene cambios más recientes que el enlace, te avisa antes. En iPhone y iPad la app de la pantalla de inicio guarda sus propios datos, así que pega allí el enlace en los ajustes.",
+  "app.changelog.entry.event_feed_health.title": "Ordenar muestra cuándo pueden faltar datos de eventos",
+  "app.changelog.entry.event_feed_health.body": "En la parte superior de Ordenar ahora se muestra cuándo se modificaron por última vez los datos de los eventos. Los eventos proceden de un rastreador comunitario de Leek Duck. Cuando falla su tarea de actualización, la aplicación sigue sincronizándose, pero dejan de llegar nuevos eventos, lo que ocultó un evento completo durante varios días a finales de noviembre de 2026. Ahora, la aplicación lee el estado del propio rastreador en cada sincronización y muestra un aviso cuando este informa de un error, por lo que un evento que falte ya no parece una semana tranquila.",
   "app.changelog.entry.friend_cleanup.title": "Limpia etiquetas que tus amigos ya no necesitan y encuentra los sets de eventos",
   "app.changelog.entry.friend_cleanup.body": "Cuando el nuevo enlace de un amigo quita especies de su lista, la app ahora dice cuáles, y cada compañero de intercambio tiene un segundo string en Intercambios y amigos: todo lo etiquetado para esa persona que ya no está en su lista. Quita la etiqueta y vuelve a tus filtros normales de basura e intercambio. Tu bloque «Que tus amigos coleccionen para ti» abre ahora el grupo Amigos, con un botón directo a tu lista. En sus ajustes, los sets de eventos y huevos de la semana están al principio y no tras un interruptor, y cada string «atrapar para» tiene un botón para editar su lista."
 }

@@ -1723,6 +1723,8 @@
   "app.buddy_quest.filter_label_raids": "這些團體戰的夥伴人選",
   "app.buddy_quest.filter_hint": "你擁有的上方寶可夢中，仍需透過任務進化的那些。出門前選一隻當夥伴。",
   "app.sort.intro": "先挑要留的：每一堆中把有用途的加入我的最愛或標記。「剩下的」方塊就是 IV、異色、進化、背景或亮晶晶步驟都沒留下的，看一眼就能傳送；其他未加入最愛、未標記的收在展開區裡。",
+  "app.sort.feed.synced": "活動資料：上次同步 {age}",
+  "app.sort.feed.failing": "活動資料的來源至少自 {since} 以來便持續顯示錯誤。此處可能遺漏了新的活動。",
   "app.sort.ends": "{when} 結束",
   "app.sort.ended": "{when} 已結束",
   "app.sort.starts": "{when} 開始",
@@ -1971,6 +1973,8 @@
   "app.filter.friend_collect_suggest_more": "更多組合",
   "app.changelog.entry.sync_link.title": "用連結把設定轉移到另一台裝置",
   "app.changelog.entry.sync_link.body": "設定裡新增了「轉移到另一台裝置」區塊。複製轉移連結並傳給自己:它把和備份檔相同的資料直接放在連結裡,不會送到任何伺服器。在另一台裝置上,App 會先顯示有哪些變動(100% 和幸運會列出名稱,還有交換夥伴、標籤、設定),等你確認後才取代資料。如果那台裝置有比連結更新的變動,會先提醒你。在 iPhone 和 iPad 上,主畫面的 App 有自己的資料,請把連結貼到那裡的設定中。",
+  "app.changelog.entry.event_feed_health.title": "「排序」會在活動資料可能遺漏時提醒你",
+  "app.changelog.entry.event_feed_health.body": "「排序」分頁的頂端現在會顯示活動資料的最後更新時間。這些活動來自 Leek Duck 的社群資料抓取工具。當其更新任務失敗時，應用程式仍會持續同步，但新活動便會停止傳入，這導致 2026 年 11 月下旬有一整個活動數天未能顯示。現在，應用程式會在每次同步時讀取該抓取工具自身的狀態，並在報告錯誤時顯示通知，因此缺失的活動不再會被誤認為是「平靜的一週」。",
   "app.changelog.entry.friend_cleanup.title": "清理朋友不再需要的標籤，更容易找到活動組合",
   "app.changelog.entry.friend_cleanup.body": "朋友的新連結從清單移除物種時，App 現在會告訴你是哪些，每位交換夥伴在「交換與朋友」下也多了第二個字串：所有為對方加了標籤、但已不在對方清單上的寶可夢。移除標籤後，牠會回到你一般的清理與交換篩選。你自己的「讓朋友幫你收集」區塊現在位於好友群組最上方，附有直達清單的按鈕。在設定中，本週的活動與蛋組合放在最前面，不再藏在開關後，每個「幫…抓」字串也有編輯對方清單的按鈕。"
 }
