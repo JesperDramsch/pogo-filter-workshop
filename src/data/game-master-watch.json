@@ -1,11 +1,126 @@
 {
-  "fetchedAt": "2026-12-01T23:54:17.957Z",
+  "fetchedAt": "2026-12-04T14:59:33.506Z",
   "sources": {
     "pvp": "pvpoke-gamemaster",
     "pve": "alexelgt/game_masters",
-    "pveBatch": "2026-12-01T20:16:30.750Z"
+    "pveBatch": "2026-12-04T07:10:19.694Z"
   },
   "history": [
+    {
+      "at": "2026-12-04T14:59:33.506Z",
+      "stream": "pve",
+      "summary": "18 move(s) changed",
+      "changes": [
+        {
+          "move": "V0597_MOVE_MULTI_ATTACK_NORMAL",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0598_MOVE_MULTI_ATTACK_FIGHTING",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0599_MOVE_MULTI_ATTACK_FLYING",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0600_MOVE_MULTI_ATTACK_POISON",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0601_MOVE_MULTI_ATTACK_GROUND",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0602_MOVE_MULTI_ATTACK_ROCK",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0603_MOVE_MULTI_ATTACK_BUG",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0604_MOVE_MULTI_ATTACK_GHOST",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0605_MOVE_MULTI_ATTACK_STEEL",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0606_MOVE_MULTI_ATTACK_FIRE",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0607_MOVE_MULTI_ATTACK_WATER",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0608_MOVE_MULTI_ATTACK_GRASS",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0609_MOVE_MULTI_ATTACK_ELECTRIC",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0610_MOVE_MULTI_ATTACK_PSYCHIC",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0611_MOVE_MULTI_ATTACK_ICE",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0612_MOVE_MULTI_ATTACK_DRAGON",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0613_MOVE_MULTI_ATTACK_DARK",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0614_MOVE_MULTI_ATTACK_FAIRY",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        }
+      ]
+    },
     {
       "at": "2026-12-01T23:54:17.957Z",
       "stream": "pve",
@@ -5733,6 +5848,114 @@
     "V0595_MOVE_GULP_MISSILE_GORGING": {
       "durationMs": 2500,
       "pokemonType": "POKEMON_TYPE_NORMAL"
+    },
+    "V0597_MOVE_MULTI_ATTACK_NORMAL": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_NORMAL"
+    },
+    "V0598_MOVE_MULTI_ATTACK_FIGHTING": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_FIGHTING"
+    },
+    "V0599_MOVE_MULTI_ATTACK_FLYING": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_FLYING"
+    },
+    "V0600_MOVE_MULTI_ATTACK_POISON": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_POISON"
+    },
+    "V0601_MOVE_MULTI_ATTACK_GROUND": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_GROUND"
+    },
+    "V0602_MOVE_MULTI_ATTACK_ROCK": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_ROCK"
+    },
+    "V0603_MOVE_MULTI_ATTACK_BUG": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_BUG"
+    },
+    "V0604_MOVE_MULTI_ATTACK_GHOST": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_GHOST"
+    },
+    "V0605_MOVE_MULTI_ATTACK_STEEL": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_STEEL"
+    },
+    "V0606_MOVE_MULTI_ATTACK_FIRE": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_FIRE"
+    },
+    "V0607_MOVE_MULTI_ATTACK_WATER": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_WATER"
+    },
+    "V0608_MOVE_MULTI_ATTACK_GRASS": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_GRASS"
+    },
+    "V0609_MOVE_MULTI_ATTACK_ELECTRIC": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_ELECTRIC"
+    },
+    "V0610_MOVE_MULTI_ATTACK_PSYCHIC": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_PSYCHIC"
+    },
+    "V0611_MOVE_MULTI_ATTACK_ICE": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_ICE"
+    },
+    "V0612_MOVE_MULTI_ATTACK_DRAGON": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_DRAGON"
+    },
+    "V0613_MOVE_MULTI_ATTACK_DARK": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_DARK"
+    },
+    "V0614_MOVE_MULTI_ATTACK_FAIRY": {
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_FAIRY"
     },
     "V0615_MOVE_KOWTOW_CLEAVE": {
       "power": 85,

@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-01T23:54:17.182Z",
+  "fetchedAt": "2026-12-04T14:59:32.860Z",
   "feedHealth": {
-    "status": "failing",
-    "since": "2026-12-02T15:26:04.189Z"
+    "status": "passing",
+    "since": "2026-12-04T14:59:32.327Z"
   },
   "events": [
     {
@@ -105,6 +105,233 @@
       ],
       "unresolved": [],
       "hasCostumes": true
+    },
+    {
+      "id": "event-tropical-paradise-2026-12-01t10-00-00",
+      "title": "Tropical Paradise",
+      "category": "Event",
+      "start": "2026-12-01T10:00:00",
+      "end": "2026-12-07T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "spawnDex": [
+        79,
+        90,
+        103,
+        143,
+        187,
+        270,
+        278,
+        285,
+        287,
+        722,
+        725,
+        728,
+        769
+      ],
+      "spawns": [
+        "Exeggutor",
+        "Hoppip",
+        "Litten",
+        "Lotad",
+        "Popplio",
+        "Rowlet",
+        "Sandygast",
+        "Shellder",
+        "Shroomish",
+        "Slakoth",
+        "Slowpoke",
+        "Snorlax",
+        "Wingull"
+      ],
+      "spawnForms": [
+        {
+          "name": "Slowpoke",
+          "dex": 79,
+          "region": null,
+          "types": [
+            "water",
+            "psychic"
+          ]
+        },
+        {
+          "name": "Shellder",
+          "dex": 90,
+          "region": null,
+          "types": [
+            "water"
+          ]
+        },
+        {
+          "name": "Alolan Exeggutor",
+          "dex": 103,
+          "region": "alola",
+          "types": [
+            "grass",
+            "dragon"
+          ]
+        },
+        {
+          "name": "Snorlax",
+          "dex": 143,
+          "region": null,
+          "types": [
+            "normal"
+          ]
+        },
+        {
+          "name": "Hoppip",
+          "dex": 187,
+          "region": null,
+          "types": [
+            "grass",
+            "flying"
+          ]
+        },
+        {
+          "name": "Lotad",
+          "dex": 270,
+          "region": null,
+          "types": [
+            "water",
+            "grass"
+          ]
+        },
+        {
+          "name": "Wingull",
+          "dex": 278,
+          "region": null,
+          "types": [
+            "water",
+            "flying"
+          ]
+        },
+        {
+          "name": "Shroomish",
+          "dex": 285,
+          "region": null,
+          "types": [
+            "grass"
+          ]
+        },
+        {
+          "name": "Slakoth",
+          "dex": 287,
+          "region": null,
+          "types": [
+            "normal"
+          ]
+        },
+        {
+          "name": "Rowlet",
+          "dex": 722,
+          "region": null,
+          "types": [
+            "grass",
+            "flying"
+          ]
+        },
+        {
+          "name": "Litten",
+          "dex": 725,
+          "region": null,
+          "types": [
+            "fire"
+          ]
+        },
+        {
+          "name": "Popplio",
+          "dex": 728,
+          "region": null,
+          "types": [
+            "water"
+          ]
+        },
+        {
+          "name": "Sandygast",
+          "dex": 769,
+          "region": null,
+          "types": [
+            "ghost",
+            "ground"
+          ]
+        }
+      ],
+      "researchDex": [],
+      "research": [],
+      "unresolved": [],
+      "hasCostumes": false
+    },
+    {
+      "id": "event-pok-mon-champions-celebration-event-2026-2026-12-08t10-00-00",
+      "title": "Pokémon Champions Celebration Event 2026",
+      "category": "Event",
+      "start": "2026-12-08T10:00:00",
+      "end": "2026-12-14T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "spawnDex": [
+        4,
+        359,
+        396,
+        443,
+        810
+      ],
+      "spawns": [
+        "Absol",
+        "Charmander",
+        "Gible",
+        "Grookey",
+        "Starly"
+      ],
+      "spawnForms": [
+        {
+          "name": "Charmander",
+          "dex": 4,
+          "region": null,
+          "types": [
+            "fire"
+          ]
+        },
+        {
+          "name": "Absol",
+          "dex": 359,
+          "region": null,
+          "types": [
+            "dark"
+          ]
+        },
+        {
+          "name": "Starly",
+          "dex": 396,
+          "region": null,
+          "types": [
+            "normal",
+            "flying"
+          ]
+        },
+        {
+          "name": "Gible",
+          "dex": 443,
+          "region": null,
+          "types": [
+            "dragon",
+            "ground"
+          ]
+        },
+        {
+          "name": "Grookey",
+          "dex": 810,
+          "region": null,
+          "types": [
+            "grass"
+          ]
+        }
+      ],
+      "researchDex": [],
+      "research": [],
+      "unresolved": [],
+      "hasCostumes": false
     },
     {
       "id": "event-minior-showers-geminids-2026-2026-12-11t17-00-00",
@@ -365,6 +592,88 @@
         "Zigzagoon"
       ],
       "unresolved": []
+    },
+    {
+      "id": "season-daydream-destinations-2026-12-01t10-00-00-eggs",
+      "title": "Daydream Destinations",
+      "category": "Season",
+      "start": "2026-12-01T10:00:00",
+      "end": "2027-03-01T10:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "eggDex": [
+        37,
+        50,
+        52,
+        58,
+        74,
+        79,
+        108,
+        147,
+        215,
+        222,
+        236,
+        239,
+        240,
+        263,
+        298,
+        333,
+        440,
+        443,
+        446,
+        550,
+        554,
+        618,
+        636,
+        679,
+        704,
+        780,
+        835,
+        872,
+        876,
+        935,
+        942,
+        955,
+        957,
+        996
+      ],
+      "eggs": [
+        "Azurill",
+        "Basculin",
+        "Charcadet",
+        "Corsola",
+        "Darumaka",
+        "Diglett",
+        "Drampa",
+        "Dratini",
+        "Elekid",
+        "Flittle",
+        "Frigibax",
+        "Geodude",
+        "Gible",
+        "Goomy",
+        "Growlithe",
+        "Happiny",
+        "Honedge",
+        "Indeedee",
+        "Larvesta",
+        "Lickitung",
+        "Magby",
+        "Maschiff",
+        "Meowth",
+        "Munchlax",
+        "Slowpoke",
+        "Sneasel",
+        "Snom",
+        "Stunfisk",
+        "Swablu",
+        "Tinkatink",
+        "Tyrogue",
+        "Vulpix",
+        "Yamper",
+        "Zigzagoon"
+      ],
+      "unresolved": []
     }
   ],
   "signals": [
@@ -376,11 +685,18 @@
       "end": "2026-11-30T21:00:00"
     },
     {
-      "id": "max|max-battles-max-battle-day-2026-12-05t14-00-00",
+      "id": "max|max-battles-gigantamax-inteleon-max-battle-day-2026-12-05t14-00-00",
       "kind": "max",
-      "title": "Max Battle Day",
+      "title": "Gigantamax Inteleon Max Battle Day",
       "start": "2026-12-05T14:00:00",
       "end": "2026-12-05T17:00:00"
+    },
+    {
+      "id": "max|max-mondays-dynamax-deino-during-max-monday-2026-12-07t06-00-00",
+      "kind": "max",
+      "title": "Dynamax Deino during Max Monday",
+      "start": "2026-12-07T06:00:00",
+      "end": "2026-12-07T21:00:00"
     },
     {
       "id": "community_day|community-day-december-community-day-2026-2026-12-12t14-00-00",
@@ -388,6 +704,13 @@
       "title": "December Community Day 2026",
       "start": "2026-12-12T14:00:00",
       "end": "2026-12-13T17:00:00"
+    },
+    {
+      "id": "max|max-mondays-dynamax-eevee-during-max-monday-2026-12-14t06-00-00",
+      "kind": "max",
+      "title": "Dynamax Eevee during Max Monday",
+      "start": "2026-12-14T06:00:00",
+      "end": "2026-12-14T21:00:00"
     }
   ],
   "bonuses": [
@@ -461,6 +784,93 @@
         "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
         "Receive up to six free Raid Passes from spinning Gym Photo Discs",
         "Remote Raid limit increased to 20 from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST"
+      ]
+    },
+    {
+      "id": "event-tropical-paradise-2026-12-01t10-00-00",
+      "title": "Tropical Paradise",
+      "category": "Event",
+      "start": "2026-12-01T10:00:00",
+      "end": "2026-12-07T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "2× Raid XP",
+        "5× Mega Energy for exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once"
+      ]
+    },
+    {
+      "id": "go-pass-go-pass-december-2026-12-01t10-00-00",
+      "title": "GO Pass: December",
+      "category": "GO Pass",
+      "start": "2026-12-01T10:00:00",
+      "end": "2027-01-05T10:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "1.5× XP from increasing Friendship levels",
+        "2× Daily Adventure Incense duration",
+        "2× Friendship bonus damage in raids",
+        "Hold 10 more Gifts in your Item Bag",
+        "Hold up to 20 more Gifts in your Item Bag",
+        "Increased XP and Stardust from hatching Eggs",
+        "Open up to 40 Gifts per day",
+        "Open up to 50 Gifts per day",
+        "Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs",
+        "Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs"
+      ]
+    },
+    {
+      "id": "season-daydream-destinations-2026-12-01t10-00-00",
+      "title": "Daydream Destinations",
+      "category": "Season",
+      "start": "2026-12-01T10:00:00",
+      "end": "2027-03-01T10:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "2× Daily Adventure Incense duration",
+        "2× Friendship bonus damage in raids",
+        "Increased XP and Stardust from hatching Eggs",
+        "Increased XP from going up a Friendship level",
+        "Increased limits on opening Gifts, receiving Gifts from PokéStop and Gym Photo Discs, and storing Gifts"
+      ]
+    },
+    {
+      "id": "max-battles-gigantamax-inteleon-max-battle-day-2026-12-05t14-00-00",
+      "title": "Gigantamax Inteleon Max Battle Day",
+      "category": "Max Battles",
+      "start": "2026-12-05T14:00:00",
+      "end": "2026-12-05T17:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "1/4 Adventuring distance to receive Max Particles**",
+        "2× Max Particles from exploring*",
+        "2× XP from Max Battles",
+        "8× Max Particles from Power Spots",
+        "Additional Power Spots will be active",
+        "All Power Spots will host Gigantamax Battles",
+        "From December 4 at 4:00 p.m. to December 5 at 8:00 p.m. PST (GMT −8), the daily Remote Raid limit will increase from 10 to 20",
+        "Max Particle collection limit increased to 1,600",
+        "Power Spots will refresh more frequently",
+        "Up to three Special Trades for the day"
+      ]
+    },
+    {
+      "id": "event-pok-mon-champions-celebration-event-2026-2026-12-08t10-00-00",
+      "title": "Pokémon Champions Celebration Event 2026",
+      "category": "Event",
+      "start": "2026-12-08T10:00:00",
+      "end": "2026-12-14T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "2× Candy for catching Pokémon*",
+        "3,000 additional XP from completing Raid Battles",
+        "7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME",
+        "GO Pass Deluxe: Receive up to two free Raid Passes per day from spinning Gym Photo Discs",
+        "Increased chance to encounter Kecleon at PokéStops"
       ]
     },
     {

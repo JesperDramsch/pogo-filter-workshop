@@ -1,6 +1,6 @@
 # Pokémon GO PvP Meta Reference — GENERATED, DO NOT HAND-EDIT
 
-- **Snapshot taken:** 2026-12-01T23:54:15.837Z
+- **Snapshot taken:** 2026-12-04T14:59:31.353Z
 - **Source:** pvpoke — https://github.com/pvpoke/pvpoke (MIT)
 - **Snapshot URL:** https://raw.githubusercontent.com/JesperDramsch/pogo-filter-workshop/main/src/data/pvp-rankings.json
 - **Depth:** top 30 per league, deduped by base dex
@@ -27,51 +27,51 @@ CP cap: 1500 CP
 
 | # | German | English | Dex | Ranked form | Score |
 |---:|---|---|---:|---|---:|
-| 1 | melmetal | melmetal | 809 | — | 94 |
+| 1 | melmetal | melmetal | 809 | — | 93.9 |
 | 2 | mimigma | mimikyu | 778 | — | 93.5 |
-| 3 | altaria | altaria | 334 | — | 92.7 |
+| 3 | pixi | clefable | 36 | — | 92.4 |
 | 4 | urgl | cramorant | 845 | — | 92.3 |
-| 5 | florges | florges | 671 | — | 91.8 |
-| 6 | dummisel | dunsparce | 206 | — | 91.7 |
-| 7 | corasonn | corsola | 222 | `corsola_galarian` | 91.6 |
-| 8 | krarmor | corviknight | 823 | — | 91.6 |
-| 9 | morlord | quagsire | 195 | `quagsire_shadow` | 91.6 |
-| 10 | muntier | vigoroth | 288 | — | 91.6 |
-| 11 | trikephalo | hydreigon | 635 | `hydreigon_shadow` | 91.4 |
-| 12 | vulnona | ninetales | 38 | `ninetales_shadow` | 91.4 |
-| 13 | flunschlik | stunfisk | 618 | `stunfisk_galarian` | 91.4 |
-| 14 | knogga | marowak | 105 | — | 91.3 |
-| 15 | granforgita | tinkaton | 959 | — | 91.1 |
-| 16 | pixi | clefable | 36 | — | 90.9 |
-| 17 | suelord | clodsire | 980 | — | 90.9 |
-| 18 | zobiris | sableye | 302 | `sableye_shadow` | 90.7 |
-| 19 | gaunux | thievul | 828 | — | 90.7 |
-| 20 | apoquallyp | jellicent | 593 | — | 90.6 |
-| 21 | gortrom | rillaboom | 812 | — | 90.6 |
-| 22 | azumarill | azumarill | 184 | — | 90.4 |
-| 23 | nachtara | umbreon | 197 | — | 90.4 |
-| 24 | aranestro | araquanid | 752 | — | 90.3 |
-| 25 | schlingking | guzzlord | 799 | — | 90.3 |
-| 26 | epitaff | annihilape | 979 | `annihilape_shadow` | 90.2 |
-| 27 | akkup | charjabug | 737 | — | 90.2 |
-| 28 | lektrobal | electrode | 101 | `electrode_hisuian` | 90.2 |
-| 29 | machomei | machamp | 68 | `machamp_shadow` | 90.2 |
-| 30 | deoxys | deoxys | 386 | `deoxys_defense` | 90.1 |
+| 5 | vulnona | ninetales | 38 | `ninetales_shadow` | 92.2 |
+| 6 | altaria | altaria | 334 | — | 92 |
+| 7 | florges | florges | 671 | — | 91.9 |
+| 8 | corasonn | corsola | 222 | `corsola_galarian` | 91.7 |
+| 9 | morlord | quagsire | 195 | — | 91.6 |
+| 10 | krarmor | corviknight | 823 | — | 91.5 |
+| 11 | trikephalo | hydreigon | 635 | `hydreigon_shadow` | 91.5 |
+| 12 | flunschlik | stunfisk | 618 | `stunfisk_galarian` | 91.5 |
+| 13 | muntier | vigoroth | 288 | — | 91.5 |
+| 14 | dummisel | dunsparce | 206 | — | 91.4 |
+| 15 | knogga | marowak | 105 | — | 91.3 |
+| 16 | suelord | clodsire | 980 | — | 91.1 |
+| 17 | granforgita | tinkaton | 959 | — | 91.1 |
+| 18 | apoquallyp | jellicent | 593 | — | 90.8 |
+| 19 | zobiris | sableye | 302 | `sableye_shadow` | 90.7 |
+| 20 | gortrom | rillaboom | 812 | — | 90.6 |
+| 21 | aggrostella | toxapex | 748 | — | 90.6 |
+| 22 | schlapor | lopunny | 428 | — | 90.5 |
+| 23 | schlingking | guzzlord | 799 | — | 90.4 |
+| 24 | nachtara | umbreon | 197 | — | 90.4 |
+| 25 | azumarill | azumarill | 184 | — | 90.3 |
+| 26 | ibitak | fearow | 22 | — | 90.3 |
+| 27 | epitaff | annihilape | 979 | `annihilape_shadow` | 90.2 |
+| 28 | aranestro | araquanid | 752 | — | 90.2 |
+| 29 | akkup | charjabug | 737 | — | 90.2 |
+| 30 | deoxys | deoxys | 386 | `deoxys_defense` | 90.2 |
 
 Dex numbers:
 
 ```
-809,778,334,845,671,206,222,823,195,288,635,38,618,105,959,36,980,302,828,593,812,184,197,752,799,979,737,101,68,386
+809,778,36,845,38,334,671,222,195,823,635,618,288,206,105,980,959,593,302,812,748,428,799,197,184,22,979,752,737,386
 ```
 
 Ready-made filter — copy verbatim, this is the app's own output:
 
 ```text title="de"
-+melmetal,+mimigma,+altaria,+urgl,+florges,+dummisel,+corasonn,+krarmor,+morlord,+muntier,+trikephalo,+vulnona,+flunschlik,+knogga,+granforgita,+pixi,+suelord,+zobiris,+gaunux,+apoquallyp,+gortrom,+azumarill,+nachtara,+aranestro,+schlingking,+epitaff,+akkup,+lektrobal,+machomei,+deoxys&wp-1500&0-1angriffs-wert&3-4verteidigungs-wert&3-4kp
++melmetal,+mimigma,+pixi,+urgl,+vulnona,+altaria,+florges,+corasonn,+morlord,+krarmor,+trikephalo,+flunschlik,+muntier,+dummisel,+knogga,+suelord,+granforgita,+apoquallyp,+zobiris,+gortrom,+aggrostella,+schlapor,+schlingking,+nachtara,+azumarill,+ibitak,+epitaff,+aranestro,+akkup,+deoxys&wp-1500&0-1angriffs-wert&3-4verteidigungs-wert&3-4kp
 ```
 
 ```text title="en"
-+melmetal,+mimikyu,+altaria,+cramorant,+florges,+dunsparce,+corsola,+corviknight,+quagsire,+vigoroth,+hydreigon,+ninetales,+stunfisk,+marowak,+tinkaton,+clefable,+clodsire,+sableye,+thievul,+jellicent,+rillaboom,+azumarill,+umbreon,+araquanid,+guzzlord,+annihilape,+charjabug,+electrode,+machamp,+deoxys&cp-1500&0-1attack&3-4defense&3-4hp
++melmetal,+mimikyu,+clefable,+cramorant,+ninetales,+altaria,+florges,+corsola,+quagsire,+corviknight,+hydreigon,+stunfisk,+vigoroth,+dunsparce,+marowak,+clodsire,+tinkaton,+jellicent,+sableye,+rillaboom,+toxapex,+lopunny,+guzzlord,+umbreon,+azumarill,+fearow,+annihilape,+araquanid,+charjabug,+deoxys&cp-1500&0-1attack&3-4defense&3-4hp
 ```
 
 ## Ultra League (Hyperliga)
@@ -80,51 +80,51 @@ CP cap: 2500 CP
 
 | # | German | English | Dex | Ranked form | Score |
 |---:|---|---|---:|---|---:|
-| 1 | granforgita | tinkaton | 959 | — | 94.2 |
+| 1 | granforgita | tinkaton | 959 | — | 94.9 |
 | 2 | krarmor | corviknight | 823 | — | 93.7 |
-| 3 | florges | florges | 671 | — | 92.5 |
-| 4 | zygarde | zygarde | 718 | `zygarde_complete` | 92.3 |
-| 5 | mimigma | mimikyu | 778 | — | 92.2 |
-| 6 | viridium | virizion | 640 | — | 92.2 |
-| 7 | impergator | feraligatr | 160 | `feraligatr_shadow` | 92.1 |
-| 8 | giratina | giratina | 487 | `giratina_altered` | 91.8 |
-| 9 | pixi | clefable | 36 | — | 91.7 |
-| 10 | impoleon | empoleon | 395 | — | 91.7 |
-| 11 | lavados | moltres | 146 | `moltres_galarian` | 91.6 |
-| 12 | branawarz | seismitoad | 537 | — | 91.6 |
-| 13 | schlingking | guzzlord | 799 | — | 91.5 |
-| 14 | relaxo | snorlax | 143 | `snorlax_shadow` | 91.5 |
-| 15 | sleimok | muk | 89 | `muk_alolan` | 91.4 |
-| 16 | skelokrok | skeledirge | 911 | — | 91.2 |
-| 17 | ampharos | ampharos | 181 | `ampharos_shadow` | 91 |
-| 18 | apoquallyp | jellicent | 593 | — | 91 |
-| 19 | urgl | cramorant | 845 | — | 90.8 |
-| 20 | quajutsu | greninja | 658 | `greninja_shadow` | 90.8 |
-| 21 | vulnona | ninetales | 38 | `ninetales_alolan` | 90.5 |
-| 22 | zwirrfinst | dusknoir | 477 | — | 90.4 |
-| 23 | melmetal | melmetal | 809 | — | 90.4 |
-| 24 | gortrom | rillaboom | 812 | — | 90.4 |
-| 25 | lapras | lapras | 131 | — | 90.3 |
-| 26 | walraisa | walrein | 365 | `walrein_shadow` | 90.3 |
-| 27 | heerashai | dondozo | 977 | — | 90.1 |
-| 28 | trikephalo | hydreigon | 635 | `hydreigon_shadow` | 90.1 |
-| 29 | tornupto | typhlosion | 157 | — | 90.1 |
-| 30 | cresselia | cresselia | 488 | — | 89.8 |
+| 3 | pixi | clefable | 36 | — | 93.4 |
+| 4 | zygarde | zygarde | 718 | `zygarde_complete` | 93.2 |
+| 5 | florges | florges | 671 | — | 92.7 |
+| 6 | viridium | virizion | 640 | — | 92.3 |
+| 7 | impergator | feraligatr | 160 | `feraligatr_shadow` | 92.2 |
+| 8 | mimigma | mimikyu | 778 | — | 92.2 |
+| 9 | sleimok | muk | 89 | `muk_alolan` | 92.2 |
+| 10 | giratina | giratina | 487 | `giratina_altered` | 91.9 |
+| 11 | impoleon | empoleon | 395 | — | 91.8 |
+| 12 | branawarz | seismitoad | 537 | — | 91.7 |
+| 13 | schlingking | guzzlord | 799 | — | 91.6 |
+| 14 | lavados | moltres | 146 | `moltres_galarian` | 91.6 |
+| 15 | relaxo | snorlax | 143 | `snorlax_shadow` | 91.6 |
+| 16 | skelokrok | skeledirge | 911 | — | 91.4 |
+| 17 | apoquallyp | jellicent | 593 | — | 91.2 |
+| 18 | ampharos | ampharos | 181 | — | 91.1 |
+| 19 | urgl | cramorant | 845 | — | 90.9 |
+| 20 | gortrom | rillaboom | 812 | — | 90.9 |
+| 21 | quajutsu | greninja | 658 | `greninja_shadow` | 90.8 |
+| 22 | melmetal | melmetal | 809 | — | 90.6 |
+| 23 | vulnona | ninetales | 38 | `ninetales_alolan` | 90.6 |
+| 24 | zwirrfinst | dusknoir | 477 | — | 90.4 |
+| 25 | lapras | lapras | 131 | — | 90.4 |
+| 26 | walraisa | walrein | 365 | `walrein_shadow` | 90.4 |
+| 27 | tornupto | typhlosion | 157 | — | 90.3 |
+| 28 | trikephalo | hydreigon | 635 | `hydreigon_shadow` | 90.2 |
+| 29 | heerashai | dondozo | 977 | — | 90.1 |
+| 30 | cresselia | cresselia | 488 | — | 90 |
 
 Dex numbers:
 
 ```
-959,823,671,718,778,640,160,487,36,395,146,537,799,143,89,911,181,593,845,658,38,477,809,812,131,365,977,635,157,488
+959,823,36,718,671,640,160,778,89,487,395,537,799,146,143,911,593,181,845,812,658,809,38,477,131,365,157,635,977,488
 ```
 
 Ready-made filter — copy verbatim, this is the app's own output:
 
 ```text title="de"
-+granforgita,+krarmor,+florges,+zygarde,+mimigma,+viridium,+impergator,+giratina,+pixi,+impoleon,+lavados,+branawarz,+schlingking,+relaxo,+sleimok,+skelokrok,+ampharos,+apoquallyp,+urgl,+quajutsu,+vulnona,+zwirrfinst,+melmetal,+gortrom,+lapras,+walraisa,+heerashai,+trikephalo,+tornupto,+cresselia&wp-2500&0-1angriffs-wert&3-4verteidigungs-wert&3-4kp
++granforgita,+krarmor,+pixi,+zygarde,+florges,+viridium,+impergator,+mimigma,+sleimok,+giratina,+impoleon,+branawarz,+schlingking,+lavados,+relaxo,+skelokrok,+apoquallyp,+ampharos,+urgl,+gortrom,+quajutsu,+melmetal,+vulnona,+zwirrfinst,+lapras,+walraisa,+tornupto,+trikephalo,+heerashai,+cresselia&wp-2500&0-1angriffs-wert&3-4verteidigungs-wert&3-4kp
 ```
 
 ```text title="en"
-+tinkaton,+corviknight,+florges,+zygarde,+mimikyu,+virizion,+feraligatr,+giratina,+clefable,+empoleon,+moltres,+seismitoad,+guzzlord,+snorlax,+muk,+skeledirge,+ampharos,+jellicent,+cramorant,+greninja,+ninetales,+dusknoir,+melmetal,+rillaboom,+lapras,+walrein,+dondozo,+hydreigon,+typhlosion,+cresselia&cp-2500&0-1attack&3-4defense&3-4hp
++tinkaton,+corviknight,+clefable,+zygarde,+florges,+virizion,+feraligatr,+mimikyu,+muk,+giratina,+empoleon,+seismitoad,+guzzlord,+moltres,+snorlax,+skeledirge,+jellicent,+ampharos,+cramorant,+rillaboom,+greninja,+melmetal,+ninetales,+dusknoir,+lapras,+walrein,+typhlosion,+hydreigon,+dondozo,+cresselia&cp-2500&0-1attack&3-4defense&3-4hp
 ```
 
 ## Master League (Meisterliga)
@@ -192,37 +192,37 @@ CP cap: 1500 CP
 |---:|---|---|---:|---|---:|
 | 1 | zobiris | sableye | 302 | `sableye_mega` | 94.3 |
 | 2 | melmetal | melmetal | 809 | — | 93.9 |
-| 3 | mimigma | mimikyu | 778 | — | 93.5 |
-| 4 | altaria | altaria | 334 | — | 92.8 |
-| 5 | urgl | cramorant | 845 | — | 92.2 |
-| 6 | florges | florges | 671 | — | 92 |
-| 7 | dummisel | dunsparce | 206 | — | 91.7 |
-| 8 | krarmor | corviknight | 823 | — | 91.6 |
-| 9 | granforgita | tinkaton | 959 | — | 91.6 |
-| 10 | vulnona | ninetales | 38 | `ninetales_shadow` | 91.5 |
-| 11 | morlord | quagsire | 195 | — | 91.5 |
-| 12 | muntier | vigoroth | 288 | — | 91.5 |
-| 13 | corasonn | corsola | 222 | `corsola_galarian` | 91.4 |
-| 14 | trikephalo | hydreigon | 635 | `hydreigon_shadow` | 91.4 |
-| 15 | pixi | clefable | 36 | — | 91.3 |
+| 3 | mimigma | mimikyu | 778 | — | 93.6 |
+| 4 | pixi | clefable | 36 | — | 92.8 |
+| 5 | vulnona | ninetales | 38 | `ninetales_shadow` | 92.3 |
+| 6 | urgl | cramorant | 845 | — | 92.2 |
+| 7 | altaria | altaria | 334 | — | 92.1 |
+| 8 | florges | florges | 671 | — | 92.1 |
+| 9 | corasonn | corsola | 222 | `corsola_galarian` | 91.6 |
+| 10 | granforgita | tinkaton | 959 | — | 91.6 |
+| 11 | krarmor | corviknight | 823 | — | 91.5 |
+| 12 | morlord | quagsire | 195 | — | 91.5 |
+| 13 | trikephalo | hydreigon | 635 | `hydreigon_shadow` | 91.4 |
+| 14 | muntier | vigoroth | 288 | — | 91.4 |
+| 15 | dummisel | dunsparce | 206 | — | 91.3 |
 | 16 | knogga | marowak | 105 | — | 91.3 |
-| 17 | flunschlik | stunfisk | 618 | `stunfisk_galarian` | 90.9 |
-| 18 | azumarill | azumarill | 184 | — | 90.7 |
-| 19 | suelord | clodsire | 980 | — | 90.7 |
-| 20 | gaunux | thievul | 828 | — | 90.6 |
+| 17 | flunschlik | stunfisk | 618 | `stunfisk_galarian` | 91.1 |
+| 18 | suelord | clodsire | 980 | — | 90.9 |
+| 19 | azumarill | azumarill | 184 | — | 90.7 |
+| 20 | nachtara | umbreon | 197 | — | 90.7 |
 | 21 | aranestro | araquanid | 752 | — | 90.5 |
 | 22 | gortrom | rillaboom | 812 | — | 90.5 |
-| 23 | nachtara | umbreon | 197 | — | 90.5 |
-| 24 | akkup | charjabug | 737 | — | 90.3 |
-| 25 | ibitak | fearow | 22 | — | 90.3 |
-| 26 | schlingking | guzzlord | 799 | — | 90.2 |
-| 27 | apoquallyp | jellicent | 593 | — | 90.2 |
-| 28 | machomei | machamp | 68 | `machamp_shadow` | 90.1 |
-| 29 | impoleon | empoleon | 395 | — | 90 |
-| 30 | calamanero | malamar | 687 | `malamar_mega` | 90 |
+| 23 | ibitak | fearow | 22 | — | 90.4 |
+| 24 | apoquallyp | jellicent | 593 | — | 90.4 |
+| 25 | schlapor | lopunny | 428 | — | 90.4 |
+| 26 | aggrostella | toxapex | 748 | — | 90.4 |
+| 27 | akkup | charjabug | 737 | — | 90.3 |
+| 28 | schlingking | guzzlord | 799 | — | 90.3 |
+| 29 | calamanero | malamar | 687 | `malamar_mega` | 90.1 |
+| 30 | impoleon | empoleon | 395 | — | 90 |
 
 ```
-302,809,778,334,845,671,206,823,959,38,195,288,222,635,36,105,618,184,980,828,752,812,197,737,22,799,593,68,395,687
+302,809,778,36,38,845,334,671,222,959,823,195,635,288,206,105,618,980,184,197,752,812,22,593,428,748,737,799,687,395
 ```
 
 ### Mega Ultra League `mega-2500`
@@ -233,39 +233,39 @@ CP cap: 2500 CP
 
 | # | German | English | Dex | Ranked form | Score |
 |---:|---|---|---:|---|---:|
-| 1 | granforgita | tinkaton | 959 | — | 95.4 |
-| 2 | krarmor | corviknight | 823 | — | 93.7 |
-| 3 | florges | florges | 671 | — | 92.9 |
-| 4 | sleimok | muk | 89 | `muk_alolan` | 92.4 |
-| 5 | zygarde | zygarde | 718 | `zygarde_complete` | 92.4 |
-| 6 | mimigma | mimikyu | 778 | — | 92.2 |
-| 7 | pixi | clefable | 36 | — | 92 |
-| 8 | impergator | feraligatr | 160 | — | 92 |
+| 1 | granforgita | tinkaton | 959 | — | 95.6 |
+| 2 | pixi | clefable | 36 | — | 93.7 |
+| 3 | krarmor | corviknight | 823 | — | 93.6 |
+| 4 | sleimok | muk | 89 | `muk_alolan` | 93.1 |
+| 5 | zygarde | zygarde | 718 | `zygarde_complete` | 93.1 |
+| 6 | florges | florges | 671 | — | 93 |
+| 7 | mimigma | mimikyu | 778 | — | 92.2 |
+| 8 | impergator | feraligatr | 160 | — | 92.1 |
 | 9 | viridium | virizion | 640 | — | 91.9 |
-| 10 | impoleon | empoleon | 395 | — | 91.7 |
-| 11 | lavados | moltres | 146 | `moltres_galarian` | 91.6 |
-| 12 | schlingking | guzzlord | 799 | — | 91.5 |
-| 13 | branawarz | seismitoad | 537 | — | 91.5 |
-| 14 | giratina | giratina | 487 | `giratina_altered` | 91.4 |
-| 15 | relaxo | snorlax | 143 | `snorlax_shadow` | 91.2 |
-| 16 | skelokrok | skeledirge | 911 | — | 91.1 |
-| 17 | ampharos | ampharos | 181 | — | 90.9 |
-| 18 | vulnona | ninetales | 38 | `ninetales_alolan` | 90.9 |
-| 19 | apoquallyp | jellicent | 593 | — | 90.8 |
-| 20 | urgl | cramorant | 845 | — | 90.6 |
-| 21 | gortrom | rillaboom | 812 | — | 90.6 |
-| 22 | quajutsu | greninja | 658 | `greninja_shadow` | 90.5 |
-| 23 | zwirrfinst | dusknoir | 477 | — | 90.3 |
-| 24 | walraisa | walrein | 365 | `walrein_shadow` | 90.3 |
-| 25 | lapras | lapras | 131 | — | 90.2 |
-| 26 | trikephalo | hydreigon | 635 | `hydreigon_shadow` | 90 |
-| 27 | melmetal | melmetal | 809 | — | 90 |
-| 28 | tornupto | typhlosion | 157 | — | 90 |
-| 29 | cresselia | cresselia | 488 | — | 89.9 |
-| 30 | regidrago | regidrago | 895 | — | 89.9 |
+| 10 | impoleon | empoleon | 395 | — | 91.8 |
+| 11 | branawarz | seismitoad | 537 | — | 91.7 |
+| 12 | schlingking | guzzlord | 799 | — | 91.6 |
+| 13 | lavados | moltres | 146 | `moltres_galarian` | 91.6 |
+| 14 | giratina | giratina | 487 | `giratina_altered` | 91.5 |
+| 15 | skelokrok | skeledirge | 911 | — | 91.4 |
+| 16 | relaxo | snorlax | 143 | `snorlax_shadow` | 91.3 |
+| 17 | ampharos | ampharos | 181 | — | 91.1 |
+| 18 | gortrom | rillaboom | 812 | — | 91.1 |
+| 19 | apoquallyp | jellicent | 593 | — | 90.9 |
+| 20 | vulnona | ninetales | 38 | `ninetales_alolan` | 90.9 |
+| 21 | urgl | cramorant | 845 | — | 90.7 |
+| 22 | quajutsu | greninja | 658 | `greninja_shadow` | 90.6 |
+| 23 | zwirrfinst | dusknoir | 477 | — | 90.4 |
+| 24 | lapras | lapras | 131 | — | 90.4 |
+| 25 | walraisa | walrein | 365 | `walrein_shadow` | 90.4 |
+| 26 | melmetal | melmetal | 809 | — | 90.3 |
+| 27 | tornupto | typhlosion | 157 | — | 90.2 |
+| 28 | trikephalo | hydreigon | 635 | `hydreigon_shadow` | 90.1 |
+| 29 | heerashai | dondozo | 977 | — | 90 |
+| 30 | regidrago | regidrago | 895 | — | 90 |
 
 ```
-959,823,671,89,718,778,36,160,640,395,146,799,537,487,143,911,181,38,593,845,812,658,477,365,131,635,809,157,488,895
+959,36,823,89,718,671,778,160,640,395,537,799,146,487,911,143,181,812,593,38,845,658,477,131,365,809,157,635,977,895
 ```
 
 ### Mega Master League `mega-10000`
@@ -281,9 +281,9 @@ CP cap: none (uncapped)
 | 3 | garados | gyarados | 130 | `gyarados_mega` | 93.9 |
 | 4 | knakrack | garchomp | 445 | `garchomp_mega` | 93.2 |
 | 5 | zacian | zacian | 888 | `zacian_crowned_sword` | 93 |
-| 6 | dragoran | dragonite | 149 | `dragonite_mega` | 92.5 |
+| 6 | dragoran | dragonite | 149 | `dragonite_mega` | 92.4 |
 | 7 | rayquaza | rayquaza | 384 | `rayquaza_mega` | 92.3 |
-| 8 | groudon | groudon | 383 | `groudon_primal` | 92.1 |
+| 8 | groudon | groudon | 383 | `groudon_primal` | 92 |
 | 9 | dialga | dialga | 483 | `dialga_origin` | 91.6 |
 | 10 | mewtu | mewtwo | 150 | `mewtwo_mega_y` | 90.7 |
 | 11 | kyurem | kyurem | 646 | `kyurem_white` | 90.1 |
@@ -292,23 +292,23 @@ CP cap: none (uncapped)
 | 14 | lugia | lugia | 249 | — | 87.7 |
 | 15 | lunala | lunala | 792 | — | 86.9 |
 | 16 | latias | latias | 380 | `latias_mega` | 86.8 |
-| 17 | latios | latios | 381 | `latios_mega` | 86.1 |
+| 17 | latios | latios | 381 | `latios_mega` | 86 |
 | 18 | brigaron | chesnaught | 652 | `chesnaught_mega` | 85.4 |
 | 19 | skaraborn | heracross | 214 | `heracross_mega` | 84.4 |
 | 20 | sumpex | swampert | 260 | `swampert_mega` | 84.1 |
 | 21 | brutalanda | salamence | 373 | `salamence_mega` | 83.8 |
 | 22 | ho-oh | ho-oh | 250 | — | 83.3 |
 | 23 | fennexis | delphox | 655 | `delphox_mega` | 82 |
-| 24 | stolloss | aggron | 306 | `aggron_mega` | 81.5 |
+| 24 | stolloss | aggron | 306 | `aggron_mega` | 81.4 |
 | 25 | pixi | clefable | 36 | `clefable_mega` | 81.1 |
-| 26 | glurak | charizard | 6 | `charizard_mega_y` | 80.3 |
+| 26 | lahmus | slowbro | 80 | `slowbro_mega` | 80.4 |
 | 27 | primarene | primarina | 730 | — | 80.3 |
-| 28 | solgaleo | solgaleo | 791 | — | 80.2 |
-| 29 | scherox | scizor | 212 | `scizor_mega` | 79.2 |
-| 30 | galagladi | gallade | 475 | `gallade_mega` | 78.6 |
+| 28 | glurak | charizard | 6 | `charizard_mega_y` | 80.2 |
+| 29 | solgaleo | solgaleo | 791 | — | 80.2 |
+| 30 | scherox | scizor | 212 | `scizor_mega` | 79.2 |
 
 ```
-382,484,130,445,888,149,384,383,483,150,646,248,376,249,792,380,381,652,214,260,373,250,655,306,36,6,730,791,212,475
+382,484,130,445,888,149,384,383,483,150,646,248,376,249,792,380,381,652,214,260,373,250,655,306,36,80,730,6,791,212
 ```
 
 ### Catch Cup `catch-1500`

@@ -1,7 +1,115 @@
 {
-  "fetchedAt": "2026-12-01T23:54:17.957Z",
+  "fetchedAt": "2026-12-04T14:59:33.506Z",
   "signatureLearners": 5,
   "moves": [
+    {
+      "move": "V0597_MOVE_MULTI_ATTACK_NORMAL",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0598_MOVE_MULTI_ATTACK_FIGHTING",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0599_MOVE_MULTI_ATTACK_FLYING",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0600_MOVE_MULTI_ATTACK_POISON",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0601_MOVE_MULTI_ATTACK_GROUND",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0602_MOVE_MULTI_ATTACK_ROCK",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0603_MOVE_MULTI_ATTACK_BUG",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0604_MOVE_MULTI_ATTACK_GHOST",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0605_MOVE_MULTI_ATTACK_STEEL",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0606_MOVE_MULTI_ATTACK_FIRE",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0607_MOVE_MULTI_ATTACK_WATER",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0608_MOVE_MULTI_ATTACK_GRASS",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0609_MOVE_MULTI_ATTACK_ELECTRIC",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0610_MOVE_MULTI_ATTACK_PSYCHIC",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0611_MOVE_MULTI_ATTACK_ICE",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0612_MOVE_MULTI_ATTACK_DRAGON",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0613_MOVE_MULTI_ATTACK_DARK",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
+    {
+      "move": "V0614_MOVE_MULTI_ATTACK_FAIRY",
+      "change": "added",
+      "at": "2026-12-04T14:59:33.506Z",
+      "learners": []
+    },
     {
       "move": "BLEAKWIND_STORM",
       "change": "changed",

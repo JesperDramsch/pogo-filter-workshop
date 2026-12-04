@@ -1,142 +1,64 @@
 {
-  "fetchedAt": "2026-12-03T07:43:18.034Z",
+  "fetchedAt": "2026-12-04T14:59:28.490Z",
   "raids": {
     "mega": [
       {
-        "id": "METAGROSS",
-        "form": "METAGROSS_MEGA",
+        "id": "SLOWBRO",
+        "form": "SLOWBRO_MEGA",
         "names": {
-          "en": "Mega Metagross",
-          "de": "Mega-Metagross",
-          "fr": "Méga-Métalosse",
-          "it": "MegaMetagross",
-          "ja": "メガメタグロス",
-          "ko": "메가메타그로스",
-          "es": "Mega-Metagross"
+          "en": "Mega Slowbro",
+          "de": "Mega-Lahmus",
+          "fr": "Méga-Flagadoss",
+          "it": "MegaSlowbro",
+          "ja": "メガヤドラン",
+          "ko": "메가야도란",
+          "es": "Mega-Slowbro"
         },
         "types": [
-          "steel",
+          "water",
           "psychic"
         ],
         "resistorTypes": [
           "steel",
-          "fire",
           "water",
-          "electric",
+          "grass",
           "psychic",
+          "dragon",
           "dark"
         ],
         "seMoveTypes": [
+          "bug",
           "dark",
-          "fire",
+          "electric",
           "ghost",
-          "ground"
+          "grass"
         ]
       }
     ],
     "lvl5": [
       {
-        "id": "DEOXYS",
-        "form": "DEOXYS_ATTACK",
+        "id": "REGIDRAGO",
+        "form": "REGIDRAGO",
         "names": {
-          "en": "Deoxys (Attack Forme)",
-          "de": "Deoxys (Angriffsform)",
-          "fr": "Deoxys (Attack Forme)",
-          "it": "Deoxys (Forma Attacco)",
-          "ja": "デオキシス (アタックフォルム)",
-          "ko": "테오키스 (Attack Forme)",
-          "es": "Deoxys (Forma Ataque)"
+          "en": "Regidrago",
+          "de": "Regidrago",
+          "fr": "Regidrago",
+          "it": "Regidrago",
+          "ja": "レジドラゴ",
+          "ko": "레지드래고",
+          "es": "Regidrago"
         },
         "types": [
-          "psychic"
+          "dragon"
         ],
         "resistorTypes": [
           "steel",
-          "psychic",
-          "dark"
+          "fairy"
         ],
         "seMoveTypes": [
-          "bug",
-          "dark",
-          "ghost"
-        ]
-      },
-      {
-        "id": "DEOXYS",
-        "form": "DEOXYS_DEFENSE",
-        "names": {
-          "en": "Deoxys (Defense Forme)",
-          "de": "Deoxys (Verteidigungsform)",
-          "fr": "Deoxys (Defense Forme)",
-          "it": "Deoxys (Forma Difesa)",
-          "ja": "デオキシス (ディフェンスフォルム)",
-          "ko": "테오키스 (Defense Forme)",
-          "es": "Deoxys (Forma Defensa)"
-        },
-        "types": [
-          "psychic"
-        ],
-        "resistorTypes": [
-          "steel",
-          "psychic",
-          "dark"
-        ],
-        "seMoveTypes": [
-          "bug",
-          "dark",
-          "ghost"
-        ]
-      },
-      {
-        "id": "DEOXYS",
-        "form": "DEOXYS_SPEED",
-        "names": {
-          "en": "Deoxys (Speed Forme)",
-          "de": "Deoxys (Initiativeform)",
-          "fr": "Deoxys (Speed Forme)",
-          "it": "Deoxys (Forma Velocità)",
-          "ja": "デオキシス (スピードフォルム)",
-          "ko": "테오키스 (Speed Forme)",
-          "es": "Deoxys (Forma Velocidad)"
-        },
-        "types": [
-          "psychic"
-        ],
-        "resistorTypes": [
-          "steel",
-          "psychic",
-          "dark"
-        ],
-        "seMoveTypes": [
-          "bug",
-          "dark",
-          "ghost"
-        ]
-      },
-      {
-        "id": "DEOXYS",
-        "form": "DEOXYS",
-        "names": {
-          "en": "Deoxys",
-          "de": "Deoxys",
-          "fr": "Deoxys",
-          "it": "Deoxys",
-          "ja": "デオキシス",
-          "ko": "테오키스",
-          "es": "Deoxys"
-        },
-        "types": [
-          "psychic"
-        ],
-        "resistorTypes": [
-          "steel",
-          "psychic",
-          "dark"
-        ],
-        "seMoveTypes": [
-          "bug",
-          "dark",
-          "ghost"
+          "dragon",
+          "fairy",
+          "ice"
         ]
       }
     ],
@@ -491,73 +413,6 @@
   "maxBattles": {},
   "eventRaids": [
     {
-      "eventID": "mega-slowbro-in-mega-raids-december-2026",
-      "name": "Mega Slowbro in Mega Raids",
-      "eventType": "raid-battles",
-      "start": "2026-12-02T06:00:00.000",
-      "end": "2026-12-08T22:00:00.000",
-      "isShadow": false,
-      "isMega": true,
-      "bosses": [
-        {
-          "id": "SLOWBRO",
-          "form": null,
-          "names": {
-            "en": "Mega Slowbro"
-          },
-          "types": [
-            "water",
-            "psychic"
-          ],
-          "resistorTypes": [
-            "steel",
-            "water",
-            "grass",
-            "psychic",
-            "dragon",
-            "dark"
-          ],
-          "seMoveTypes": [
-            "bug",
-            "ghost",
-            "grass",
-            "electric",
-            "dark"
-          ]
-        }
-      ]
-    },
-    {
-      "eventID": "regidrago-in-5-star-raid-battles-december-2026",
-      "name": "Regidrago in 5-star Raid Battles",
-      "eventType": "raid-battles",
-      "start": "2026-12-02T06:00:00.000",
-      "end": "2026-12-08T22:00:00.000",
-      "isShadow": false,
-      "isMega": false,
-      "bosses": [
-        {
-          "id": "REGIDRAGO",
-          "form": "REGIDRAGO_NORMAL",
-          "names": {
-            "en": "Regidrago"
-          },
-          "types": [
-            "dragon"
-          ],
-          "resistorTypes": [
-            "steel",
-            "fairy"
-          ],
-          "seMoveTypes": [
-            "ice",
-            "dragon",
-            "fairy"
-          ]
-        }
-      ]
-    },
-    {
       "eventID": "mega-gengar-in-mega-raids-december-2026",
       "name": "Mega Gengar in Mega Raids",
       "eventType": "raid-battles",
@@ -775,25 +630,6 @@
           ],
           "seMoveTypes": [
             "ground"
-          ]
-        },
-        {
-          "id": "REGIDRAGO",
-          "form": "REGIDRAGO_NORMAL",
-          "names": {
-            "en": "Regidrago"
-          },
-          "types": [
-            "dragon"
-          ],
-          "resistorTypes": [
-            "steel",
-            "fairy"
-          ],
-          "seMoveTypes": [
-            "ice",
-            "dragon",
-            "fairy"
           ]
         }
       ]
