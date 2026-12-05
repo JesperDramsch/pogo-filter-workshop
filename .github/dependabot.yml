@@ -1,9 +1,10 @@
 # Dependabot version updates, tuned for little noise: monthly, and every update
 # lands in a group, so each entry opens at most one PR per group per month.
 #
-# None of this changes security updates. The schedule and cooldown apply only
-# to version updates, and the groups leave `applies-to` at its default
-# (version-updates), so advisories still open their own PRs straight away.
+# Security updates still open straight away: the schedule and cooldown apply
+# only to version updates. The `*-security` groups (`applies-to:
+# security-updates`) bundle each ecosystem's advisories into one PR instead of
+# one PR per package.
 #
 # A config Dependabot cannot parse fails silently: the `package-ecosystem:
 # "node"` this replaced is not a valid value, and no version-update run ever
@@ -35,6 +36,9 @@ updates:
       npm-major:
         patterns: ["*"]
         update-types: ["major"]
+      npm-security:
+        applies-to: security-updates
+        patterns: ["*"]
 
   # Majors are included here: they are how the actions move off the deprecated
   # Node 20 runtime. sync-data.yml runs only on schedule and dispatch, so on
@@ -53,4 +57,7 @@ updates:
       include: "scope"
     groups:
       github-actions:
+        patterns: ["*"]
+      github-actions-security:
+        applies-to: security-updates
         patterns: ["*"]
