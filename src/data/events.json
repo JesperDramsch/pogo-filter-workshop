@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T14:59:32.860Z",
+  "fetchedAt": "2026-12-05T15:44:55.963Z",
   "feedHealth": {
     "status": "passing",
     "since": "2026-12-04T14:59:32.327Z"
@@ -905,6 +905,23 @@
         "Increased Spawns",
         "Trades made will require 50% less Stardust*",
         "Up to two Special Trades can be made per day*"
+      ]
+    },
+    {
+      "id": "raid-day-clone-special-raid-day-2026-12-19t00-00-00",
+      "title": "Clone Special Raid Day",
+      "category": "Raid Day",
+      "start": "2026-12-19T00:00:00",
+      "end": "2026-12-19T23:59:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "2× Stardust from Raid Battles",
+        "50% more XP from Raid Battles",
+        "Increased chance to get Rare Candy XL from Raid Battles",
+        "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
+        "Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. local time",
+        "Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST"
       ]
     }
   ]
