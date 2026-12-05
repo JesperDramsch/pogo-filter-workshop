@@ -34,7 +34,7 @@
     "missingBorrowed": []
   },
   "counts": {
-    "ingameKeysUnion": 492,
+    "ingameKeysUnion": 496,
     "pokemonNames": 1153
   },
   "missingTranslationsCount": {
@@ -47,7 +47,7 @@
     "ja": 0
   },
   "encoding": {
-    "valuesChecked": 11515,
+    "valuesChecked": 11543,
     "puaHitsByLocale": {}
   },
   "warnings": []
