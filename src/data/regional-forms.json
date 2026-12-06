@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-10-05T18:22:10.468Z",
+  "fetchedAt": "2026-12-06T15:46:54.113Z",
   "species": {
     "19": {
       "name": "Rattata",
@@ -740,27 +740,6 @@
           "region": "hisui",
           "include": [
             "ghost"
-          ],
-          "exclude": []
-        }
-      ]
-    },
-    "194": {
-      "name": "Wooper",
-      "forms": [
-        {
-          "key": "base",
-          "region": "johto",
-          "include": [
-            "water"
-          ],
-          "exclude": []
-        },
-        {
-          "key": "paldea",
-          "region": "paldea",
-          "include": [
-            "poison"
           ],
           "exclude": []
         }

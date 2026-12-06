@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-04T14:59:31.725Z",
-  "gameMasterTimestamp": "1796368219694",
+  "fetchedAt": "2026-12-06T15:46:52.412Z",
+  "gameMasterTimestamp": "1796438739275",
   "sources": {
     "mechanics": "alexelgt/game_masters",
-    "mechanicsBatch": "2026-12-04T07:10:19.694Z",
+    "mechanicsBatch": "2026-12-05T02:45:39.275Z",
     "roster": "pvpoke/pvpoke",
     "rosterBatch": "2026-12-03 14:55:11"
   },

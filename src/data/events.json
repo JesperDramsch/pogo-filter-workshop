@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T15:44:55.963Z",
+  "fetchedAt": "2026-12-06T15:46:53.713Z",
   "feedHealth": {
     "status": "passing",
     "since": "2026-12-04T14:59:32.327Z"
@@ -124,12 +124,14 @@
         278,
         285,
         287,
+        420,
         722,
         725,
         728,
         769
       ],
       "spawns": [
+        "Cherubi",
         "Exeggutor",
         "Hoppip",
         "Litten",
@@ -220,6 +222,14 @@
           "region": null,
           "types": [
             "normal"
+          ]
+        },
+        {
+          "name": "Cherubi",
+          "dex": 420,
+          "region": null,
+          "types": [
+            "grass"
           ]
         },
         {
@@ -765,25 +775,6 @@
         "Increased chance to become Lucky Friends",
         "Increased chance to encounter Shiny Staryu and Shiny Elgyem",
         "Increased chance to get Lucky Pokémon in trades"
-      ]
-    },
-    {
-      "id": "raid-day-clefable-super-mega-raid-day-2026-11-28t14-00-00",
-      "title": "Clefable Super Mega Raid Day",
-      "category": "Raid Day",
-      "start": "2026-11-28T14:00:00",
-      "end": "2026-11-28T17:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "An additional 5,000 Stardust from Super Mega Raid Battles",
-        "An additional 5,000 XP from Super Mega Raid Battles",
-        "Clefable caught from Super Mega Raids will have Mega Level 1 unlocked",
-        "Increased chance of encountering Shiny Clefable from Super Mega Raids",
-        "Increased chance to get Rare Candy XL from Raid Battles",
-        "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
-        "Receive up to six free Raid Passes from spinning Gym Photo Discs",
-        "Remote Raid limit increased to 20 from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST"
       ]
     },
     {

@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-04T14:59:32.098Z",
+  "fetchedAt": "2026-12-06T15:46:52.903Z",
   "sources": {
     "classes": "game master",
     "released": "pvpoke/pvpoke",
     "generations": "scripts/lib/generations.mjs (pinned dex ranges)",
     "gameMaster": "alexelgt/game_masters",
-    "gameMasterBatch": "2026-12-04T07:10:19.694Z"
+    "gameMasterBatch": "2026-12-05T02:45:39.275Z"
   },
   "startersPerGeneration": 9,
   "powerLineCumulativeCandy": 125,
@@ -5473,6 +5473,10 @@
       },
       "194": {
         "PALDEA": [
+          0.41,
+          11
+        ],
+        "PALDEA_WINTER_2026_01": [
           0.41,
           11
         ],

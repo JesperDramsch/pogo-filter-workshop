@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T14:59:28.490Z",
+  "fetchedAt": "2026-12-06T15:46:49.621Z",
   "raids": {
     "mega": [
       {
@@ -636,35 +636,6 @@
     }
   ],
   "eventMaxBattles": [
-    {
-      "eventID": "gigantamax-inteleon-max-battle-day-2026",
-      "name": "Gigantamax Inteleon Max Battle Day",
-      "eventType": "max-battles",
-      "start": "2026-12-05T14:00:00.000",
-      "end": "2026-12-05T17:00:00.000",
-      "bosses": [
-        {
-          "id": "INTELEON",
-          "form": "INTELEON_NORMAL",
-          "names": {
-            "en": "Inteleon"
-          },
-          "types": [
-            "water"
-          ],
-          "resistorTypes": [
-            "water",
-            "grass",
-            "dragon"
-          ],
-          "seMoveTypes": [
-            "grass",
-            "electric"
-          ],
-          "gigantamax": true
-        }
-      ]
-    },
     {
       "eventID": "max-mondays-2026-12-07",
       "name": "Dynamax Deino during Max Monday",
