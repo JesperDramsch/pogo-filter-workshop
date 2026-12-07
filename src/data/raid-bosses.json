@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T15:46:49.621Z",
+  "fetchedAt": "2026-12-07T19:51:40.346Z",
   "raids": {
     "mega": [
       {
@@ -665,6 +665,33 @@
             "ice",
             "dragon",
             "fairy"
+          ]
+        }
+      ]
+    },
+    {
+      "eventID": "max-mondays-2026-12-14",
+      "name": "Dynamax Eevee during Max Monday",
+      "eventType": "max-mondays",
+      "start": "2026-12-14T06:00:00.000",
+      "end": "2026-12-14T21:00:00.000",
+      "bosses": [
+        {
+          "id": "EEVEE",
+          "form": "EEVEE_NORMAL",
+          "names": {
+            "en": "Eevee"
+          },
+          "types": [
+            "normal"
+          ],
+          "resistorTypes": [
+            "rock",
+            "ghost",
+            "steel"
+          ],
+          "seMoveTypes": [
+            "fighting"
           ]
         }
       ]

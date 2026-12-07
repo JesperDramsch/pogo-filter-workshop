@@ -1,6 +1,6 @@
 # Pokémon GO PvP Meta Reference — GENERATED, DO NOT HAND-EDIT
 
-- **Snapshot taken:** 2026-12-04T14:59:31.353Z
+- **Snapshot taken:** 2026-12-07T19:51:43.735Z
 - **Source:** pvpoke — https://github.com/pvpoke/pvpoke (MIT)
 - **Snapshot URL:** https://raw.githubusercontent.com/JesperDramsch/pogo-filter-workshop/main/src/data/pvp-rankings.json
 - **Depth:** top 30 per league, deduped by base dex
@@ -309,6 +309,49 @@ CP cap: none (uncapped)
 
 ```
 382,484,130,445,888,149,384,383,483,150,646,248,376,249,792,380,381,652,214,260,373,250,655,306,36,80,730,6,791,212
+```
+
+### Mountain Cup `mountain-1500`
+
+Window: 2026-12-08 → 2026-12-15 (Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations)
+
+CP cap: 1500 CP
+
+| # | German | English | Dex | Ranked form | Score |
+|---:|---|---|---:|---|---:|
+| 1 | krarmor | corviknight | 823 | — | 97.9 |
+| 2 | grebbit | diggersby | 660 | — | 94.4 |
+| 3 | morlord | quagsire | 195 | `quagsire_shadow` | 93.9 |
+| 4 | sumpex | swampert | 260 | `swampert_shadow` | 93.3 |
+| 5 | tenterra | toedscruel | 949 | — | 92.6 |
+| 6 | skorgla | gligar | 207 | — | 91.1 |
+| 7 | durengard | aegislash | 681 | `aegislash_shield` | 91 |
+| 8 | lapras | lapras | 131 | — | 90.2 |
+| 9 | walraisa | walrein | 365 | — | 90.2 |
+| 10 | branawarz | seismitoad | 537 | — | 89.5 |
+| 11 | burmadame | wormadam | 413 | `wormadam_trash` | 89.3 |
+| 12 | gastrodon | gastrodon | 423 | — | 88.8 |
+| 13 | seejong | sealeo | 364 | — | 88.5 |
+| 14 | impoleon | empoleon | 395 | `empoleon_shadow` | 88 |
+| 15 | forstellka | forretress | 205 | — | 87.6 |
+| 16 | melmetal | melmetal | 809 | — | 87.6 |
+| 17 | lucario | lucario | 448 | — | 87.3 |
+| 18 | duokles | doublade | 680 | — | 87 |
+| 19 | jugong | dewgong | 87 | `dewgong_shadow` | 86.7 |
+| 20 | oghnatoll | runerigus | 867 | — | 86.6 |
+| 21 | tentantel | ferrothorn | 598 | — | 86.3 |
+| 22 | keifel | piloswine | 221 | — | 86.3 |
+| 23 | welsar | whiscash | 340 | — | 85.9 |
+| 24 | panzaeron | skarmory | 227 | — | 85.5 |
+| 25 | rexblisar | abomasnow | 460 | — | 85 |
+| 26 | knogga | marowak | 105 | — | 84.9 |
+| 27 | gladimperio | kingambit | 983 | — | 84.7 |
+| 28 | kolowal | cetitan | 975 | — | 84.3 |
+| 29 | chelterrar | torterra | 389 | — | 84.3 |
+| 30 | colossand | palossand | 770 | — | 84.2 |
+
+```
+823,660,195,260,949,207,681,131,365,537,413,423,364,395,205,809,448,680,87,867,598,221,340,227,460,105,983,975,389,770
 ```
 
 ### Catch Cup `catch-1500`

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T14:59:31.353Z",
+  "fetchedAt": "2026-12-07T19:51:43.735Z",
   "topN": 30,
   "source": "pvpoke",
   "leagues": {
@@ -2153,6 +2153,357 @@
         }
       ]
     },
+    "mountain-1500": {
+      "id": "mountain-1500",
+      "cup": "mountain",
+      "meta": "mountain",
+      "name": "Mountain Cup",
+      "cpCap": 1500,
+      "species": [
+        {
+          "dex": 823,
+          "name": "Corviknight",
+          "speciesId": "corviknight",
+          "score": 97.9,
+          "forms": [
+            "corviknight",
+            "corviknight_shadow"
+          ],
+          "eliteMoves": [
+            "air cutter"
+          ]
+        },
+        {
+          "dex": 660,
+          "name": "Diggersby",
+          "speciesId": "diggersby",
+          "score": 94.4,
+          "forms": [
+            "diggersby",
+            "diggersby_shadow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 195,
+          "name": "Quagsire",
+          "speciesId": "quagsire_shadow",
+          "score": 93.9,
+          "forms": [
+            "quagsire_shadow",
+            "quagsire"
+          ],
+          "eliteMoves": [
+            "aqua tail"
+          ]
+        },
+        {
+          "dex": 260,
+          "name": "Swampert",
+          "speciesId": "swampert_shadow",
+          "score": 93.3,
+          "forms": [
+            "swampert_shadow",
+            "swampert"
+          ],
+          "eliteMoves": [
+            "hydro cannon"
+          ]
+        },
+        {
+          "dex": 949,
+          "name": "Toedscruel",
+          "speciesId": "toedscruel",
+          "score": 92.6,
+          "forms": [
+            "toedscruel"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 207,
+          "name": "Gligar",
+          "speciesId": "gligar",
+          "score": 91.1,
+          "forms": [
+            "gligar",
+            "gligar_shadow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 681,
+          "name": "Aegislash",
+          "speciesId": "aegislash_shield",
+          "score": 91,
+          "forms": [
+            "aegislash_shield"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 131,
+          "name": "Lapras",
+          "speciesId": "lapras",
+          "score": 90.2,
+          "forms": [
+            "lapras",
+            "lapras_shadow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 365,
+          "name": "Walrein",
+          "speciesId": "walrein",
+          "score": 90.2,
+          "forms": [
+            "walrein",
+            "walrein_shadow"
+          ],
+          "eliteMoves": [
+            "icicle spear",
+            "powder snow"
+          ]
+        },
+        {
+          "dex": 537,
+          "name": "Seismitoad",
+          "speciesId": "seismitoad",
+          "score": 89.5,
+          "forms": [
+            "seismitoad"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 413,
+          "name": "Wormadam",
+          "speciesId": "wormadam_trash",
+          "score": 89.3,
+          "forms": [
+            "wormadam_trash",
+            "wormadam_sandy"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 423,
+          "name": "Gastrodon",
+          "speciesId": "gastrodon",
+          "score": 88.8,
+          "forms": [
+            "gastrodon"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 364,
+          "name": "Sealeo",
+          "speciesId": "sealeo",
+          "score": 88.5,
+          "forms": [
+            "sealeo",
+            "sealeo_shadow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 395,
+          "name": "Empoleon",
+          "speciesId": "empoleon_shadow",
+          "score": 88,
+          "forms": [
+            "empoleon_shadow",
+            "empoleon"
+          ],
+          "eliteMoves": [
+            "hydro cannon"
+          ]
+        },
+        {
+          "dex": 205,
+          "name": "Forretress",
+          "speciesId": "forretress",
+          "score": 87.6,
+          "forms": [
+            "forretress",
+            "forretress_shadow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 809,
+          "name": "Melmetal",
+          "speciesId": "melmetal",
+          "score": 87.6,
+          "forms": [
+            "melmetal"
+          ],
+          "eliteMoves": [
+            "double iron bash"
+          ]
+        },
+        {
+          "dex": 448,
+          "name": "Lucario",
+          "speciesId": "lucario",
+          "score": 87.3,
+          "forms": [
+            "lucario"
+          ],
+          "eliteMoves": [
+            "force palm"
+          ]
+        },
+        {
+          "dex": 680,
+          "name": "Doublade",
+          "speciesId": "doublade",
+          "score": 87,
+          "forms": [
+            "doublade"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 87,
+          "name": "Dewgong",
+          "speciesId": "dewgong_shadow",
+          "score": 86.7,
+          "forms": [
+            "dewgong_shadow",
+            "dewgong"
+          ],
+          "eliteMoves": [
+            "ice shard",
+            "icy wind"
+          ]
+        },
+        {
+          "dex": 867,
+          "name": "Runerigus",
+          "speciesId": "runerigus",
+          "score": 86.6,
+          "forms": [
+            "runerigus"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 598,
+          "name": "Ferrothorn",
+          "speciesId": "ferrothorn",
+          "score": 86.3,
+          "forms": [
+            "ferrothorn",
+            "ferrothorn_shadow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 221,
+          "name": "Piloswine",
+          "speciesId": "piloswine",
+          "score": 86.3,
+          "forms": [
+            "piloswine",
+            "piloswine_shadow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 340,
+          "name": "Whiscash",
+          "speciesId": "whiscash",
+          "score": 85.9,
+          "forms": [
+            "whiscash",
+            "whiscash_shadow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 227,
+          "name": "Skarmory",
+          "speciesId": "skarmory",
+          "score": 85.5,
+          "forms": [
+            "skarmory",
+            "skarmory_shadow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 460,
+          "name": "Abomasnow",
+          "speciesId": "abomasnow",
+          "score": 85,
+          "forms": [
+            "abomasnow",
+            "abomasnow_shadow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 105,
+          "name": "Marowak",
+          "speciesId": "marowak",
+          "score": 84.9,
+          "forms": [
+            "marowak",
+            "marowak_shadow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 983,
+          "name": "Kingambit",
+          "speciesId": "kingambit",
+          "score": 84.7,
+          "forms": [
+            "kingambit"
+          ],
+          "eliteMoves": [
+            "kowtow cleave"
+          ]
+        },
+        {
+          "dex": 975,
+          "name": "Cetitan",
+          "speciesId": "cetitan",
+          "score": 84.3,
+          "forms": [
+            "cetitan"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 389,
+          "name": "Torterra",
+          "speciesId": "torterra",
+          "score": 84.3,
+          "forms": [
+            "torterra",
+            "torterra_shadow"
+          ],
+          "eliteMoves": [
+            "frenzy plant"
+          ]
+        },
+        {
+          "dex": 770,
+          "name": "Palossand",
+          "speciesId": "palossand",
+          "score": 84.2,
+          "forms": [
+            "palossand",
+            "palossand_shadow"
+          ],
+          "eliteMoves": []
+        }
+      ]
+    },
     "catch-1500": {
       "id": "catch-1500",
       "cup": "catch",
@@ -2510,7 +2861,8 @@
       "start": "2026-12-08T21:00:00.000Z",
       "end": "2026-12-15T21:00:00.000Z",
       "cups": [
-        "mega-1500"
+        "mega-1500",
+        "mountain-1500"
       ],
       "leagues": [
         "great"
