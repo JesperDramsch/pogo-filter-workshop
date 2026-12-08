@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T19:51:45.615Z",
+  "fetchedAt": "2026-12-08T18:42:23.432Z",
   "feedHealth": {
     "status": "passing",
     "since": "2026-12-04T14:59:32.327Z"
@@ -30,81 +30,6 @@
       ],
       "unresolved": [],
       "hasCostumes": false
-    },
-    {
-      "id": "event-twilight-wishes-2026-11-24t10-00-00",
-      "title": "Twilight Wishes",
-      "category": "Event",
-      "start": "2026-11-24T10:00:00",
-      "end": "2026-11-30T20:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "spawnDex": [
-        35,
-        120,
-        605,
-        744
-      ],
-      "spawns": [
-        "Clefairy",
-        "Elgyem",
-        "Rockruff",
-        "Staryu"
-      ],
-      "spawnForms": [
-        {
-          "name": "Clefairy",
-          "dex": 35,
-          "region": null,
-          "types": [
-            "fairy"
-          ]
-        },
-        {
-          "name": "Staryu",
-          "dex": 120,
-          "region": null,
-          "types": [
-            "water"
-          ]
-        },
-        {
-          "name": "Elgyem",
-          "dex": 605,
-          "region": null,
-          "types": [
-            "psychic"
-          ]
-        },
-        {
-          "name": "Rockruff",
-          "dex": 744,
-          "region": null,
-          "types": [
-            "rock"
-          ]
-        }
-      ],
-      "researchDex": [
-        94,
-        120,
-        426,
-        605,
-        840,
-        942,
-        946
-      ],
-      "research": [
-        "Applin",
-        "Bramblin",
-        "Drifblim",
-        "Elgyem",
-        "Gengar",
-        "Maschiff",
-        "Staryu"
-      ],
-      "unresolved": [],
-      "hasCostumes": true
     },
     {
       "id": "event-tropical-paradise-2026-12-01t10-00-00",
@@ -282,17 +207,33 @@
       "venue": null,
       "spawnDex": [
         4,
+        137,
+        258,
+        326,
+        330,
         359,
+        371,
         396,
         443,
-        810
+        546,
+        767,
+        810,
+        973
       ],
       "spawns": [
         "Absol",
+        "Bagon",
         "Charmander",
+        "Cottonee",
+        "Flamigo",
+        "Flygon",
         "Gible",
         "Grookey",
-        "Starly"
+        "Grumpig",
+        "Mudkip",
+        "Porygon",
+        "Starly",
+        "Wimpod"
       ],
       "spawnForms": [
         {
@@ -304,11 +245,52 @@
           ]
         },
         {
+          "name": "Porygon",
+          "dex": 137,
+          "region": null,
+          "types": [
+            "normal"
+          ]
+        },
+        {
+          "name": "Mudkip",
+          "dex": 258,
+          "region": null,
+          "types": [
+            "water"
+          ]
+        },
+        {
+          "name": "Grumpig",
+          "dex": 326,
+          "region": null,
+          "types": [
+            "psychic"
+          ]
+        },
+        {
+          "name": "Flygon",
+          "dex": 330,
+          "region": null,
+          "types": [
+            "ground",
+            "dragon"
+          ]
+        },
+        {
           "name": "Absol",
           "dex": 359,
           "region": null,
           "types": [
             "dark"
+          ]
+        },
+        {
+          "name": "Bagon",
+          "dex": 371,
+          "region": null,
+          "types": [
+            "dragon"
           ]
         },
         {
@@ -330,11 +312,38 @@
           ]
         },
         {
+          "name": "Cottonee",
+          "dex": 546,
+          "region": null,
+          "types": [
+            "grass",
+            "fairy"
+          ]
+        },
+        {
+          "name": "Wimpod",
+          "dex": 767,
+          "region": null,
+          "types": [
+            "bug",
+            "water"
+          ]
+        },
+        {
           "name": "Grookey",
           "dex": 810,
           "region": null,
           "types": [
             "grass"
+          ]
+        },
+        {
+          "name": "Flamigo",
+          "dex": 973,
+          "region": null,
+          "types": [
+            "flying",
+            "fighting"
           ]
         }
       ],
@@ -534,75 +543,80 @@
       "research": [],
       "unresolved": [],
       "hasCostumes": false
+    },
+    {
+      "id": "event-winter-holiday-2026-2026-12-22t10-00-00",
+      "title": "Winter Holiday 2026",
+      "category": "Event",
+      "start": "2026-12-22T10:00:00",
+      "end": "2026-12-28T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "spawnDex": [
+        114,
+        194,
+        225,
+        582,
+        615
+      ],
+      "spawns": [
+        "Cryogonal",
+        "Delibird",
+        "Tangela",
+        "Vanillite",
+        "Wooper"
+      ],
+      "spawnForms": [
+        {
+          "name": "Winter Attire Tangela",
+          "dex": 114,
+          "region": null,
+          "types": [
+            "grass"
+          ]
+        },
+        {
+          "name": "Winter Attire Paldean Wooper",
+          "dex": 194,
+          "region": null,
+          "types": [
+            "water",
+            "ground"
+          ]
+        },
+        {
+          "name": "Holiday Delibird",
+          "dex": 225,
+          "region": null,
+          "types": [
+            "ice",
+            "flying"
+          ]
+        },
+        {
+          "name": "Vanillite",
+          "dex": 582,
+          "region": null,
+          "types": [
+            "ice"
+          ]
+        },
+        {
+          "name": "Cryogonal",
+          "dex": 615,
+          "region": null,
+          "types": [
+            "ice"
+          ]
+        }
+      ],
+      "researchDex": [],
+      "research": [],
+      "unresolved": [],
+      "hasCostumes": false
     }
   ],
   "eggPools": [
-    {
-      "id": "season-twilight-trails-2026-09-08t10-00-00-eggs",
-      "title": "Twilight Trails",
-      "category": "Season",
-      "start": "2026-09-08T10:00:00",
-      "end": "2026-12-01T10:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "eggDex": [
-        52,
-        79,
-        147,
-        215,
-        222,
-        236,
-        239,
-        240,
-        263,
-        298,
-        302,
-        371,
-        406,
-        439,
-        446,
-        618,
-        621,
-        636,
-        679,
-        780,
-        850,
-        859,
-        872,
-        876,
-        926,
-        942
-      ],
-      "eggs": [
-        "Azurill",
-        "Bagon",
-        "Budew",
-        "Corsola",
-        "Drampa",
-        "Dratini",
-        "Druddigon",
-        "Elekid",
-        "Fidough",
-        "Honedge",
-        "Impidimp",
-        "Indeedee",
-        "Larvesta",
-        "Magby",
-        "Maschiff",
-        "Meowth",
-        "Mime Jr.",
-        "Munchlax",
-        "Sableye",
-        "Sizzlipede",
-        "Slowpoke",
-        "Sneasel",
-        "Snom",
-        "Stunfisk",
-        "Tyrogue",
-        "Zigzagoon"
-      ],
-      "unresolved": []
-    },
     {
       "id": "season-daydream-destinations-2026-12-01t10-00-00-eggs",
       "title": "Daydream Destinations",
@@ -688,13 +702,6 @@
   ],
   "signals": [
     {
-      "id": "max|max-mondays-dynamax-cryogonal-during-max-monday-2026-11-30t06-00-00",
-      "kind": "max",
-      "title": "Dynamax Cryogonal during Max Monday",
-      "start": "2026-11-30T06:00:00",
-      "end": "2026-11-30T21:00:00"
-    },
-    {
       "id": "max|max-battles-gigantamax-inteleon-max-battle-day-2026-12-05t14-00-00",
       "kind": "max",
       "title": "Gigantamax Inteleon Max Battle Day",
@@ -731,59 +738,6 @@
     }
   ],
   "bonuses": [
-    {
-      "id": "season-twilight-trails-2026-09-08t10-00-00",
-      "title": "Twilight Trails",
-      "category": "Season",
-      "start": "2026-09-08T10:00:00",
-      "end": "2026-12-01T10:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "2× Daily Adventure Incense duration",
-        "Increased XP and Stardust from hatching Eggs",
-        "Increased limits on opening Gifts, receiving Gifts from PokéStop and Gym Photo Discs, and storing Gifts",
-        "One additional Candy for trading Pokémon",
-        "One guaranteed Candy XL when trading Pokémon for Trainers level 31 and above"
-      ]
-    },
-    {
-      "id": "go-pass-go-pass-november-2026-11-03t10-00-00",
-      "title": "GO Pass: November",
-      "category": "GO Pass",
-      "start": "2026-11-03T10:00:00",
-      "end": "2026-12-01T10:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "2× Daily Adventure Incense duration",
-        "Hold 10 more Gifts in your Item Bag",
-        "Hold up to 20 more Gifts in your Item Bag",
-        "Increased XP and Stardust from hatching Eggs",
-        "One additional Candy for trading Pokémon",
-        "Open up to 40 Gifts per day",
-        "Open up to 50 Gifts per day",
-        "Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs",
-        "Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs",
-        "Trainers level 31 and above will receive one guaranteed Candy XL when trading Pokémon"
-      ]
-    },
-    {
-      "id": "event-twilight-wishes-2026-11-24t10-00-00",
-      "title": "Twilight Wishes",
-      "category": "Event",
-      "start": "2026-11-24T10:00:00",
-      "end": "2026-11-30T20:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "2× Stardust for catching Pokémon",
-        "GO Pass Deluxe: 3× Stardust for catching Pokémon",
-        "Increased chance to become Lucky Friends",
-        "Increased chance to encounter Shiny Staryu and Shiny Elgyem",
-        "Increased chance to get Lucky Pokémon in trades"
-      ]
-    },
     {
       "id": "event-tropical-paradise-2026-12-01t10-00-00",
       "title": "Tropical Paradise",
@@ -920,6 +874,21 @@
         "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
         "Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. local time",
         "Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST"
+      ]
+    },
+    {
+      "id": "event-winter-holiday-2026-2026-12-22t10-00-00",
+      "title": "Winter Holiday 2026",
+      "category": "Event",
+      "start": "2026-12-22T10:00:00",
+      "end": "2026-12-28T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "1.5× XP from Raid Battles",
+        "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event",
+        "GO Pass Deluxe: 2× Stardust from opening Gifts",
+        "GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs"
       ]
     }
   ]

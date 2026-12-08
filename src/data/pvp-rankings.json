@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T19:51:43.735Z",
+  "fetchedAt": "2026-12-08T18:42:21.428Z",
   "topN": 30,
   "source": "pvpoke",
   "leagues": {
@@ -10,7 +10,7 @@
           "dex": 809,
           "name": "Melmetal",
           "speciesId": "melmetal",
-          "score": 93.9,
+          "score": 94.1,
           "forms": [
             "melmetal"
           ],
@@ -29,35 +29,48 @@
           "eliteMoves": []
         },
         {
-          "dex": 36,
-          "name": "Clefable",
-          "speciesId": "clefable",
-          "score": 92.4,
-          "forms": [
-            "clefable"
-          ],
-          "eliteMoves": []
-        },
-        {
           "dex": 845,
           "name": "Cramorant",
           "speciesId": "cramorant",
-          "score": 92.3,
+          "score": 92.6,
           "forms": [
             "cramorant"
           ],
           "eliteMoves": []
         },
         {
+          "dex": 195,
+          "name": "Quagsire",
+          "speciesId": "quagsire_shadow",
+          "score": 92.5,
+          "forms": [
+            "quagsire_shadow",
+            "quagsire"
+          ],
+          "eliteMoves": [
+            "aqua tail"
+          ]
+        },
+        {
           "dex": 38,
           "name": "Ninetales",
           "speciesId": "ninetales_shadow",
-          "score": 92.2,
+          "score": 92.3,
           "forms": [
             "ninetales_shadow",
             "ninetales",
-            "ninetales_alolan",
-            "ninetales_alolan_shadow"
+            "ninetales_alolan_shadow",
+            "ninetales_alolan"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 36,
+          "name": "Clefable",
+          "speciesId": "clefable",
+          "score": 92.2,
+          "forms": [
+            "clefable"
           ],
           "eliteMoves": []
         },
@@ -65,7 +78,7 @@
           "dex": 334,
           "name": "Altaria",
           "speciesId": "altaria",
-          "score": 92,
+          "score": 91.9,
           "forms": [
             "altaria",
             "altaria_shadow"
@@ -75,10 +88,20 @@
           ]
         },
         {
+          "dex": 428,
+          "name": "Lopunny",
+          "speciesId": "lopunny",
+          "score": 91.9,
+          "forms": [
+            "lopunny"
+          ],
+          "eliteMoves": []
+        },
+        {
           "dex": 671,
           "name": "Florges",
           "speciesId": "florges",
-          "score": 91.9,
+          "score": 91.8,
           "forms": [
             "florges"
           ],
@@ -97,17 +120,14 @@
           "eliteMoves": []
         },
         {
-          "dex": 195,
-          "name": "Quagsire",
-          "speciesId": "quagsire",
+          "dex": 980,
+          "name": "Clodsire",
+          "speciesId": "clodsire",
           "score": 91.6,
           "forms": [
-            "quagsire",
-            "quagsire_shadow"
+            "clodsire"
           ],
-          "eliteMoves": [
-            "aqua tail"
-          ]
+          "eliteMoves": []
         },
         {
           "dex": 823,
@@ -124,30 +144,6 @@
           ]
         },
         {
-          "dex": 635,
-          "name": "Hydreigon",
-          "speciesId": "hydreigon_shadow",
-          "score": 91.5,
-          "forms": [
-            "hydreigon_shadow",
-            "hydreigon"
-          ],
-          "eliteMoves": [
-            "brutal swing"
-          ]
-        },
-        {
-          "dex": 618,
-          "name": "Stunfisk",
-          "speciesId": "stunfisk_galarian",
-          "score": 91.5,
-          "forms": [
-            "stunfisk_galarian",
-            "stunfisk"
-          ],
-          "eliteMoves": []
-        },
-        {
           "dex": 288,
           "name": "Vigoroth",
           "speciesId": "vigoroth",
@@ -159,35 +155,28 @@
           "eliteMoves": []
         },
         {
-          "dex": 206,
-          "name": "Dunsparce",
-          "speciesId": "dunsparce",
+          "dex": 635,
+          "name": "Hydreigon",
+          "speciesId": "hydreigon_shadow",
           "score": 91.4,
           "forms": [
-            "dunsparce"
+            "hydreigon_shadow",
+            "hydreigon"
           ],
-          "eliteMoves": []
+          "eliteMoves": [
+            "brutal swing"
+          ]
         },
         {
           "dex": 105,
           "name": "Marowak",
           "speciesId": "marowak",
-          "score": 91.3,
+          "score": 91.2,
           "forms": [
             "marowak",
             "marowak_shadow",
-            "marowak_alolan",
-            "marowak_alolan_shadow"
-          ],
-          "eliteMoves": []
-        },
-        {
-          "dex": 980,
-          "name": "Clodsire",
-          "speciesId": "clodsire",
-          "score": 91.1,
-          "forms": [
-            "clodsire"
+            "marowak_alolan_shadow",
+            "marowak_alolan"
           ],
           "eliteMoves": []
         },
@@ -204,12 +193,32 @@
           ]
         },
         {
+          "dex": 799,
+          "name": "Guzzlord",
+          "speciesId": "guzzlord",
+          "score": 90.9,
+          "forms": [
+            "guzzlord"
+          ],
+          "eliteMoves": []
+        },
+        {
           "dex": 593,
           "name": "Jellicent",
           "speciesId": "jellicent",
-          "score": 90.8,
+          "score": 90.9,
           "forms": [
             "jellicent"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 748,
+          "name": "Toxapex",
+          "speciesId": "toxapex",
+          "score": 90.8,
+          "forms": [
+            "toxapex"
           ],
           "eliteMoves": []
         },
@@ -235,54 +244,13 @@
           "eliteMoves": []
         },
         {
-          "dex": 748,
-          "name": "Toxapex",
-          "speciesId": "toxapex",
-          "score": 90.6,
-          "forms": [
-            "toxapex"
-          ],
-          "eliteMoves": []
-        },
-        {
-          "dex": 428,
-          "name": "Lopunny",
-          "speciesId": "lopunny",
+          "dex": 618,
+          "name": "Stunfisk",
+          "speciesId": "stunfisk",
           "score": 90.5,
           "forms": [
-            "lopunny"
-          ],
-          "eliteMoves": []
-        },
-        {
-          "dex": 799,
-          "name": "Guzzlord",
-          "speciesId": "guzzlord",
-          "score": 90.4,
-          "forms": [
-            "guzzlord"
-          ],
-          "eliteMoves": []
-        },
-        {
-          "dex": 197,
-          "name": "Umbreon",
-          "speciesId": "umbreon",
-          "score": 90.4,
-          "forms": [
-            "umbreon"
-          ],
-          "eliteMoves": [
-            "last resort"
-          ]
-        },
-        {
-          "dex": 184,
-          "name": "Azumarill",
-          "speciesId": "azumarill",
-          "score": 90.3,
-          "forms": [
-            "azumarill"
+            "stunfisk",
+            "stunfisk_galarian"
           ],
           "eliteMoves": []
         },
@@ -290,7 +258,7 @@
           "dex": 22,
           "name": "Fearow",
           "speciesId": "fearow",
-          "score": 90.3,
+          "score": 90.4,
           "forms": [
             "fearow"
           ],
@@ -300,7 +268,7 @@
           "dex": 979,
           "name": "Annihilape",
           "speciesId": "annihilape_shadow",
-          "score": 90.2,
+          "score": 90.3,
           "forms": [
             "annihilape_shadow",
             "annihilape"
@@ -313,7 +281,7 @@
           "dex": 752,
           "name": "Araquanid",
           "speciesId": "araquanid",
-          "score": 90.2,
+          "score": 90.3,
           "forms": [
             "araquanid",
             "araquanid_shadow"
@@ -321,27 +289,63 @@
           "eliteMoves": []
         },
         {
-          "dex": 737,
-          "name": "Charjabug",
-          "speciesId": "charjabug",
-          "score": 90.2,
+          "dex": 395,
+          "name": "Empoleon",
+          "speciesId": "empoleon",
+          "score": 90.3,
           "forms": [
-            "charjabug",
-            "charjabug_shadow"
+            "empoleon",
+            "empoleon_shadow"
           ],
           "eliteMoves": [
-            "volt switch"
+            "hydro cannon"
           ]
         },
         {
-          "dex": 386,
-          "name": "Deoxys",
-          "speciesId": "deoxys_defense",
+          "dex": 206,
+          "name": "Dunsparce",
+          "speciesId": "dunsparce",
           "score": 90.2,
           "forms": [
-            "deoxys_defense"
+            "dunsparce"
           ],
           "eliteMoves": []
+        },
+        {
+          "dex": 68,
+          "name": "Machamp",
+          "speciesId": "machamp_shadow",
+          "score": 90.2,
+          "forms": [
+            "machamp_shadow",
+            "machamp"
+          ],
+          "eliteMoves": [
+            "karate chop"
+          ]
+        },
+        {
+          "dex": 687,
+          "name": "Malamar",
+          "speciesId": "malamar_shadow",
+          "score": 90.2,
+          "forms": [
+            "malamar_shadow",
+            "malamar"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 197,
+          "name": "Umbreon",
+          "speciesId": "umbreon",
+          "score": 90.2,
+          "forms": [
+            "umbreon"
+          ],
+          "eliteMoves": [
+            "last resort"
+          ]
         }
       ]
     },
@@ -1073,7 +1077,7 @@
           "dex": 302,
           "name": "Sableye",
           "speciesId": "sableye_mega",
-          "score": 94.3,
+          "score": 94.2,
           "forms": [
             "sableye_mega",
             "sableye_shadow",
@@ -1097,7 +1101,7 @@
           "dex": 778,
           "name": "Mimikyu",
           "speciesId": "mimikyu",
-          "score": 93.6,
+          "score": 93.5,
           "forms": [
             "mimikyu"
           ],
@@ -1107,7 +1111,7 @@
           "dex": 36,
           "name": "Clefable",
           "speciesId": "clefable",
-          "score": 92.8,
+          "score": 92.5,
           "forms": [
             "clefable",
             "clefable_mega"
@@ -1115,10 +1119,20 @@
           "eliteMoves": []
         },
         {
+          "dex": 845,
+          "name": "Cramorant",
+          "speciesId": "cramorant",
+          "score": 92.4,
+          "forms": [
+            "cramorant"
+          ],
+          "eliteMoves": []
+        },
+        {
           "dex": 38,
           "name": "Ninetales",
           "speciesId": "ninetales_shadow",
-          "score": 92.3,
+          "score": 92.4,
           "forms": [
             "ninetales_shadow",
             "ninetales",
@@ -1128,24 +1142,26 @@
           "eliteMoves": []
         },
         {
-          "dex": 845,
-          "name": "Cramorant",
-          "speciesId": "cramorant",
-          "score": 92.2,
+          "dex": 195,
+          "name": "Quagsire",
+          "speciesId": "quagsire",
+          "score": 92.3,
           "forms": [
-            "cramorant"
+            "quagsire",
+            "quagsire_shadow"
           ],
-          "eliteMoves": []
+          "eliteMoves": [
+            "aqua tail"
+          ]
         },
         {
           "dex": 334,
           "name": "Altaria",
           "speciesId": "altaria",
-          "score": 92.1,
+          "score": 92,
           "forms": [
             "altaria",
-            "altaria_shadow",
-            "altaria_mega"
+            "altaria_shadow"
           ],
           "eliteMoves": [
             "moonblast"
@@ -1155,7 +1171,7 @@
           "dex": 671,
           "name": "Florges",
           "speciesId": "florges",
-          "score": 92.1,
+          "score": 92,
           "forms": [
             "florges"
           ],
@@ -1164,12 +1180,12 @@
           ]
         },
         {
-          "dex": 222,
-          "name": "Corsola",
-          "speciesId": "corsola_galarian",
-          "score": 91.6,
+          "dex": 428,
+          "name": "Lopunny",
+          "speciesId": "lopunny",
+          "score": 91.8,
           "forms": [
-            "corsola_galarian"
+            "lopunny"
           ],
           "eliteMoves": []
         },
@@ -1177,13 +1193,23 @@
           "dex": 959,
           "name": "Tinkaton",
           "speciesId": "tinkaton",
-          "score": 91.6,
+          "score": 91.7,
           "forms": [
             "tinkaton"
           ],
           "eliteMoves": [
             "gigaton hammer"
           ]
+        },
+        {
+          "dex": 222,
+          "name": "Corsola",
+          "speciesId": "corsola_galarian",
+          "score": 91.5,
+          "forms": [
+            "corsola_galarian"
+          ],
+          "eliteMoves": []
         },
         {
           "dex": 823,
@@ -1200,17 +1226,14 @@
           ]
         },
         {
-          "dex": 195,
-          "name": "Quagsire",
-          "speciesId": "quagsire",
-          "score": 91.5,
+          "dex": 980,
+          "name": "Clodsire",
+          "speciesId": "clodsire",
+          "score": 91.4,
           "forms": [
-            "quagsire",
-            "quagsire_shadow"
+            "clodsire"
           ],
-          "eliteMoves": [
-            "aqua tail"
-          ]
+          "eliteMoves": []
         },
         {
           "dex": 635,
@@ -1229,7 +1252,7 @@
           "dex": 288,
           "name": "Vigoroth",
           "speciesId": "vigoroth",
-          "score": 91.4,
+          "score": 91.3,
           "forms": [
             "vigoroth",
             "vigoroth_shadow"
@@ -1237,20 +1260,10 @@
           "eliteMoves": []
         },
         {
-          "dex": 206,
-          "name": "Dunsparce",
-          "speciesId": "dunsparce",
-          "score": 91.3,
-          "forms": [
-            "dunsparce"
-          ],
-          "eliteMoves": []
-        },
-        {
           "dex": 105,
           "name": "Marowak",
           "speciesId": "marowak",
-          "score": 91.3,
+          "score": 91.2,
           "forms": [
             "marowak",
             "marowak_shadow",
@@ -1260,23 +1273,33 @@
           "eliteMoves": []
         },
         {
-          "dex": 618,
-          "name": "Stunfisk",
-          "speciesId": "stunfisk_galarian",
-          "score": 91.1,
+          "dex": 799,
+          "name": "Guzzlord",
+          "speciesId": "guzzlord",
+          "score": 90.8,
           "forms": [
-            "stunfisk_galarian",
-            "stunfisk"
+            "guzzlord"
           ],
           "eliteMoves": []
         },
         {
-          "dex": 980,
-          "name": "Clodsire",
-          "speciesId": "clodsire",
-          "score": 90.9,
+          "dex": 748,
+          "name": "Toxapex",
+          "speciesId": "toxapex",
+          "score": 90.7,
           "forms": [
-            "clodsire"
+            "toxapex"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 752,
+          "name": "Araquanid",
+          "speciesId": "araquanid",
+          "score": 90.6,
+          "forms": [
+            "araquanid",
+            "araquanid_shadow"
           ],
           "eliteMoves": []
         },
@@ -1284,32 +1307,29 @@
           "dex": 184,
           "name": "Azumarill",
           "speciesId": "azumarill",
-          "score": 90.7,
+          "score": 90.6,
           "forms": [
             "azumarill"
           ],
           "eliteMoves": []
         },
         {
-          "dex": 197,
-          "name": "Umbreon",
-          "speciesId": "umbreon",
-          "score": 90.7,
-          "forms": [
-            "umbreon"
-          ],
-          "eliteMoves": [
-            "last resort"
-          ]
-        },
-        {
-          "dex": 752,
-          "name": "Araquanid",
-          "speciesId": "araquanid",
+          "dex": 22,
+          "name": "Fearow",
+          "speciesId": "fearow",
           "score": 90.5,
           "forms": [
-            "araquanid",
-            "araquanid_shadow"
+            "fearow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 593,
+          "name": "Jellicent",
+          "speciesId": "jellicent",
+          "score": 90.5,
+          "forms": [
+            "jellicent"
           ],
           "eliteMoves": []
         },
@@ -1324,50 +1344,46 @@
           "eliteMoves": []
         },
         {
-          "dex": 22,
-          "name": "Fearow",
-          "speciesId": "fearow",
-          "score": 90.4,
+          "dex": 618,
+          "name": "Stunfisk",
+          "speciesId": "stunfisk",
+          "score": 90.5,
           "forms": [
-            "fearow"
+            "stunfisk",
+            "stunfisk_galarian"
           ],
           "eliteMoves": []
         },
         {
-          "dex": 593,
-          "name": "Jellicent",
-          "speciesId": "jellicent",
+          "dex": 197,
+          "name": "Umbreon",
+          "speciesId": "umbreon",
           "score": 90.4,
           "forms": [
-            "jellicent"
+            "umbreon"
           ],
-          "eliteMoves": []
+          "eliteMoves": [
+            "last resort"
+          ]
         },
         {
-          "dex": 428,
-          "name": "Lopunny",
-          "speciesId": "lopunny",
-          "score": 90.4,
+          "dex": 395,
+          "name": "Empoleon",
+          "speciesId": "empoleon",
+          "score": 90.2,
           "forms": [
-            "lopunny"
+            "empoleon",
+            "empoleon_shadow"
           ],
-          "eliteMoves": []
-        },
-        {
-          "dex": 748,
-          "name": "Toxapex",
-          "speciesId": "toxapex",
-          "score": 90.4,
-          "forms": [
-            "toxapex"
-          ],
-          "eliteMoves": []
+          "eliteMoves": [
+            "hydro cannon"
+          ]
         },
         {
           "dex": 737,
           "name": "Charjabug",
           "speciesId": "charjabug",
-          "score": 90.3,
+          "score": 90.1,
           "forms": [
             "charjabug",
             "charjabug_shadow"
@@ -1377,12 +1393,12 @@
           ]
         },
         {
-          "dex": 799,
-          "name": "Guzzlord",
-          "speciesId": "guzzlord",
-          "score": 90.3,
+          "dex": 206,
+          "name": "Dunsparce",
+          "speciesId": "dunsparce",
+          "score": 90.1,
           "forms": [
-            "guzzlord"
+            "dunsparce"
           ],
           "eliteMoves": []
         },
@@ -1397,19 +1413,6 @@
             "malamar"
           ],
           "eliteMoves": []
-        },
-        {
-          "dex": 395,
-          "name": "Empoleon",
-          "speciesId": "empoleon",
-          "score": 90,
-          "forms": [
-            "empoleon",
-            "empoleon_shadow"
-          ],
-          "eliteMoves": [
-            "hydro cannon"
-          ]
         }
       ]
     },

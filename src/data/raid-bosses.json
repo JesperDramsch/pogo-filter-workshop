@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T19:51:40.346Z",
+  "fetchedAt": "2026-12-08T18:42:18.341Z",
   "raids": {
     "mega": [
       {
@@ -633,42 +633,195 @@
           ]
         }
       ]
-    }
-  ],
-  "eventMaxBattles": [
+    },
     {
-      "eventID": "max-mondays-2026-12-07",
-      "name": "Dynamax Deino during Max Monday",
-      "eventType": "max-mondays",
-      "start": "2026-12-07T06:00:00.000",
-      "end": "2026-12-07T21:00:00.000",
+      "eventID": "raidhour20261209",
+      "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
+      "eventType": "raid-hour",
+      "start": "2026-12-09T18:00:00.000",
+      "end": "2026-12-09T19:00:00.000",
+      "isShadow": false,
+      "isMega": false,
       "bosses": [
         {
-          "id": "DEINO",
-          "form": "DEINO_NORMAL",
+          "id": "LATIAS",
+          "form": "LATIAS_NORMAL",
           "names": {
-            "en": "Deino"
+            "en": "Latias"
           },
           "types": [
-            "dark",
-            "dragon"
+            "dragon",
+            "psychic"
           ],
           "resistorTypes": [
-            "fighting",
             "steel",
+            "psychic",
             "dark",
             "fairy"
           ],
           "seMoveTypes": [
-            "fighting",
             "bug",
+            "ghost",
             "ice",
             "dragon",
+            "dark",
             "fairy"
+          ]
+        },
+        {
+          "id": "LATIOS",
+          "form": "LATIOS_NORMAL",
+          "names": {
+            "en": "Latios"
+          },
+          "types": [
+            "dragon",
+            "psychic"
+          ],
+          "resistorTypes": [
+            "steel",
+            "psychic",
+            "dark",
+            "fairy"
+          ],
+          "seMoveTypes": [
+            "bug",
+            "ghost",
+            "ice",
+            "dragon",
+            "dark",
+            "fairy"
+          ]
+        },
+        {
+          "id": "HEATRAN",
+          "form": "HEATRAN_NORMAL",
+          "names": {
+            "en": "Heatran"
+          },
+          "types": [
+            "fire",
+            "steel"
+          ],
+          "resistorTypes": [
+            "fire",
+            "water",
+            "electric",
+            "dragon"
+          ],
+          "seMoveTypes": [
+            "fighting",
+            "ground",
+            "water"
+          ]
+        },
+        {
+          "id": "COBALION",
+          "form": "COBALION_NORMAL",
+          "names": {
+            "en": "Cobalion"
+          },
+          "types": [
+            "steel",
+            "fighting"
+          ],
+          "resistorTypes": [
+            "flying",
+            "poison",
+            "bug",
+            "ghost",
+            "fire",
+            "water",
+            "electric",
+            "psychic"
+          ],
+          "seMoveTypes": [
+            "fighting",
+            "ground",
+            "fire"
+          ]
+        },
+        {
+          "id": "TERRAKION",
+          "form": "TERRAKION_NORMAL",
+          "names": {
+            "en": "Terrakion"
+          },
+          "types": [
+            "rock",
+            "fighting"
+          ],
+          "resistorTypes": [
+            "fighting",
+            "poison",
+            "ground",
+            "ghost",
+            "psychic",
+            "fairy"
+          ],
+          "seMoveTypes": [
+            "fighting",
+            "ground",
+            "steel",
+            "water",
+            "grass",
+            "psychic",
+            "fairy"
+          ]
+        },
+        {
+          "id": "VIRIZION",
+          "form": "VIRIZION_NORMAL",
+          "names": {
+            "en": "Virizion"
+          },
+          "types": [
+            "grass",
+            "fighting"
+          ],
+          "resistorTypes": [
+            "flying",
+            "poison",
+            "bug",
+            "ghost",
+            "fire",
+            "grass",
+            "psychic",
+            "dragon",
+            "fairy"
+          ],
+          "seMoveTypes": [
+            "flying",
+            "poison",
+            "fire",
+            "psychic",
+            "ice",
+            "fairy"
+          ]
+        },
+        {
+          "id": "REGIELEKI",
+          "form": "REGIELEKI_NORMAL",
+          "names": {
+            "en": "Regieleki"
+          },
+          "types": [
+            "electric"
+          ],
+          "resistorTypes": [
+            "ground",
+            "grass",
+            "electric",
+            "dragon"
+          ],
+          "seMoveTypes": [
+            "ground"
           ]
         }
       ]
-    },
+    }
+  ],
+  "eventMaxBattles": [
     {
       "eventID": "max-mondays-2026-12-14",
       "name": "Dynamax Eevee during Max Monday",
