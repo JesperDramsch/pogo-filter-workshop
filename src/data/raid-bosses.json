@@ -635,187 +635,101 @@
       ]
     },
     {
-      "eventID": "raidhour20261209",
-      "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
-      "eventType": "raid-hour",
-      "start": "2026-12-09T18:00:00.000",
-      "end": "2026-12-09T19:00:00.000",
+      "eventID": "ho-oh-in-5-star-raid-battles-december-2026",
+      "name": "Ho-Oh in 5-star Raid Battles",
+      "eventType": "raid-battles",
+      "start": "2026-12-16T06:00:00.000",
+      "end": "2026-12-22T22:00:00.000",
       "isShadow": false,
       "isMega": false,
       "bosses": [
         {
-          "id": "LATIAS",
-          "form": "LATIAS_NORMAL",
+          "id": "HO_OH",
+          "form": "HO_OH_NORMAL",
           "names": {
-            "en": "Latias"
-          },
-          "types": [
-            "dragon",
-            "psychic"
-          ],
-          "resistorTypes": [
-            "steel",
-            "psychic",
-            "dark",
-            "fairy"
-          ],
-          "seMoveTypes": [
-            "bug",
-            "ghost",
-            "ice",
-            "dragon",
-            "dark",
-            "fairy"
-          ]
-        },
-        {
-          "id": "LATIOS",
-          "form": "LATIOS_NORMAL",
-          "names": {
-            "en": "Latios"
-          },
-          "types": [
-            "dragon",
-            "psychic"
-          ],
-          "resistorTypes": [
-            "steel",
-            "psychic",
-            "dark",
-            "fairy"
-          ],
-          "seMoveTypes": [
-            "bug",
-            "ghost",
-            "ice",
-            "dragon",
-            "dark",
-            "fairy"
-          ]
-        },
-        {
-          "id": "HEATRAN",
-          "form": "HEATRAN_NORMAL",
-          "names": {
-            "en": "Heatran"
+            "en": "Ho-Oh"
           },
           "types": [
             "fire",
-            "steel"
+            "flying"
           ],
           "resistorTypes": [
+            "rock",
             "fire",
             "water",
             "electric",
             "dragon"
           ],
           "seMoveTypes": [
-            "fighting",
-            "ground",
-            "water"
-          ]
-        },
-        {
-          "id": "COBALION",
-          "form": "COBALION_NORMAL",
-          "names": {
-            "en": "Cobalion"
-          },
-          "types": [
-            "steel",
-            "fighting"
-          ],
-          "resistorTypes": [
-            "flying",
-            "poison",
-            "bug",
-            "ghost",
-            "fire",
-            "water",
-            "electric",
-            "psychic"
-          ],
-          "seMoveTypes": [
-            "fighting",
-            "ground",
-            "fire"
-          ]
-        },
-        {
-          "id": "TERRAKION",
-          "form": "TERRAKION_NORMAL",
-          "names": {
-            "en": "Terrakion"
-          },
-          "types": [
             "rock",
-            "fighting"
-          ],
-          "resistorTypes": [
-            "fighting",
-            "poison",
-            "ground",
-            "ghost",
-            "psychic",
-            "fairy"
-          ],
-          "seMoveTypes": [
-            "fighting",
-            "ground",
-            "steel",
             "water",
-            "grass",
-            "psychic",
-            "fairy"
+            "electric"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "eventID": "mega-skarmory-in-mega-raids-december-2026",
+      "name": "Mega Skarmory in Mega Raids",
+      "eventType": "raid-battles",
+      "start": "2026-12-16T06:00:00.000",
+      "end": "2026-12-22T22:00:00.000",
+      "isShadow": false,
+      "isMega": true,
+      "bosses": [
         {
-          "id": "VIRIZION",
-          "form": "VIRIZION_NORMAL",
+          "id": "SKARMORY",
+          "form": null,
           "names": {
-            "en": "Virizion"
+            "en": "Mega Skarmory"
           },
           "types": [
-            "grass",
-            "fighting"
+            "steel",
+            "flying"
           ],
           "resistorTypes": [
-            "flying",
-            "poison",
-            "bug",
-            "ghost",
+            "steel",
             "fire",
-            "grass",
-            "psychic",
-            "dragon",
-            "fairy"
-          ],
-          "seMoveTypes": [
-            "flying",
-            "poison",
-            "fire",
-            "psychic",
-            "ice",
-            "fairy"
-          ]
-        },
-        {
-          "id": "REGIELEKI",
-          "form": "REGIELEKI_NORMAL",
-          "names": {
-            "en": "Regieleki"
-          },
-          "types": [
+            "water",
             "electric"
           ],
+          "seMoveTypes": [
+            "fire",
+            "electric"
+          ]
+        }
+      ]
+    },
+    {
+      "eventID": "raidhour20261216",
+      "name": "Ho-Oh Raid Hour",
+      "eventType": "raid-hour",
+      "start": "2026-12-16T18:00:00.000",
+      "end": "2026-12-16T19:00:00.000",
+      "isShadow": false,
+      "isMega": false,
+      "bosses": [
+        {
+          "id": "HO_OH",
+          "form": "HO_OH_NORMAL",
+          "names": {
+            "en": "Ho-Oh"
+          },
+          "types": [
+            "fire",
+            "flying"
+          ],
           "resistorTypes": [
-            "ground",
-            "grass",
+            "rock",
+            "fire",
+            "water",
             "electric",
             "dragon"
           ],
           "seMoveTypes": [
-            "ground"
+            "rock",
+            "water",
+            "electric"
           ]
         }
       ]
