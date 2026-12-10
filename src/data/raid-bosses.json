@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T18:42:18.341Z",
+  "fetchedAt": "2026-12-10T23:00:23.032Z",
   "raids": {
     "mega": [
       {
@@ -64,150 +64,173 @@
     ],
     "lvl3": [
       {
-        "id": "PYUKUMUKU",
-        "form": "PYUKUMUKU",
+        "id": "RAICHU",
+        "form": "RAICHU",
         "names": {
-          "en": "Pyukumuku",
-          "de": "Gufa",
-          "fr": "Concombaffe",
-          "it": "Pyukumuku",
-          "ja": "ナマコブシ",
-          "ko": "해무기",
-          "es": "Pyukumuku"
+          "en": "Raichu",
+          "de": "Raichu",
+          "fr": "Raichu",
+          "it": "Raichu",
+          "ja": "ライチュウ",
+          "ko": "라이츄",
+          "es": "Raichu"
         },
         "types": [
-          "water"
+          "electric"
         ],
         "resistorTypes": [
-          "water",
+          "ground",
+          "grass",
+          "electric",
+          "dragon"
+        ],
+        "seMoveTypes": [
+          "ground"
+        ]
+      },
+      {
+        "id": "GARCHOMP",
+        "form": "GARCHOMP",
+        "names": {
+          "en": "Garchomp",
+          "de": "Knakrack",
+          "fr": "Carchacrok",
+          "it": "Garchomp",
+          "ja": "ガブリアス",
+          "ko": "한카리아스",
+          "es": "Garchomp"
+        },
+        "types": [
+          "dragon",
+          "ground"
+        ],
+        "resistorTypes": [
+          "flying",
+          "bug",
+          "grass",
+          "fairy"
+        ],
+        "seMoveTypes": [
+          "ice",
+          "dragon",
+          "fairy"
+        ]
+      },
+      {
+        "id": "RILLABOOM",
+        "form": "RILLABOOM",
+        "names": {
+          "en": "Rillaboom",
+          "de": "Gortrom",
+          "fr": "Gorythmic",
+          "it": "Rillaboom",
+          "ja": "ゴリランダー",
+          "ko": "고릴타",
+          "es": "Rillaboom"
+        },
+        "types": [
+          "grass"
+        ],
+        "resistorTypes": [
+          "flying",
+          "poison",
+          "bug",
+          "steel",
+          "fire",
           "grass",
           "dragon"
         ],
         "seMoveTypes": [
-          "electric",
-          "grass"
+          "bug",
+          "fire",
+          "flying",
+          "ice",
+          "poison"
         ]
       }
     ],
     "lvl1": [
       {
-        "id": "DIGLETT",
-        "form": "DIGLETT_ALOLA",
+        "id": "BAGON",
+        "form": "BAGON",
         "names": {
-          "en": "Alolan Diglett",
-          "de": "Alola-Digda",
-          "fr": "Taupiqueur d'Alola",
-          "it": "Diglett di Alola",
-          "ja": "アローラ ディグダ",
-          "ko": "알로라 디그다",
-          "es": "Diglett de Alola"
+          "en": "Bagon",
+          "de": "Kindwurm",
+          "fr": "Draby",
+          "it": "Bagon",
+          "ja": "タツベイ",
+          "ko": "아공이",
+          "es": "Bagon"
         },
         "types": [
-          "ground",
-          "steel"
+          "dragon"
         ],
         "resistorTypes": [
-          "flying",
-          "bug",
-          "water",
-          "grass"
+          "steel",
+          "fairy"
         ],
         "seMoveTypes": [
-          "fighting",
+          "dragon",
+          "fairy",
+          "ice"
+        ]
+      },
+      {
+        "id": "LITTEN",
+        "form": "LITTEN",
+        "names": {
+          "en": "Litten",
+          "de": "Flamiau",
+          "fr": "Flamiaou",
+          "it": "Litten",
+          "ja": "ニャビー",
+          "ko": "냐오불",
+          "es": "Litten"
+        },
+        "types": [
+          "fire"
+        ],
+        "resistorTypes": [
+          "rock",
           "fire",
+          "water",
+          "dragon"
+        ],
+        "seMoveTypes": [
           "ground",
+          "rock",
           "water"
         ]
       },
       {
-        "id": "FRILLISH",
-        "form": "FRILLISH_FEMALE",
+        "id": "FRIGIBAX",
+        "form": "FRIGIBAX",
         "names": {
-          "en": "Frillish (Female)",
-          "de": "Quabbel (Weiblich)",
-          "fr": "Viskuse (Femelle)",
-          "it": "Frillish (Femmina)",
-          "ja": "プルリル (メス)",
-          "ko": "탱그릴 (암컷의 모습)",
-          "es": "Frillish (Hembra)"
+          "en": "Frigibax",
+          "de": "Frospino",
+          "fr": "Frigodo",
+          "it": "Frigibax",
+          "ja": "セビエ",
+          "ko": "드니차",
+          "es": "Frigibax"
         },
         "types": [
-          "water",
-          "ghost"
-        ],
-        "resistorTypes": [
-          "normal",
-          "water",
-          "grass",
           "dragon",
-          "dark"
-        ],
-        "seMoveTypes": [
-          "dark",
-          "electric",
-          "ghost",
-          "grass"
-        ]
-      },
-      {
-        "id": "FRILLISH",
-        "form": "FRILLISH",
-        "names": {
-          "en": "Frillish",
-          "de": "Quabbel",
-          "fr": "Viskuse",
-          "it": "Frillish",
-          "ja": "プルリル",
-          "ko": "탱그릴",
-          "es": "Frillish"
-        },
-        "types": [
-          "water",
-          "ghost"
+          "ice"
         ],
         "resistorTypes": [
-          "normal",
+          "steel",
+          "fire",
           "water",
-          "grass",
-          "dragon",
-          "dark"
-        ],
-        "seMoveTypes": [
-          "dark",
-          "electric",
-          "ghost",
-          "grass"
-        ]
-      },
-      {
-        "id": "SANDYGAST",
-        "form": "SANDYGAST",
-        "names": {
-          "en": "Sandygast",
-          "de": "Sankabuh",
-          "fr": "Bacabouh",
-          "it": "Sandygast",
-          "ja": "スナバァ",
-          "ko": "모래꿍",
-          "es": "Sandygast"
-        },
-        "types": [
-          "ghost",
-          "ground"
-        ],
-        "resistorTypes": [
-          "normal",
-          "flying",
-          "bug",
-          "grass",
-          "dark"
-        ],
-        "seMoveTypes": [
-          "dark",
-          "ghost",
-          "grass",
           "ice",
-          "water"
+          "fairy"
+        ],
+        "seMoveTypes": [
+          "dragon",
+          "fairy",
+          "fighting",
+          "rock",
+          "steel"
         ]
       }
     ],

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T18:42:23.432Z",
+  "fetchedAt": "2026-12-10T23:00:26.204Z",
   "feedHealth": {
     "status": "passing",
     "since": "2026-12-04T14:59:32.327Z"
@@ -739,19 +739,6 @@
   ],
   "bonuses": [
     {
-      "id": "event-tropical-paradise-2026-12-01t10-00-00",
-      "title": "Tropical Paradise",
-      "category": "Event",
-      "start": "2026-12-01T10:00:00",
-      "end": "2026-12-07T20:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "2× Raid XP",
-        "5× Mega Energy for exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once"
-      ]
-    },
-    {
       "id": "go-pass-go-pass-december-2026-12-01t10-00-00",
       "title": "GO Pass: December",
       "category": "GO Pass",
@@ -786,6 +773,19 @@
         "Increased XP and Stardust from hatching Eggs",
         "Increased XP from going up a Friendship level",
         "Increased limits on opening Gifts, receiving Gifts from PokéStop and Gym Photo Discs, and storing Gifts"
+      ]
+    },
+    {
+      "id": "event-tropical-paradise-2026-12-01t10-00-00",
+      "title": "Tropical Paradise",
+      "category": "Event",
+      "start": "2026-12-01T10:00:00",
+      "end": "2026-12-07T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "2× Raid XP",
+        "5× Mega Energy for exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once"
       ]
     },
     {

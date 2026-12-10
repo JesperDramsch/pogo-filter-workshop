@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-08T18:42:22.437Z",
+  "fetchedAt": "2026-12-10T23:00:25.631Z",
   "sources": {
     "classes": "game master",
     "released": "pvpoke/pvpoke",
     "generations": "scripts/lib/generations.mjs (pinned dex ranges)",
     "gameMaster": "alexelgt/game_masters",
-    "gameMasterBatch": "2026-12-08T01:01:05.471Z"
+    "gameMasterBatch": "2026-12-09T04:23:04.704Z"
   },
   "startersPerGeneration": 9,
   "powerLineCumulativeCandy": 125,

@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-08T18:42:21.927Z",
-  "gameMasterTimestamp": "1796691665471",
+  "fetchedAt": "2026-12-10T23:00:25.270Z",
+  "gameMasterTimestamp": "1796790184704",
   "sources": {
     "mechanics": "alexelgt/game_masters",
-    "mechanicsBatch": "2026-12-08T01:01:05.471Z",
+    "mechanicsBatch": "2026-12-09T04:23:04.704Z",
     "roster": "pvpoke/pvpoke",
-    "rosterBatch": "2026-12-06 22:41:58"
+    "rosterBatch": "2026-12-09 22:25:38"
   },
   "model": {
     "attackerLevel": 40,
