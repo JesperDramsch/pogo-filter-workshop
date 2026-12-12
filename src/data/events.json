@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T23:00:26.204Z",
+  "fetchedAt": "2026-12-12T22:24:56.054Z",
   "feedHealth": {
     "status": "passing",
     "since": "2026-12-04T14:59:32.327Z"
@@ -702,13 +702,6 @@
   ],
   "signals": [
     {
-      "id": "max|max-battles-gigantamax-inteleon-max-battle-day-2026-12-05t14-00-00",
-      "kind": "max",
-      "title": "Gigantamax Inteleon Max Battle Day",
-      "start": "2026-12-05T14:00:00",
-      "end": "2026-12-05T17:00:00"
-    },
-    {
       "id": "max|max-mondays-dynamax-deino-during-max-monday-2026-12-07t06-00-00",
       "kind": "max",
       "title": "Dynamax Deino during Max Monday",
@@ -786,27 +779,6 @@
       "bonuses": [
         "2× Raid XP",
         "5× Mega Energy for exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once"
-      ]
-    },
-    {
-      "id": "max-battles-gigantamax-inteleon-max-battle-day-2026-12-05t14-00-00",
-      "title": "Gigantamax Inteleon Max Battle Day",
-      "category": "Max Battles",
-      "start": "2026-12-05T14:00:00",
-      "end": "2026-12-05T17:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "1/4 Adventuring distance to receive Max Particles**",
-        "2× Max Particles from exploring*",
-        "2× XP from Max Battles",
-        "8× Max Particles from Power Spots",
-        "Additional Power Spots will be active",
-        "All Power Spots will host Gigantamax Battles",
-        "From December 4 at 4:00 p.m. to December 5 at 8:00 p.m. PST (GMT −8), the daily Remote Raid limit will increase from 10 to 20",
-        "Max Particle collection limit increased to 1,600",
-        "Power Spots will refresh more frequently",
-        "Up to three Special Trades for the day"
       ]
     },
     {
@@ -889,6 +861,22 @@
         "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event",
         "GO Pass Deluxe: 2× Stardust from opening Gifts",
         "GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs"
+      ]
+    },
+    {
+      "id": "event-chingling-hatch-day-2026-12-26t11-00-00",
+      "title": "Chingling Hatch Day",
+      "category": "Event",
+      "start": "2026-12-26T11:00:00",
+      "end": "2026-12-26T17:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "1/2 Egg Hatch Distance*",
+        "1/4 Egg Hatch Distance*",
+        "2× Candy from hatching Eggs*",
+        "Increased chance of hatching Shiny Chingling",
+        "Increased chance of receiving 2 km Eggs from spinning PokéStops"
       ]
     }
   ]
