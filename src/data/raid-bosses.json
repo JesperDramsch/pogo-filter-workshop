@@ -1,41 +1,257 @@
 {
-  "fetchedAt": "2026-12-10T23:00:23.032Z",
+  "fetchedAt": "2026-12-13T21:52:59.396Z",
   "raids": {
     "mega": [
       {
-        "id": "SLOWBRO",
-        "form": "SLOWBRO_MEGA",
+        "id": "GENGAR",
+        "form": "GENGAR_MEGA",
         "names": {
-          "en": "Mega Slowbro",
-          "de": "Mega-Lahmus",
-          "fr": "Méga-Flagadoss",
-          "it": "MegaSlowbro",
-          "ja": "メガヤドラン",
-          "ko": "메가야도란",
-          "es": "Mega-Slowbro"
+          "en": "Mega Gengar",
+          "de": "Mega-Gengar",
+          "fr": "Méga-Ectoplasma",
+          "it": "MegaGengar",
+          "ja": "メガゲンガー",
+          "ko": "메가팬텀",
+          "es": "Mega-Gengar"
         },
         "types": [
-          "water",
-          "psychic"
+          "ghost",
+          "poison"
         ],
         "resistorTypes": [
+          "normal",
+          "poison",
+          "ground",
+          "rock",
           "steel",
-          "water",
-          "grass",
-          "psychic",
-          "dragon",
           "dark"
         ],
         "seMoveTypes": [
-          "bug",
           "dark",
-          "electric",
           "ghost",
-          "grass"
+          "ground",
+          "psychic"
         ]
       }
     ],
     "lvl5": [
+      {
+        "id": "LATIAS",
+        "form": "LATIAS",
+        "names": {
+          "en": "Latias",
+          "de": "Latias",
+          "fr": "Latias",
+          "it": "Latias",
+          "ja": "ラティアス",
+          "ko": "라티아스",
+          "es": "Latias"
+        },
+        "types": [
+          "dragon",
+          "psychic"
+        ],
+        "resistorTypes": [
+          "steel",
+          "psychic",
+          "dark",
+          "fairy"
+        ],
+        "seMoveTypes": [
+          "bug",
+          "dark",
+          "dragon",
+          "fairy",
+          "ghost",
+          "ice"
+        ]
+      },
+      {
+        "id": "LATIOS",
+        "form": "LATIOS",
+        "names": {
+          "en": "Latios",
+          "de": "Latios",
+          "fr": "Latios",
+          "it": "Latios",
+          "ja": "ラティオス",
+          "ko": "라티오스",
+          "es": "Latios"
+        },
+        "types": [
+          "dragon",
+          "psychic"
+        ],
+        "resistorTypes": [
+          "steel",
+          "psychic",
+          "dark",
+          "fairy"
+        ],
+        "seMoveTypes": [
+          "bug",
+          "dark",
+          "dragon",
+          "fairy",
+          "ghost",
+          "ice"
+        ]
+      },
+      {
+        "id": "HEATRAN",
+        "form": "HEATRAN",
+        "names": {
+          "en": "Heatran",
+          "de": "Heatran",
+          "fr": "Heatran",
+          "it": "Heatran",
+          "ja": "ヒードラン",
+          "ko": "히드런",
+          "es": "Heatran"
+        },
+        "types": [
+          "fire",
+          "steel"
+        ],
+        "resistorTypes": [
+          "fire",
+          "water",
+          "electric",
+          "dragon"
+        ],
+        "seMoveTypes": [
+          "ground",
+          "fighting",
+          "water"
+        ]
+      },
+      {
+        "id": "COBALION",
+        "form": "COBALION",
+        "names": {
+          "en": "Cobalion",
+          "de": "Kobalium",
+          "fr": "Cobaltium",
+          "it": "Cobalion",
+          "ja": "コバルオン",
+          "ko": "코바르온",
+          "es": "Cobalion"
+        },
+        "types": [
+          "steel",
+          "fighting"
+        ],
+        "resistorTypes": [
+          "flying",
+          "poison",
+          "bug",
+          "ghost",
+          "fire",
+          "water",
+          "electric",
+          "psychic"
+        ],
+        "seMoveTypes": [
+          "fighting",
+          "fire",
+          "ground"
+        ]
+      },
+      {
+        "id": "TERRAKION",
+        "form": "TERRAKION",
+        "names": {
+          "en": "Terrakion",
+          "de": "Terrakium",
+          "fr": "Terrakium",
+          "it": "Terrakion",
+          "ja": "テラキオン",
+          "ko": "테라키온",
+          "es": "Terrakion"
+        },
+        "types": [
+          "rock",
+          "fighting"
+        ],
+        "resistorTypes": [
+          "fighting",
+          "poison",
+          "ground",
+          "ghost",
+          "psychic",
+          "fairy"
+        ],
+        "seMoveTypes": [
+          "fairy",
+          "fighting",
+          "grass",
+          "ground",
+          "psychic",
+          "steel",
+          "water"
+        ]
+      },
+      {
+        "id": "VIRIZION",
+        "form": "VIRIZION",
+        "names": {
+          "en": "Virizion",
+          "de": "Viridium",
+          "fr": "Viridium",
+          "it": "Virizion",
+          "ja": "ビリジオン",
+          "ko": "비리디온",
+          "es": "Virizion"
+        },
+        "types": [
+          "grass",
+          "fighting"
+        ],
+        "resistorTypes": [
+          "flying",
+          "poison",
+          "bug",
+          "ghost",
+          "fire",
+          "grass",
+          "psychic",
+          "dragon",
+          "fairy"
+        ],
+        "seMoveTypes": [
+          "flying",
+          "fairy",
+          "fire",
+          "ice",
+          "poison",
+          "psychic"
+        ]
+      },
+      {
+        "id": "REGIELEKI",
+        "form": "REGIELEKI",
+        "names": {
+          "en": "Regieleki",
+          "de": "Regieleki",
+          "fr": "Regieleki",
+          "it": "Regieleki",
+          "ja": "レジエレキ",
+          "ko": "레지에레키",
+          "es": "Regieleki"
+        },
+        "types": [
+          "electric"
+        ],
+        "resistorTypes": [
+          "ground",
+          "grass",
+          "electric",
+          "dragon"
+        ],
+        "seMoveTypes": [
+          "ground"
+        ]
+      },
       {
         "id": "REGIDRAGO",
         "form": "REGIDRAGO",
@@ -435,228 +651,6 @@
   },
   "maxBattles": {},
   "eventRaids": [
-    {
-      "eventID": "mega-gengar-in-mega-raids-december-2026",
-      "name": "Mega Gengar in Mega Raids",
-      "eventType": "raid-battles",
-      "start": "2026-12-09T06:00:00.000",
-      "end": "2026-12-15T22:00:00.000",
-      "isShadow": false,
-      "isMega": true,
-      "bosses": [
-        {
-          "id": "GENGAR",
-          "form": null,
-          "names": {
-            "en": "Mega Gengar"
-          },
-          "types": [
-            "ghost",
-            "poison"
-          ],
-          "resistorTypes": [
-            "normal",
-            "poison",
-            "ground",
-            "rock",
-            "steel",
-            "dark"
-          ],
-          "seMoveTypes": [
-            "ground",
-            "ghost",
-            "psychic",
-            "dark"
-          ]
-        }
-      ]
-    },
-    {
-      "eventID": "pokemon-champions-celebration-5-star-raid-battles-december-2026",
-      "name": "Pokémon Champions Celebration 5-star Raid Battles",
-      "eventType": "raid-battles",
-      "start": "2026-12-09T06:00:00.000",
-      "end": "2026-12-15T22:00:00.000",
-      "isShadow": false,
-      "isMega": false,
-      "bosses": [
-        {
-          "id": "LATIAS",
-          "form": "LATIAS_NORMAL",
-          "names": {
-            "en": "Latias"
-          },
-          "types": [
-            "dragon",
-            "psychic"
-          ],
-          "resistorTypes": [
-            "steel",
-            "psychic",
-            "dark",
-            "fairy"
-          ],
-          "seMoveTypes": [
-            "bug",
-            "ghost",
-            "ice",
-            "dragon",
-            "dark",
-            "fairy"
-          ]
-        },
-        {
-          "id": "LATIOS",
-          "form": "LATIOS_NORMAL",
-          "names": {
-            "en": "Latios"
-          },
-          "types": [
-            "dragon",
-            "psychic"
-          ],
-          "resistorTypes": [
-            "steel",
-            "psychic",
-            "dark",
-            "fairy"
-          ],
-          "seMoveTypes": [
-            "bug",
-            "ghost",
-            "ice",
-            "dragon",
-            "dark",
-            "fairy"
-          ]
-        },
-        {
-          "id": "HEATRAN",
-          "form": "HEATRAN_NORMAL",
-          "names": {
-            "en": "Heatran"
-          },
-          "types": [
-            "fire",
-            "steel"
-          ],
-          "resistorTypes": [
-            "fire",
-            "water",
-            "electric",
-            "dragon"
-          ],
-          "seMoveTypes": [
-            "fighting",
-            "ground",
-            "water"
-          ]
-        },
-        {
-          "id": "COBALION",
-          "form": "COBALION_NORMAL",
-          "names": {
-            "en": "Cobalion"
-          },
-          "types": [
-            "steel",
-            "fighting"
-          ],
-          "resistorTypes": [
-            "flying",
-            "poison",
-            "bug",
-            "ghost",
-            "fire",
-            "water",
-            "electric",
-            "psychic"
-          ],
-          "seMoveTypes": [
-            "fighting",
-            "ground",
-            "fire"
-          ]
-        },
-        {
-          "id": "TERRAKION",
-          "form": "TERRAKION_NORMAL",
-          "names": {
-            "en": "Terrakion"
-          },
-          "types": [
-            "rock",
-            "fighting"
-          ],
-          "resistorTypes": [
-            "fighting",
-            "poison",
-            "ground",
-            "ghost",
-            "psychic",
-            "fairy"
-          ],
-          "seMoveTypes": [
-            "fighting",
-            "ground",
-            "steel",
-            "water",
-            "grass",
-            "psychic",
-            "fairy"
-          ]
-        },
-        {
-          "id": "VIRIZION",
-          "form": "VIRIZION_NORMAL",
-          "names": {
-            "en": "Virizion"
-          },
-          "types": [
-            "grass",
-            "fighting"
-          ],
-          "resistorTypes": [
-            "flying",
-            "poison",
-            "bug",
-            "ghost",
-            "fire",
-            "grass",
-            "psychic",
-            "dragon",
-            "fairy"
-          ],
-          "seMoveTypes": [
-            "flying",
-            "poison",
-            "fire",
-            "psychic",
-            "ice",
-            "fairy"
-          ]
-        },
-        {
-          "id": "REGIELEKI",
-          "form": "REGIELEKI_NORMAL",
-          "names": {
-            "en": "Regieleki"
-          },
-          "types": [
-            "electric"
-          ],
-          "resistorTypes": [
-            "ground",
-            "grass",
-            "electric",
-            "dragon"
-          ],
-          "seMoveTypes": [
-            "ground"
-          ]
-        }
-      ]
-    },
     {
       "eventID": "ho-oh-in-5-star-raid-battles-december-2026",
       "name": "Ho-Oh in 5-star Raid Battles",
