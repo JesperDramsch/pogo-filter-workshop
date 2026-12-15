@@ -847,8 +847,18 @@ console.log("\nD12 — event Max Battles: parsed, date-gated, resolved and built
     // an event boss must come out exactly as the standing Max Battle path
     // builds it, Dynamax clause included, named through pokemonNameFor.
     const raidBosses = { ...RAID_BOSSES, maxBattles: { tier_1: all }, eventMaxBattles: events };
+    // The name check reads the bosses without their form enum. A regional
+    // event boss is labelled "Sandshrew (Alola)" on purpose (eventBossName);
+    // D17 holds that label to the region, so here only the dictionary name
+    // underneath it is compared, the way D17 compares its bare bosses.
+    const formlessEvents = events.map((e) => ({
+      ...e,
+      bosses: (e.bosses || []).map(({ form: _form, ...b }) => b),
+    }));
     for (const loc of localeNames) {
       const result = buildResult(loc, { raidBosses });
+      const bareGroups =
+        buildResult(loc, { raidBosses: { ...raidBosses, eventMaxBattles: formlessEvents } }).eventMaxBattleFilters || [];
       const kw = pogoKeywords(loc);
       const standingClause = new Map((result.maxBattleFilters.tier_1 || []).map((b) => [b.id, b.clause]));
       const bad = [];
@@ -862,7 +872,10 @@ console.log("\nD12 — event Max Battles: parsed, date-gated, resolved and built
           if (b.skipped || !b.clause) bad.push(`${g.eventID}/${b.id}: empty filter`);
           else if (b.clause !== standingClause.get(b.id)) bad.push(`${g.eventID}/${b.id}: not the standing builder's clause`);
           else if (!b.clause.split("&").includes(`${kw.flag.dynamax_move}1-`)) bad.push(`${g.eventID}/${b.id}: no Dynamax clause`);
-          if (!expected || String(b.name).toLowerCase() !== expected) bad.push(`${g.eventID}/${b.id}: named "${b.name}", not "${expected}"`);
+          const bareName = bareGroups[i]?.bosses?.find((x) => x.id === b.id)?.name;
+          if (!expected || String(bareName).toLowerCase() !== expected) bad.push(`${g.eventID}/${b.id}: named "${bareName}", not "${expected}"`);
+          // The formed name is the bare one, plus at most a bracketed label.
+          else if (b.name !== bareName && !String(b.name).startsWith(`${bareName} (`)) bad.push(`${g.eventID}/${b.id}: "${b.name}" does not start with "${bareName}"`);
         }
       });
       check(`${label} ${loc}: ${groups.length} event(s) built by the Max Battle builder, named through pokemonNameFor`,
