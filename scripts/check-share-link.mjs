@@ -15,6 +15,8 @@
 //   S8 — generated tag prefixes never prefix-match another buddy's (the
 //        in-game search matches #tags by prefix)
 //   S9 — an empty list ("I have everything") clears or removes, never errors
+//   S11 — the new-release watermark rides the link: parsed, stored on the
+//         buddy, moved by a later link, dropped by a link without it
 //   S10 — hand-edited prefixes: clashes between existing buddies are found
 //         (the buddy manager's inline warning and the tagging scheme's
 //         "promised" row), in both directions, and job-tag clashes stay with
@@ -278,6 +280,36 @@ console.log("\ndroppedWishSpecies — what an update takes off a list");
   check("nothing dropped when the list only grows", droppedWishSpecies(after, [...after, { species: "pikachu" }]).length === 0);
   check("an emptied list drops everything", droppedWishSpecies(after, []).length === 2);
   check("tolerates missing lists", droppedWishSpecies(undefined, null).length === 0);
+}
+
+console.log("\nS11 — new-release watermark (\"add new releases automatically\")");
+{
+  const T = "2026-12-05T08:30:00.000Z";
+  const T2 = "2026-12-10T08:30:00.000Z";
+  const targets = [{ s: "25" }];
+  const on = parseWishHash(`#wish/${encodeWishToken({ id: "sender-1", name: "Alex", targets, autoNewSeen: T })}`);
+  check("watermark survives the round trip", on.ok && on.wish.autoNewSeen === T, JSON.stringify(on));
+  const offLink = parseWishHash(`#wish/${encodeWishToken({ id: "sender-1", name: "Alex", targets })}`);
+  check("no watermark → null (option off at the sender)", offLink.ok && offLink.wish.autoNewSeen === null);
+  const junk = parseWishHash(`#wish/${encodeWishToken({ id: "sender-1", name: "Alex", targets, autoNewSeen: "not a time" })}`);
+  check("junk watermark is not sent", junk.ok && junk.wish.autoNewSeen === null);
+  const tokenOf = (a) => {
+    const json = JSON.stringify({ v: 1, id: "s", n: "Alex", t: targets, a });
+    return Buffer.from(json, "utf8").toString("base64").replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  };
+  check("junk `a` in a hand-made link reads as null, not a refusal",
+    parseWishHash(`#wish/${tokenOf({ x: 1 })}`).ok && parseWishHash(`#wish/${tokenOf({ x: 1 })}`).wish.autoNewSeen === null);
+
+  const added = applyWishToBuddies([], on.wish, normalizeBuddyTarget, { mode: "new" });
+  const buddy = added.buddies[0];
+  check("a new buddy stores the watermark", buddy.autoNewSeen === T);
+  const moved = parseWishHash(`#wish/${encodeWishToken({ id: "sender-1", name: "Alex", targets, autoNewSeen: T2 })}`);
+  const updated = applyWishToBuddies(added.buddies, moved.wish, normalizeBuddyTarget, { mode: "update", buddyId: buddy.id });
+  check("a later link moves it", updated.buddies[0].autoNewSeen === T2);
+  const switchedOff = applyWishToBuddies(updated.buddies, offLink.wish, normalizeBuddyTarget, { mode: "update", buddyId: buddy.id });
+  check("a link without it switches the buddy's auto-add off", !("autoNewSeen" in switchedOff.buddies[0]));
+  const plain = applyWishToBuddies([], offLink.wish, normalizeBuddyTarget, { mode: "new" });
+  check("a buddy from a link without it never gets one", !("autoNewSeen" in plain.buddies[0]));
 }
 
 console.log(`\n${failures === 0 ? "✓ All share-link tests passed." : `✗ ${failures} test(s) failed.`}`);

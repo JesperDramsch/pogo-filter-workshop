@@ -20,7 +20,9 @@ import {
 	lineSlotCovered,
 	lineSlotOwner,
 	lineSlotOwnerIn,
+	applyNewReleases,
 	mergeImportedConfig,
+	normalizeBuddyTarget,
 	ownedLinePartition,
 	upwardReach,
 } from '../src/App.jsx';
@@ -34,8 +36,11 @@ import {
 	regionalFormsFor,
 	togglePickedOption,
 } from '../src/refinements.jsx';
+import { latestReleaseStamp, newReleasesSince } from '../src/release-watch.js';
 import {
 	evoParentsFromGameMaster,
+	releasedSinceFrom,
+	RELEASED_SINCE_MAX_WAVE,
 	megaDexFromGameMaster,
 	specialTradeDexFromGameMaster,
 	starterDexFromGenerations,
@@ -1595,6 +1600,153 @@ console.log('\nmissing packs — in buildFilters');
 		check(`${goal}: the pack hint points at its own string`,
 			pack.hintKey === `app.filter.friend_collect_hint_missing_${goal}`);
 	}
+}
+
+console.log('\nScenario: new releases join wish lists by themselves');
+{
+	// Stamps: three syncs. T1 brings a brand-new single-stage species, a
+	// brand-new two-stage line, a Special-Trade-only species and a new final
+	// stage on a line that has been out for years; T2 a second plain species.
+	const T0 = '2026-12-01T00:00:00.000Z';
+	const T1 = '2026-12-05T08:30:00.000Z';
+	const T2 = '2026-12-10T08:30:00.000Z';
+	const plainNew = 771; // single stage
+	const lineBase = 739; // two stages
+	const lineEvo = 740;
+	const special = SPECIES_META.specialTradeDex.find((d) => d > 1000);
+	const oldLineFinal = 983; // its base came out long before
+	const later = 778;
+	const since = {
+		[plainNew]: T1,
+		[lineBase]: T1,
+		[lineEvo]: T1,
+		[special]: T1,
+		[oldLineFinal]: T1,
+		[later]: T2,
+	};
+	const rules = {
+		baseOf: collectibleBaseDex,
+		tradeable: (d) => !SPECIES_META.specialTradeDex.includes(d),
+	};
+	check('fixture: the line evo walks down to its new base', collectibleBaseDex(lineEvo) === lineBase);
+	check(
+		"fixture: the old line's final walks down to an old base",
+		collectibleBaseDex(oldLineFinal) !== oldLineFinal && !(collectibleBaseDex(oldLineFinal) in since),
+	);
+
+	// The pure rule.
+	check('latest stamp is the newest one', latestReleaseStamp(since) === T2);
+	check('no stamps → no latest', latestReleaseStamp({}) === null);
+	const base = newReleasesSince(null, since, rules);
+	check('null watermark baselines: adds nothing, moves to the latest', base.add.length === 0 && base.through === T2);
+	const first = newReleasesSince(T0, since, rules);
+	check(
+		'adds the new bases, oldest stamp first; no Special Trade, no new evo on an old line, line once',
+		JSON.stringify(first.add) === JSON.stringify([lineBase, plainNew, later]),
+		JSON.stringify(first.add),
+	);
+	check('watermark moves to the newest stamp', first.through === T2);
+	const again = newReleasesSince(first.through, since, rules);
+	check('nothing twice: the moved watermark adds nothing', again.add.length === 0 && again.through === T2);
+	const between = newReleasesSince(T1, since, rules);
+	check('only stamps strictly newer than the watermark', JSON.stringify(between.add) === JSON.stringify([later]));
+	const ahead = newReleasesSince('2027-01-01T00:00:00.000Z', since, rules);
+	check(
+		"a watermark ahead of this app's snapshot (sender on a newer deploy) adds nothing and keeps its place",
+		ahead.add.length === 0 && ahead.through === '2027-01-01T00:00:00.000Z',
+	);
+
+	// The sender's own list.
+	const name = (d) => pokemonNameFor(String(d));
+	const own = { ...DEFAULT_CONFIG, friendCollectSpecies: [name(1)], friendCollectAutoNewSeen: T0, buddies: [] };
+	const r1 = applyNewReleases(own, since);
+	check(
+		'own list gains the new bases as storage-locale names, after what was there',
+		JSON.stringify(r1.config.friendCollectSpecies) === JSON.stringify([name(1), name(lineBase), name(plainNew), name(later)]),
+		JSON.stringify(r1.config.friendCollectSpecies),
+	);
+	check('own list notice names the species', r1.notices.length === 1 && r1.notices[0].buddyId === null && r1.notices[0].species.length === 3);
+	check('own watermark moved', r1.config.friendCollectAutoNewSeen === T2);
+	const removed = { ...r1.config, friendCollectSpecies: r1.config.friendCollectSpecies.filter((sp) => sp !== name(plainNew)) };
+	const r2 = applyNewReleases(removed, since);
+	check('a removed release stays removed', r2.config === removed && r2.notices.length === 0);
+	const unused = applyNewReleases({ ...own, friendCollectSpecies: [] }, since);
+	check(
+		'an empty (unused) list stays empty, but its watermark moves past the backlog',
+		unused.config.friendCollectSpecies.length === 0 && unused.config.friendCollectAutoNewSeen === T2 && unused.notices.length === 0,
+	);
+	const off = { ...own, friendCollectAutoNew: false };
+	check('option off: config untouched', applyNewReleases(off, since).config === off);
+	const fresh = applyNewReleases({ ...own, friendCollectAutoNewSeen: null }, since);
+	check(
+		'first load baselines without adding',
+		fresh.config.friendCollectSpecies.length === 1 && fresh.config.friendCollectAutoNewSeen === T2 && fresh.notices.length === 0,
+	);
+	const already = { ...own, friendCollectSpecies: [name(plainNew)] };
+	const r3 = applyNewReleases(already, since);
+	check(
+		'a release already on the list is not added twice',
+		r3.config.friendCollectSpecies.filter((sp) => sp === name(plainNew)).length === 1,
+	);
+
+	// A trade buddy from a wish link with the option on.
+	const buddyOn = { id: 'b1', name: 'Alex', tagPrefix: 'Trade-Alex', targetSpecies: [normalizeBuddyTarget(name(plainNew))], autoNewSeen: T0 };
+	const buddyOff = { id: 'b2', name: 'Sam', tagPrefix: 'Trade-Sam', targetSpecies: [] };
+	const withBuddies = { ...own, friendCollectAutoNew: false, buddies: [buddyOn, buddyOff] };
+	const rb = applyNewReleases(withBuddies, since);
+	const bOn = rb.config.buddies.find((b) => b.id === 'b1');
+	check(
+		"buddy gains the sender's new releases as normal targets, skipping what it has",
+		JSON.stringify(bOn.targetSpecies.map((t) => t.species)) === JSON.stringify([name(plainNew), name(lineBase), name(later)]) &&
+			bOn.targetSpecies.every((t) => t.expand === false && t.gender === 'any'),
+		JSON.stringify(bOn.targetSpecies),
+	);
+	check("buddy's watermark moved", bOn.autoNewSeen === T2);
+	check('buddy without the option untouched', rb.config.buddies.find((b) => b.id === 'b2') === buddyOff);
+	check(
+		"buddy notice carries the buddy's name",
+		rb.notices.length === 1 && rb.notices[0].buddyId === 'b1' && rb.notices[0].name === 'Alex' && rb.notices[0].species.length === 2,
+	);
+	check('own list off does not stop the buddy', rb.config.friendCollectSpecies.length === 1);
+
+	// Merge: defaults and junk.
+	const legacy = mergeImportedConfig({});
+	check('configs predating the option get it on, unbaselined', legacy.friendCollectAutoNew === true && legacy.friendCollectAutoNewSeen === null);
+	check('explicit off survives the merge', mergeImportedConfig({ friendCollectAutoNew: false }).friendCollectAutoNew === false);
+	check('junk watermark reads as unbaselined', mergeImportedConfig({ friendCollectAutoNewSeen: 'soon' }).friendCollectAutoNewSeen === null);
+	const mergedBuddies = mergeImportedConfig({
+		buddies: [
+			{ id: 'x', name: 'X', tagPrefix: 'Trade-X', targetSpecies: [], autoNewSeen: T1 },
+			{ id: 'y', name: 'Y', tagPrefix: 'Trade-Y', targetSpecies: [], autoNewSeen: 42 },
+		],
+	}).buddies;
+	check('a valid buddy watermark survives the merge', mergedBuddies[0].autoNewSeen === T1);
+	check('a junk buddy watermark is dropped', !('autoNewSeen' in mergedBuddies[1]));
+
+	// Fetcher stamping.
+	const NOW = '2026-12-15T08:29:00.000Z';
+	check('first run (no previous roster) stamps nothing', Object.keys(releasedSinceFrom(null, new Set([1, 2]), NOW)).length === 0);
+	const stamped = releasedSinceFrom({ releasedDex: [1, 2], releasedSince: { 2: T0 } }, new Set([1, 2, 3]), NOW);
+	check(
+		'stamps keep their first sighting and new species get this sync',
+		JSON.stringify(stamped) === JSON.stringify({ 2: T0, 3: NOW }),
+		JSON.stringify(stamped),
+	);
+	const left = releasedSinceFrom({ releasedDex: [1, 2], releasedSince: { 2: T0 } }, new Set([1]), NOW);
+	check('a species that leaves the roster loses its stamp', Object.keys(left).length === 0);
+	check('wave gate is a few dozen, not a roster', RELEASED_SINCE_MAX_WAVE >= 30 && RELEASED_SINCE_MAX_WAVE < 200);
+
+	// The deployed snapshot.
+	const snap = SPECIES_META.releasedSince || {};
+	check(
+		'snapshot: every stamp is on the released roster and parses as a time',
+		Object.entries(snap).every(([d, ts]) => SPECIES_META.releasedDex.includes(Number(d)) && Number.isFinite(Date.parse(ts))),
+	);
+	check(
+		'snapshot: stamps are new releases, not the roster',
+		Object.keys(snap).length < SPECIES_META.releasedDex.length / 4,
+		`${Object.keys(snap).length}`,
+	);
 }
 
 if (failures > 0) {
