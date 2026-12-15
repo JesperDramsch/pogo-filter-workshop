@@ -67,6 +67,7 @@ import { regionForForm } from './data/form-region.js';
 import SpeciesInput from './SpeciesInput.jsx';
 import { liveSpawnPool, megaPlans, rankMegaGroups } from './mega-boost.js';
 import { pickMissingPack } from './missing-pack.js';
+import { cleanReleaseStamp, latestReleaseStamp, newReleasesSince } from './release-watch.js';
 import { raidLines, topMegas } from './raid-plan.js';
 import { bonusAppliesAtHome, bonusNudges, roundDistanceKm, venueReach } from './bonus-nudges.js';
 import { outingBuddyQuests } from './buddy-quests.js';
@@ -455,6 +456,68 @@ export function collectibleBaseDex(dex) {
 	if (path.length >= 2) return path[path.length - 2];
 	const children = EVO_CHILDREN_BY_DEX.get(String(cur)) || [];
 	return children.length === 1 ? children[0] : cur;
+}
+
+// Species a regular trade can deliver: what the friend-collect packs offer.
+function regularTradeDex(dex) {
+	return !UNTRADEABLE_MYTHICAL_DEX.has(dex) && !SPECIAL_TRADE_DEX.has(dex) && !!pokemonNameFor(String(dex));
+}
+
+// Runs the "add new releases automatically" option over a merged config, on
+// both of its lists: the user's own friend-collect list (friendCollectAutoNew)
+// and every trade buddy that came from a wish link with the option on
+// (buddy.autoNewSeen, the sender's watermark). Returns { config, notices }:
+// the config with the additions and the moved watermarks, or the same object
+// when nothing changed, and one notice per list that gained species
+// ({ buddyId: null | id, name: null | buddy name, species: [stored names] }).
+//
+// The user's own list only takes species while it is in use (not empty): a
+// list nobody curated stays empty rather than starting with whatever came out
+// this week. Its watermark moves either way, so a list started later does not
+// receive the backlog. A buddy's list follows the sender's rule exactly,
+// because the sender's own app added the same species to their list.
+// `releasedSince` defaults to the deployed snapshot; the checks pass their own.
+export function applyNewReleases(cfg, releasedSince = SPECIES_META.releasedSince || {}) {
+	if (!cfg || typeof cfg !== 'object') return { config: cfg, notices: [] };
+	const rules = { baseOf: collectibleBaseDex, tradeable: regularTradeDex };
+	const notices = [];
+	let next = cfg;
+	const patch = (partial) => {
+		next = next === cfg ? { ...cfg, ...partial } : { ...next, ...partial };
+	};
+	if (cfg.friendCollectAutoNew !== false) {
+		const seen = cleanReleaseStamp(cfg.friendCollectAutoNewSeen);
+		const { add, through } = newReleasesSince(seen, releasedSince, rules);
+		const list = Array.isArray(cfg.friendCollectSpecies) ? cfg.friendCollectSpecies : [];
+		const have = new Set(list);
+		const added =
+			list.length > 0 ? add.map((dex) => pokemonNameFor(String(dex))).filter((sp) => sp && !have.has(sp)) : [];
+		if (added.length > 0) {
+			patch({ friendCollectSpecies: [...list, ...added] });
+			notices.push({ buddyId: null, name: null, species: added });
+		}
+		if (through !== seen) patch({ friendCollectAutoNewSeen: through });
+	}
+	const buddies = Array.isArray(cfg.buddies) ? cfg.buddies : [];
+	let buddiesChanged = false;
+	const nextBuddies = buddies.map((b) => {
+		const seen = cleanReleaseStamp(b?.autoNewSeen);
+		if (!seen) return b;
+		const { add, through } = newReleasesSince(seen, releasedSince, rules);
+		const targets = Array.isArray(b.targetSpecies) ? b.targetSpecies : [];
+		const have = new Set(targets.map((tg) => (typeof tg === 'string' ? tg : tg?.species)));
+		const added = add.map((dex) => pokemonNameFor(String(dex))).filter((sp) => sp && !have.has(sp));
+		if (added.length === 0 && through === seen) return b;
+		buddiesChanged = true;
+		if (added.length > 0) notices.push({ buddyId: b.id, name: b.name || '', species: added });
+		return {
+			...b,
+			autoNewSeen: through,
+			targetSpecies: [...targets, ...added.map((species) => normalizeBuddyTarget(species))],
+		};
+	});
+	if (buddiesChanged) patch({ buddies: nextBuddies });
+	return { config: next, notices };
 }
 
 // The baby stage at the root of a line, when the line HAS one and it isn't the
@@ -1080,6 +1143,15 @@ export const DEFAULT_CONFIG = {
 	friendCollectGenders: {},
 	friendCollectDropForms: {},
 	friendCollectDropSlots: {},
+	// "Add new releases automatically": species Pokémon GO releases from now on
+	// join friendCollectSpecies by themselves (src/release-watch.js), and a
+	// wish link carries the option to the friend's buddy for this list. On by
+	// default. friendCollectAutoNewSeen is the watermark: the newest release
+	// stamp (species-meta releasedSince) this list has already looked at. Null
+	// until the first load, which sets it without adding anything, so turning
+	// the option on never back-fills the species released before.
+	friendCollectAutoNew: true,
+	friendCollectAutoNewSeen: null,
 	// Form annotations for the have-lists: which regional form(s) the owned
 	// lucky/hundo actually is ({ species: [formKey, …] }). Click-only badges
 	// on the step-3 chips; absent key = form unknown → exactly today's
@@ -1805,6 +1877,11 @@ export function mergeImportedConfig(raw, notices = []) {
 	if (!['lucky', 'hundo', 'both'].includes(merged.friendCollectMode)) merged.friendCollectMode = 'lucky';
 	// Legacy configs (and junk values) coerce to the off default.
 	merged.friendCollectGuaranteedOnly = merged.friendCollectGuaranteedOnly === true;
+	// New-release option: on unless explicitly switched off (configs predating
+	// it get the default). A junk watermark reads as "never looked", which only
+	// re-baselines; it never adds anything.
+	merged.friendCollectAutoNew = merged.friendCollectAutoNew !== false;
+	merged.friendCollectAutoNewSeen = cleanReleaseStamp(merged.friendCollectAutoNewSeen);
 	// Coverage overrides ride on the curated list: canonicalize, then drop
 	// anything no longer curated (junk / hand-edited imports included).
 	const friendCollectSet = new Set(merged.friendCollectSpecies);
@@ -1911,7 +1988,13 @@ export function mergeImportedConfig(raw, notices = []) {
 					seen.add(t.species);
 					return true;
 				});
-			return { rawAppend: '', ...b, targetSpecies };
+			const out = { rawAppend: '', ...b, targetSpecies };
+			// The sender's new-release watermark, from their wish link. Junk drops
+			// the field, which switches the auto-add off for this buddy.
+			const autoNewSeen = cleanReleaseStamp(b.autoNewSeen);
+			if (autoNewSeen) out.autoNewSeen = autoNewSeen;
+			else delete out.autoNewSeen;
+			return out;
 		});
 	merged.hiddenPiles = Array.isArray(merged.hiddenPiles) ? merged.hiddenPiles.filter((x) => typeof x === 'string') : [];
 	// Job tag renames: non-empty strings, without a leading #.
@@ -7240,6 +7323,9 @@ export default function App() {
 	const [hundoRegionalNotice, setHundoRegionalNotice] = useState([]);
 	// Curated friend-collect targets newly covered by a step-3 hundo/lucky add.
 	const [friendCollectCoveredNotice, setFriendCollectCoveredNotice] = useState([]);
+	// New releases the "add new releases automatically" option put on a wish
+	// list this load (applyNewReleases) — non-empty shows the one-time popup.
+	const [releaseNotices, setReleaseNotices] = useState([]);
 	const [showChangelog, setShowChangelog] = useState(false);
 	// Number of changelog entries the user has already opened the panel for —
 	// drives the "new" dot on the footer link.
@@ -7274,8 +7360,10 @@ export default function App() {
 			// hands back the config with them bumped, so the three seeded lists
 			// and their bookkeeping are always written as one consistent set.
 			const rosters = reconcileAttackerLists(mergedConfig, ta, tma);
-			setConfig(rosters.config);
+			const releases = applyNewReleases(rosters.config);
+			setConfig(releases.config);
 			if (catalogNotices.length > 0) setRegionalNotices(catalogNotices);
+			if (releases.notices.length > 0) setReleaseNotices(releases.notices);
 			setChangelogSeen(clSeen);
 			const canonicalize = (arr) => (arr || []).map((s) => resolveSpecies(s) || s);
 			setLuckies(canonicalize(l));
@@ -9351,7 +9439,17 @@ export default function App() {
 						if (wishLink?.ok) {
 							const before = (config.buddies || []).find((b) => b?.id === choice.buddyId);
 							const applied = applyWishToBuddies(config.buddies || [], wishLink.wish, normalizeBuddyTarget, choice);
-							setConfig((prev) => ({ ...prev, buddies: applied.buddies }));
+							// The friend's app may read a newer snapshot than the sender's
+							// did when they made the link: run the new-release rule at once
+							// rather than on the next load.
+							const releases = applyNewReleases({ ...config, buddies: applied.buddies });
+							setConfig((prev) => ({
+								...prev,
+								buddies: releases.config.buddies,
+								friendCollectSpecies: releases.config.friendCollectSpecies,
+								friendCollectAutoNewSeen: releases.config.friendCollectAutoNewSeen,
+							}));
+							if (releases.notices.length > 0) setReleaseNotices(releases.notices);
 							// Land on that friend's filters, and say what the link dropped:
 							// those copies are what the cleanup filter there now shows.
 							const landed = applied.buddies.find((b) => b?.id === applied.buddyId);
@@ -9410,6 +9508,13 @@ export default function App() {
 					setChangelogSeen(CHANGELOG.length);
 				}}
 			/>
+			{regionalNotices.length === 0 && (
+				<NewReleaseNotice
+					notices={releaseNotices}
+					outputLocale={effectiveOutputLocale}
+					onClose={() => setReleaseNotices([])}
+				/>
+			)}
 			<ChangelogModal open={showChangelog} onClose={() => setShowChangelog(false)} />
 			{helpArea && <HelpSheet area={helpArea} onClose={closeHelp} t={t} />}
 		</div>
@@ -10559,6 +10664,8 @@ function FriendCollectEditor({
 	onDropFormsChange,
 	dropSlots = {},
 	onDropSlotsChange,
+	autoNew = true,
+	onAutoNewChange,
 }) {
 	const { t } = useTranslation();
 	const [input, setInput] = useState('');
@@ -10863,6 +10970,20 @@ function FriendCollectEditor({
 					<div>
 						<span className='text-[#E6EDF3]'>{t('app.filter.friend_guaranteed_label')}</span>
 						<p className='text-[#8B98A5] mt-0.5'>{t('app.filter.friend_guaranteed_help')}</p>
+					</div>
+				</label>
+			)}
+			{onAutoNewChange && (
+				<label className='flex items-start gap-2 cursor-pointer mono text-xs'>
+					<input
+						type='checkbox'
+						checked={autoNew}
+						onChange={(e) => onAutoNewChange(e.target.checked)}
+						className='mt-0.5'
+					/>
+					<div>
+						<span className='text-[#E6EDF3]'>{t('app.filter.friend_collect_auto_new_label')}</span>
+						<p className='text-[#8B98A5] mt-0.5'>{t('app.filter.friend_collect_auto_new_help')}</p>
 					</div>
 				</label>
 			)}
@@ -14705,6 +14826,17 @@ function ConfigPanel({
 								onModeChange={(m) => set('friendCollectMode', m)}
 								guaranteedOnly={!!config.friendCollectGuaranteedOnly}
 								onGuaranteedChange={(v) => set('friendCollectGuaranteedOnly', v)}
+								autoNew={config.friendCollectAutoNew !== false}
+								onAutoNewChange={(v) =>
+									// Switching on starts counting from the newest release in the
+									// snapshot, so an off-and-on never back-fills the releases
+									// that came out while it was off.
+									setConfig({
+										...config,
+										friendCollectAutoNew: v,
+										friendCollectAutoNewSeen: v ? latestReleaseStamp(SPECIES_META.releasedSince) : null,
+									})
+								}
 								targets={friendCollectTargets}
 								suggestions={friendCollectSuggestions}
 								forced={config.friendCollectForced || []}
@@ -15942,7 +16074,12 @@ function ShareWishLink({ config, targets, onConfigChange }) {
 		if (clean !== config.shareName) patch.shareName = clean;
 		if (Object.keys(patch).length) onConfigChange(patch);
 		const base = `${window.location.origin}${window.location.pathname}${window.location.search}`;
-		return wishLinkFor({ id, name: clean, targets: wire }, base);
+		// The new-release watermark travels only while the option is on. A list
+		// that has not baselined yet (no stamp in the snapshot) sends the
+		// current time, so the friend's app starts counting from now too.
+		const autoNewSeen =
+			config.friendCollectAutoNew !== false ? config.friendCollectAutoNewSeen || new Date().toISOString() : null;
+		return wishLinkFor({ id, name: clean, targets: wire, autoNewSeen }, base);
 	}
 	function flash(next) {
 		setState(next);
@@ -16022,6 +16159,9 @@ function ShareWishLink({ config, targets, onConfigChange }) {
 				/>
 			)}
 			<p className='mono text-[10.5px] text-[#8090A0] leading-relaxed'>{t('app.share.update_note')}</p>
+			{config.friendCollectAutoNew !== false && (
+				<p className='mono text-[10.5px] text-[#8090A0] leading-relaxed'>{t('app.share.auto_new_note')}</p>
+			)}
 		</div>
 	);
 }
@@ -16159,6 +16299,11 @@ function WishLinkDialog({ result, buddies, outputLocale, onAccept, onClose }) {
 				</div>
 			)}
 
+			{!done && wish.autoNewSeen && (
+				<p className='mono text-[11px] text-[#8090A0] leading-relaxed'>
+					{t('app.share.receive.auto_new', { params: { name: wish.name } })}
+				</p>
+			)}
 			{!done && <p className='mono text-[11px] text-[#8090A0] leading-relaxed'>{t('app.share.receive.your_rules')}</p>}
 
 			<div className='flex flex-wrap justify-end gap-2'>
@@ -16186,6 +16331,43 @@ function WishLinkDialog({ result, buddies, outputLocale, onAccept, onClose }) {
 					</button>
 				)}
 			</div>
+		</Dialog>
+	);
+}
+
+// One-time popup after applyNewReleases put new releases on a wish list: the
+// user's own friend-collect list and/or a friend's buddy list from a wish link.
+// The species are already on; the popup keeps the change visible and says
+// where to switch it off. Green, the friend-collect "both" accent: something
+// was added, nothing was lost.
+function NewReleaseNotice({ notices, outputLocale, onClose }) {
+	const { t } = useTranslation();
+	if (!notices || notices.length === 0) return null;
+	const names = (list) => list.map((sp) => capFirst(speciesForOutput(sp, outputLocale))).join(', ');
+	return (
+		<Dialog onClose={onClose} label={t('app.new_releases.title')} className='border border-[#27AE60]/40 rounded-lg w-full max-w-md max-h-[80vh] overflow-y-auto shadow-2xl p-5 space-y-4'>
+				<h2 className='mono text-base font-semibold text-[#27AE60]'>{t('app.new_releases.title')}</h2>
+				<ul className='space-y-2 border border-[#27AE60]/40 rounded-sm p-3 bg-[#27AE60]/5'>
+					{notices.map((n) => (
+						<li key={n.buddyId || 'own'} className='mono text-xs text-[#E6EDF3]'>
+							<span className='text-[#8090A0]'>
+								{n.buddyId
+									? t('app.new_releases.for_buddy', { params: { name: n.name } })
+									: t('app.new_releases.own_list')}
+							</span>{' '}
+							{names(n.species)}
+						</li>
+					))}
+				</ul>
+				<p className='mono text-xs text-[#8090A0] leading-relaxed'>{t('app.new_releases.body')}</p>
+				<div className='flex justify-end'>
+					<button
+						onClick={onClose}
+						className='mono text-xs bg-[#27AE60]/20 hover:bg-[#27AE60]/30 text-[#27AE60] px-3 py-1.5 rounded-sm transition'
+					>
+						{t('app.regional_sync.ok')}
+					</button>
+				</div>
 		</Dialog>
 	);
 }

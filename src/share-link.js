@@ -11,7 +11,7 @@
 // browser (it is never sent to GitHub Pages), so the list reaches no server.
 // The token is base64url over a compact JSON payload:
 //
-//   { v: 1, id: <sender id>, n: <sender name>, t: [ { s, g?, f?, l? }, … ] }
+//   { v: 1, id: <sender id>, n: <sender name>, t: [ { s, g?, f?, l? }, … ], a? }
 //
 //   s — the species as a dex key from pokemon-names.json ("25", "29"), never a
 //       name: sender and receiver may play in different locales, and the
@@ -19,6 +19,12 @@
 //   g — "m" | "f", a gender lock (Combee, Salandit).
 //   f — regional-form keys the sender does NOT want (buddy dropForms semantics).
 //   l — un-searchable slot keys the sender does NOT want (buddy dropSlots).
+//
+//   a — present when the sender's list adds new releases by itself: the
+//       sender's watermark, an ISO time (src/release-watch.js). The receiver's
+//       buddy stores it and from then on adds the same new releases the
+//       sender's own list takes, without waiting for a fresh link. An app
+//       older than this field ignores it, so the version stays 1.
 //
 // What the link deliberately does not carry: whether the sender is after
 // luckies or hundos. How the receiver sorts their own storage (keep old catches
@@ -31,6 +37,7 @@
 // carries an empty list, which offers to remove the buddy.
 
 import { resolveSpecies, resolveSpeciesInfo } from './data/species.js';
+import { cleanReleaseStamp } from './release-watch.js';
 
 export const WISH_HASH_PREFIX = '#wish/';
 export const WISH_VERSION = 1;
@@ -103,8 +110,11 @@ export function wishTargetsFromConfig(cfg, targets) {
 	return out;
 }
 
-export function encodeWishToken({ id, name, targets }) {
-	return toBase64Url(JSON.stringify({ v: WISH_VERSION, id, n: cleanShareName(name), t: targets }));
+export function encodeWishToken({ id, name, targets, autoNewSeen = null }) {
+	const payload = { v: WISH_VERSION, id, n: cleanShareName(name), t: targets };
+	const a = cleanReleaseStamp(autoNewSeen);
+	if (a) payload.a = a;
+	return toBase64Url(JSON.stringify(payload));
 }
 
 export function wishLinkFor(payload, baseUrl) {
@@ -117,7 +127,9 @@ export function isWishHash(hash) {
 	return typeof hash === 'string' && hash.startsWith(WISH_HASH_PREFIX);
 }
 
-// Hash → { ok: true, wish: { id, name, targets, unresolved } } or { ok: false, code }.
+// Hash → { ok: true, wish: { id, name, targets, unresolved, autoNewSeen } } or
+// { ok: false, code }. autoNewSeen is the sender's new-release watermark, or
+// null when their list does not add new releases.
 // `targets` come out in buddy shape ({ species, expand, gender, dropForms,
 // dropSlots }) with species as canonical storage-locale names; the caller still
 // runs them through normalizeBuddyTarget, which drops form and slot keys the
@@ -168,7 +180,7 @@ export function parseWishHash(hash) {
 	// buddy cleared. A list whose entries ALL failed to resolve is not; that is
 	// an older app reading a newer roster, and clearing on it would be wrong.
 	if (targets.length === 0 && unresolved > 0) return { ok: false, code: 'empty' };
-	return { ok: true, wish: { id, name, targets, unresolved } };
+	return { ok: true, wish: { id, name, targets, unresolved, autoNewSeen: cleanReleaseStamp(payload.a) } };
 }
 
 // Default tag prefix for a buddy: `Trade-<letters and digits of the name>`.
@@ -289,7 +301,9 @@ export function wishDialogOptions(buddies, wish) {
 //   choice = { mode: 'remove', buddyId }       the sender has everything: drop it
 // Returns { buddies, buddyId, action }. An update keeps everything the receiver
 // set up (name, tag prefix, trade-evo toggle, raw append) and from then on
-// remembers the sender's id. New buddies get a random internal id; the name
+// remembers the sender's id. The sender's new-release watermark follows the
+// link: a link with one switches the buddy's auto-add on (or moves it to the
+// sender's), a link without one switches it off. New buddies get a random internal id; the name
 // and tag are only labels. `normalize` is normalizeBuddyTarget, passed in to
 // keep this module free of the App.jsx import graph.
 export function applyWishToBuddies(buddies, wish, normalize, choice) {
@@ -303,6 +317,8 @@ export function applyWishToBuddies(buddies, wish, normalize, choice) {
 		if (hit) {
 			const next = { ...hit, targetSpecies, active: true };
 			if (wish.id) next.shareId = wish.id;
+			if (wish.autoNewSeen) next.autoNewSeen = wish.autoNewSeen;
+			else delete next.autoNewSeen;
 			return { buddies: list.map((b) => (b === hit ? next : b)), buddyId: hit.id, action: 'updated' };
 		}
 	}
@@ -311,6 +327,7 @@ export function applyWishToBuddies(buddies, wish, normalize, choice) {
 	const id = newShareId();
 	const buddy = { id, name: wish.name, tagPrefix, targetSpecies, wantsTradeEvos: false, rawAppend: '', active: true };
 	if (wish.id) buddy.shareId = wish.id;
+	if (wish.autoNewSeen) buddy.autoNewSeen = wish.autoNewSeen;
 	return { buddies: [...list, buddy], buddyId: id, action: 'added' };
 }
 

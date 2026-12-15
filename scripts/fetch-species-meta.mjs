@@ -103,6 +103,15 @@
 //    "missing" packs walk the whole dex, and without this they would ask
 //    friends for species nobody can have yet.
 //
+//  - releasedSince: { dex: ISO time } for each species that joined
+//    releasedDex AFTER this field started being tracked, stamped with the
+//    sync that first saw it. The friend-collect "add new releases" option
+//    reads it on both ends of a wish link: a species with a stamp newer
+//    than the list's watermark is a new release. Carried forward from the
+//    previous snapshot (releasedSinceFrom), so the stamp records the first
+//    sighting rather than the latest sync. The species released before
+//    tracking began carry no stamp at all; that roster is the baseline.
+//
 //  - buddyKmByDex: each species' buddy candy distance (1, 3, 5 or 20 km),
 //    from `pokemonSettings.kmBuddyDistance`. The "missing" packs use it as a
 //    loose commonness sort, the same proxy the cheap-purify filter's
@@ -354,6 +363,31 @@ export function buddyKmByDexFromGameMaster(templates) {
   return sorted;
 }
 
+// releasedSince for this sync: the previous stamps of species still released,
+// plus `now` for each species in `released` that the previous roster lacked.
+// No previous roster (first run, unreadable cache) stamps nothing: without a
+// baseline every species would look new, and the friend-collect option would
+// add the whole dex. A species that leaves the roster loses its stamp and is
+// stamped afresh if it comes back. Exported for scripts/check-friend-collect.mjs.
+export function releasedSinceFrom(prev, released, now) {
+  const prevRoster = Array.isArray(prev?.releasedDex) ? new Set(prev.releasedDex) : null;
+  const prevSince = prev?.releasedSince && typeof prev.releasedSince === "object" ? prev.releasedSince : {};
+  const out = {};
+  for (const dex of [...released].sort((a, b) => a - b)) {
+    const key = String(dex);
+    if (typeof prevSince[key] === "string") out[key] = prevSince[key];
+    else if (prevRoster && prevRoster.size > 0 && !prevRoster.has(dex)) out[key] = now;
+  }
+  return out;
+}
+
+// More newly released species than this in one sync is a roster flip (a
+// source or shape change), not a release wave: a whole new generation came
+// to Pokémon GO in waves of a few dozen. Turning the sync red is safer than
+// stamping hundreds of species, which every friend-collect list with the
+// option on would then add.
+export const RELEASED_SINCE_MAX_WAVE = 80;
+
 // Tunables. The plan defaults — change here, not at consumer side.
 const STARTERS_PER_GENERATION = 9;   // 3 lines × 3 stages open every regional dex
 const POWER_LINE_CUMULATIVE_CANDY = 125; // pseudo baseline (25 + 100)
@@ -471,6 +505,16 @@ async function main() {
   console.log(`  ${steps.length} evolution steps · ${chains.size} base species` +
     ` · PvPoke roster ${pvpoke?.timestamp || "?"} (${released.size} released)`);
 
+  // Release stamps carry forward from the snapshot on disk. Its fetchedAt is
+  // not the stamp: the stamp is when THIS sync first saw the species.
+  let prevSnapshot = null;
+  if (existsSync(OUT_PATH)) {
+    try { prevSnapshot = JSON.parse(readFileSync(OUT_PATH, "utf8")); } catch { /* no baseline */ }
+  }
+  const releasedSince = releasedSinceFrom(prevSnapshot, released, new Date().toISOString());
+  const newlyReleased = Object.keys(releasedSince).filter((k) => !(k in (prevSnapshot?.releasedSince || {})));
+  if (newlyReleased.length > 0) console.log(`  newly released: ${newlyReleased.join(", ")}`);
+
   const newContent = {
     // Provenance, the way meta-rankings.json records it: which upstream
     // answered each half of this snapshot, and the game master's batch stamp.
@@ -496,6 +540,7 @@ async function main() {
     showcase,
     evoParentByDex,
     releasedDex: [...released].sort((a, b) => a - b),
+    releasedSince,
     buddyKmByDex: buddyKmByDexFromGameMaster(templates),
   };
 
@@ -582,6 +627,13 @@ async function main() {
   );
   assertOrDie(newContent.releasedDex.includes(25) && newContent.releasedDex.length > 700,
     `releasedDex is PvPoke's roster (${newContent.releasedDex.length} > 700, Pikachu in it)`);
+  {
+    const wave = newlyReleased.length;
+    assertOrDie(wave <= RELEASED_SINCE_MAX_WAVE,
+      `releasedSince: ${wave} newly released species in one sync (≤ ${RELEASED_SINCE_MAX_WAVE})`);
+    assertOrDie(Object.keys(newContent.releasedSince).every((k) => newContent.releasedDex.includes(Number(k))),
+      "every releasedSince stamp is on the released roster");
+  }
   assertOrDie(Object.keys(newContent.buddyKmByDex).length >= 900,
     `buddyKmByDex covers the dex (${Object.keys(newContent.buddyKmByDex).length} ≥ 900)`);
   assertOrDie(newContent.buddyKmByDex["10"] === 1 && newContent.buddyKmByDex["1"] === 3 &&
