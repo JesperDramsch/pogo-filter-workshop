@@ -5,6 +5,7 @@
 // Run with: npx vite-node scripts/check-friend-collect.mjs
 
 import {
+	babyStageDex,
 	buildFilters,
 	collectibleBaseDex,
 	DEFAULT_CONFIG,
@@ -517,8 +518,28 @@ console.log('\nScenario 8c: collectible-base remap — packs suggest what a frie
 	check('GL pack offers raffel (Skwovet) instead, unless the 25-cap cut the line entirely',
 		!!gl && (gl.species.includes('raffel') || gl.species.length === 25),
 		JSON.stringify(gl?.species));
-	check('GL pack offers marill, not azumarill / baby azurill',
-		!!gl && gl.species.includes('marill') && !gl.species.includes('azumarill') && !gl.species.includes('azurill'));
+	// The baby-line rule, held against whatever line the synced GL snapshot
+	// carries rather than a named species: the meta moves (Azumarill, the
+	// line this check used to name, left the top of the GL snapshot in
+	// December 2026 and turned the check red on data alone). CLAUDE.md: PvP
+	// species lists come from the snapshot, never from memory.
+	const dexOfStored = (sp) => resolveSpeciesInfo(sp)?.dex;
+	check('every GL pack species is its own collectible base (no evolved stages, no hop-able babies)',
+		!!gl && gl.species.every((sp) => collectibleBaseDex(dexOfStored(sp)) === dexOfStored(sp)),
+		JSON.stringify(gl?.species.filter((sp) => collectibleBaseDex(dexOfStored(sp)) !== dexOfStored(sp))));
+	const glDex = (PVP_RANKINGS.leagues?.great?.species || []).map((x) => x.dex);
+	const babyLine = glDex.find((d) => babyStageDex(d) !== null && collectibleBaseDex(d) !== d);
+	if (babyLine === undefined) {
+		console.log('  · no evolved baby-line species in the GL snapshot today; the baby hop is covered by the collectibleBaseDex checks above');
+	} else {
+		const baseName = pokemonNameFor(String(collectibleBaseDex(babyLine)));
+		const babyName = pokemonNameFor(String(babyStageDex(babyLine)));
+		const metaName = pokemonNameFor(String(babyLine));
+		check(`GL pack offers ${baseName} for ${metaName}, not ${metaName} itself or baby ${babyName} (unless the 25-cap cut the line)`,
+			!!gl && !gl.species.includes(metaName) && !gl.species.includes(babyName) &&
+				(gl.species.includes(baseName) || gl.species.length === 25),
+			JSON.stringify(gl?.species));
+	}
 	const pruned = buildFilters([], ['raffel'], { ...cfg, friendCollectSpecies: [] }, [], 'en', t);
 	const glPruned = pruned.friendCollectSuggestions.find((s) => s.kind === 'pvp-great');
 	check('lucky Skwovet prunes the whole line from the GL pack',
