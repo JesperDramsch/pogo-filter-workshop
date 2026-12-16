@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T21:52:59.396Z",
+  "fetchedAt": "2026-12-16T02:27:05.207Z",
   "raids": {
     "mega": [
       {
@@ -754,28 +754,32 @@
   ],
   "eventMaxBattles": [
     {
-      "eventID": "max-mondays-2026-12-14",
-      "name": "Dynamax Eevee during Max Monday",
+      "eventID": "max-mondays-2026-12-21",
+      "name": "Dynamax Alolan Sandshrew during Max Monday",
       "eventType": "max-mondays",
-      "start": "2026-12-14T06:00:00.000",
-      "end": "2026-12-14T21:00:00.000",
+      "start": "2026-12-21T06:00:00.000",
+      "end": "2026-12-21T21:00:00.000",
       "bosses": [
         {
-          "id": "EEVEE",
-          "form": "EEVEE_NORMAL",
+          "id": "SANDSHREW",
+          "form": "SANDSHREW_ALOLA",
           "names": {
-            "en": "Eevee"
+            "en": "Sandshrew"
           },
           "types": [
-            "normal"
-          ],
-          "resistorTypes": [
-            "rock",
-            "ghost",
+            "ice",
             "steel"
           ],
+          "resistorTypes": [
+            "steel",
+            "fire",
+            "water",
+            "electric"
+          ],
           "seMoveTypes": [
-            "fighting"
+            "fighting",
+            "ground",
+            "fire"
           ]
         }
       ]

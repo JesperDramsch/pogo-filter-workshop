@@ -1,7 +1,15 @@
 {
-  "fetchedAt": "2026-12-04T14:59:33.506Z",
+  "fetchedAt": "2026-12-16T02:27:11.598Z",
   "signatureLearners": 5,
   "moves": [
+    {
+      "move": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
+      "change": "changed",
+      "at": "2026-12-16T02:27:11.598Z",
+      "learners": [
+        36
+      ]
+    },
     {
       "move": "V0597_MOVE_MULTI_ATTACK_NORMAL",
       "change": "added",

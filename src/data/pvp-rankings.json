@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T21:16:42.215Z",
+  "fetchedAt": "2026-12-16T02:27:08.815Z",
   "topN": 30,
   "source": "pvpoke",
   "leagues": {
@@ -2123,6 +2123,345 @@
         }
       ]
     },
+    "holiday-1500": {
+      "id": "holiday-1500",
+      "cup": "holiday",
+      "meta": "holiday",
+      "name": "Holiday Cup",
+      "cpCap": 1500,
+      "species": [
+        {
+          "dex": 778,
+          "name": "Mimikyu",
+          "speciesId": "mimikyu",
+          "score": 98.1,
+          "forms": [
+            "mimikyu"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 428,
+          "name": "Lopunny",
+          "speciesId": "lopunny",
+          "score": 95.2,
+          "forms": [
+            "lopunny"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 143,
+          "name": "Snorlax",
+          "speciesId": "snorlax",
+          "score": 93.3,
+          "forms": [
+            "snorlax",
+            "snorlax_shadow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 302,
+          "name": "Sableye",
+          "speciesId": "sableye_shadow",
+          "score": 93,
+          "forms": [
+            "sableye_shadow",
+            "sableye"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 668,
+          "name": "Pyroar",
+          "speciesId": "pyroar",
+          "score": 92.9,
+          "forms": [
+            "pyroar"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 979,
+          "name": "Annihilape",
+          "speciesId": "annihilape",
+          "score": 92,
+          "forms": [
+            "annihilape",
+            "annihilape_shadow"
+          ],
+          "eliteMoves": [
+            "rage fist"
+          ]
+        },
+        {
+          "dex": 288,
+          "name": "Vigoroth",
+          "speciesId": "vigoroth_shadow",
+          "score": 91.9,
+          "forms": [
+            "vigoroth_shadow",
+            "vigoroth"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 680,
+          "name": "Doublade",
+          "speciesId": "doublade",
+          "score": 91.8,
+          "forms": [
+            "doublade"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 162,
+          "name": "Furret",
+          "speciesId": "furret",
+          "score": 91.8,
+          "forms": [
+            "furret"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 667,
+          "name": "Litleo",
+          "speciesId": "litleo",
+          "score": 91.8,
+          "forms": [
+            "litleo"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 38,
+          "name": "Ninetales",
+          "speciesId": "ninetales_alolan",
+          "score": 91.8,
+          "forms": [
+            "ninetales_alolan",
+            "ninetales_alolan_shadow"
+          ],
+          "eliteMoves": [
+            "chilling water"
+          ]
+        },
+        {
+          "dex": 975,
+          "name": "Cetitan",
+          "speciesId": "cetitan",
+          "score": 91.5,
+          "forms": [
+            "cetitan"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 699,
+          "name": "Aurorus",
+          "speciesId": "aurorus",
+          "score": 91.2,
+          "forms": [
+            "aurorus",
+            "aurorus_shadow"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 206,
+          "name": "Dunsparce",
+          "speciesId": "dunsparce",
+          "score": 91,
+          "forms": [
+            "dunsparce"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 105,
+          "name": "Marowak",
+          "speciesId": "marowak_alolan",
+          "score": 90.8,
+          "forms": [
+            "marowak_alolan",
+            "marowak_alolan_shadow"
+          ],
+          "eliteMoves": [
+            "shadow bone"
+          ]
+        },
+        {
+          "dex": 417,
+          "name": "Pachirisu",
+          "speciesId": "pachirisu",
+          "score": 90.7,
+          "forms": [
+            "pachirisu"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 463,
+          "name": "Lickilicky",
+          "speciesId": "lickilicky",
+          "score": 90.5,
+          "forms": [
+            "lickilicky"
+          ],
+          "eliteMoves": [
+            "body slam"
+          ]
+        },
+        {
+          "dex": 603,
+          "name": "Eelektrik",
+          "speciesId": "eelektrik",
+          "score": 90.4,
+          "forms": [
+            "eelektrik"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 131,
+          "name": "Lapras",
+          "speciesId": "lapras",
+          "score": 90.4,
+          "forms": [
+            "lapras",
+            "lapras_shadow"
+          ],
+          "eliteMoves": [
+            "ice beam"
+          ]
+        },
+        {
+          "dex": 939,
+          "name": "Bellibolt",
+          "speciesId": "bellibolt",
+          "score": 90.3,
+          "forms": [
+            "bellibolt"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 442,
+          "name": "Spiritomb",
+          "speciesId": "spiritomb",
+          "score": 90.2,
+          "forms": [
+            "spiritomb"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 365,
+          "name": "Walrein",
+          "speciesId": "walrein",
+          "score": 89.9,
+          "forms": [
+            "walrein",
+            "walrein_shadow"
+          ],
+          "eliteMoves": [
+            "icicle spear",
+            "powder snow"
+          ]
+        },
+        {
+          "dex": 681,
+          "name": "Aegislash",
+          "speciesId": "aegislash_shield",
+          "score": 89.7,
+          "forms": [
+            "aegislash_shield"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 222,
+          "name": "Corsola",
+          "speciesId": "corsola_galarian",
+          "score": 89.4,
+          "forms": [
+            "corsola_galarian"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 241,
+          "name": "Miltank",
+          "speciesId": "miltank",
+          "score": 89.4,
+          "forms": [
+            "miltank"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 53,
+          "name": "Persian",
+          "speciesId": "persian",
+          "score": 89.4,
+          "forms": [
+            "persian",
+            "persian_shadow"
+          ],
+          "eliteMoves": [
+            "night slash"
+          ]
+        },
+        {
+          "dex": 877,
+          "name": "Morpeko",
+          "speciesId": "morpeko_full_belly",
+          "score": 89.1,
+          "forms": [
+            "morpeko_full_belly"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 765,
+          "name": "Oranguru",
+          "speciesId": "oranguru",
+          "score": 89.1,
+          "forms": [
+            "oranguru"
+          ],
+          "eliteMoves": []
+        },
+        {
+          "dex": 6,
+          "name": "Charizard",
+          "speciesId": "charizard_shadow",
+          "score": 88.4,
+          "forms": [
+            "charizard_shadow",
+            "charizard"
+          ],
+          "eliteMoves": [
+            "blast burn",
+            "ember"
+          ]
+        },
+        {
+          "dex": 221,
+          "name": "Piloswine",
+          "speciesId": "piloswine",
+          "score": 88.4,
+          "forms": [
+            "piloswine",
+            "piloswine_shadow"
+          ],
+          "eliteMoves": []
+        }
+      ]
+    },
     "mega-10000": {
       "id": "mega-10000",
       "cup": "mega",
@@ -2861,7 +3200,8 @@
       "start": "2026-12-15T21:00:00.000Z",
       "end": "2026-12-22T21:00:00.000Z",
       "cups": [
-        "mega-2500"
+        "mega-2500",
+        "holiday-1500"
       ],
       "leagues": [
         "ultra"
@@ -2873,7 +3213,8 @@
       "start": "2026-12-22T21:00:00.000Z",
       "end": "2026-12-29T21:00:00.000Z",
       "cups": [
-        "mega-10000"
+        "mega-10000",
+        "holiday-1500"
       ],
       "leagues": [
         "master"

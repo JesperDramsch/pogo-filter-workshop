@@ -1,11 +1,24 @@
 {
-  "fetchedAt": "2026-12-12T22:24:56.691Z",
+  "fetchedAt": "2026-12-16T02:27:11.598Z",
   "sources": {
     "pvp": "pvpoke-gamemaster",
     "pve": "alexelgt/game_masters",
-    "pveBatch": "2026-12-12T05:28:38.126Z"
+    "pveBatch": "2026-12-15T01:10:32.344Z"
   },
   "history": [
+    {
+      "at": "2026-12-16T02:27:11.598Z",
+      "stream": "pve",
+      "summary": "1 move(s) changed",
+      "changes": [
+        {
+          "move": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
+          "field": "power",
+          "from": 192,
+          "to": 160
+        }
+      ]
+    },
     {
       "at": "2026-12-04T14:59:33.506Z",
       "stream": "pve",
@@ -5976,7 +5989,7 @@
       "pokemonType": "POKEMON_TYPE_BUG"
     },
     "VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE": {
-      "power": 192,
+      "power": 160,
       "durationMs": 4000,
       "energyDelta": -100,
       "pokemonType": "POKEMON_TYPE_FAIRY"

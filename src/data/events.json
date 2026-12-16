@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T22:24:56.054Z",
+  "fetchedAt": "2026-12-16T02:27:10.780Z",
   "feedHealth": {
     "status": "passing",
     "since": "2026-12-04T14:59:32.327Z"
@@ -28,172 +28,6 @@
         "Meowth",
         "Pikachu"
       ],
-      "unresolved": [],
-      "hasCostumes": false
-    },
-    {
-      "id": "event-tropical-paradise-2026-12-01t10-00-00",
-      "title": "Tropical Paradise",
-      "category": "Event",
-      "start": "2026-12-01T10:00:00",
-      "end": "2026-12-07T20:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "spawnDex": [
-        79,
-        90,
-        103,
-        143,
-        187,
-        270,
-        278,
-        285,
-        287,
-        420,
-        722,
-        725,
-        728,
-        769
-      ],
-      "spawns": [
-        "Cherubi",
-        "Exeggutor",
-        "Hoppip",
-        "Litten",
-        "Lotad",
-        "Popplio",
-        "Rowlet",
-        "Sandygast",
-        "Shellder",
-        "Shroomish",
-        "Slakoth",
-        "Slowpoke",
-        "Snorlax",
-        "Wingull"
-      ],
-      "spawnForms": [
-        {
-          "name": "Slowpoke",
-          "dex": 79,
-          "region": null,
-          "types": [
-            "water",
-            "psychic"
-          ]
-        },
-        {
-          "name": "Shellder",
-          "dex": 90,
-          "region": null,
-          "types": [
-            "water"
-          ]
-        },
-        {
-          "name": "Alolan Exeggutor",
-          "dex": 103,
-          "region": "alola",
-          "types": [
-            "grass",
-            "dragon"
-          ]
-        },
-        {
-          "name": "Snorlax",
-          "dex": 143,
-          "region": null,
-          "types": [
-            "normal"
-          ]
-        },
-        {
-          "name": "Hoppip",
-          "dex": 187,
-          "region": null,
-          "types": [
-            "grass",
-            "flying"
-          ]
-        },
-        {
-          "name": "Lotad",
-          "dex": 270,
-          "region": null,
-          "types": [
-            "water",
-            "grass"
-          ]
-        },
-        {
-          "name": "Wingull",
-          "dex": 278,
-          "region": null,
-          "types": [
-            "water",
-            "flying"
-          ]
-        },
-        {
-          "name": "Shroomish",
-          "dex": 285,
-          "region": null,
-          "types": [
-            "grass"
-          ]
-        },
-        {
-          "name": "Slakoth",
-          "dex": 287,
-          "region": null,
-          "types": [
-            "normal"
-          ]
-        },
-        {
-          "name": "Cherubi",
-          "dex": 420,
-          "region": null,
-          "types": [
-            "grass"
-          ]
-        },
-        {
-          "name": "Rowlet",
-          "dex": 722,
-          "region": null,
-          "types": [
-            "grass",
-            "flying"
-          ]
-        },
-        {
-          "name": "Litten",
-          "dex": 725,
-          "region": null,
-          "types": [
-            "fire"
-          ]
-        },
-        {
-          "name": "Popplio",
-          "dex": 728,
-          "region": null,
-          "types": [
-            "water"
-          ]
-        },
-        {
-          "name": "Sandygast",
-          "dex": 769,
-          "region": null,
-          "types": [
-            "ghost",
-            "ground"
-          ]
-        }
-      ],
-      "researchDex": [],
-      "research": [],
       "unresolved": [],
       "hasCostumes": false
     },
@@ -614,6 +448,36 @@
       "research": [],
       "unresolved": [],
       "hasCostumes": false
+    },
+    {
+      "id": "event-new-year-s-2027-2026-12-29t10-00-00",
+      "title": "New Year's 2027",
+      "category": "Event",
+      "start": "2026-12-29T10:00:00",
+      "end": "2027-01-04T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "spawnDex": [],
+      "spawns": [],
+      "spawnForms": [],
+      "researchDex": [
+        63,
+        122,
+        190,
+        282,
+        473,
+        728
+      ],
+      "research": [
+        "Abra",
+        "Aipom",
+        "Gardevoir",
+        "Mamoswine",
+        "Mr. Mime",
+        "Popplio"
+      ],
+      "unresolved": [],
+      "hasCostumes": false
     }
   ],
   "eggPools": [
@@ -698,16 +562,59 @@
         "Zigzagoon"
       ],
       "unresolved": []
+    },
+    {
+      "id": "event-new-year-s-2027-2026-12-29t10-00-00-eggs",
+      "title": "New Year's 2027",
+      "category": "Event",
+      "start": "2026-12-29T10:00:00",
+      "end": "2027-01-04T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "eggDex": [
+        172,
+        173,
+        174,
+        175,
+        236,
+        238,
+        239,
+        240,
+        298,
+        360,
+        406,
+        433,
+        438,
+        440,
+        446,
+        447,
+        458,
+        848
+      ],
+      "eggs": [
+        "Azurill",
+        "Bonsly",
+        "Budew",
+        "Chingling",
+        "Cleffa",
+        "Elekid",
+        "Happiny",
+        "Igglybuff",
+        "Magby",
+        "Mantyke",
+        "Munchlax",
+        "Pichu",
+        "Riolu",
+        "Smoochum",
+        "Togepi",
+        "Toxel",
+        "Tyrogue",
+        "Wynaut"
+      ],
+      "unresolved": []
     }
   ],
   "signals": [
-    {
-      "id": "max|max-mondays-dynamax-deino-during-max-monday-2026-12-07t06-00-00",
-      "kind": "max",
-      "title": "Dynamax Deino during Max Monday",
-      "start": "2026-12-07T06:00:00",
-      "end": "2026-12-07T21:00:00"
-    },
     {
       "id": "community_day|community-day-december-community-day-2026-2026-12-12t14-00-00",
       "kind": "community_day",
@@ -723,11 +630,25 @@
       "end": "2026-12-14T21:00:00"
     },
     {
+      "id": "takeover|choose-your-path-choose-your-path-daydream-destinations-december-15-2026-2026-12-15t10-00-00",
+      "kind": "takeover",
+      "title": "Choose Your Path: Daydream Destinations (December 15, 2026)",
+      "start": "2026-12-15T10:00:00",
+      "end": "2026-12-21T20:00:00"
+    },
+    {
       "id": "max|max-mondays-dynamax-alolan-sandshrew-during-max-monday-2026-12-21t06-00-00",
       "kind": "max",
       "title": "Dynamax Alolan Sandshrew during Max Monday",
       "start": "2026-12-21T06:00:00",
       "end": "2026-12-21T21:00:00"
+    },
+    {
+      "id": "max|max-mondays-dynamax-magikarp-during-max-monday-2026-12-28t06-00-00",
+      "kind": "max",
+      "title": "Dynamax Magikarp during Max Monday",
+      "start": "2026-12-28T06:00:00",
+      "end": "2026-12-28T21:00:00"
     }
   ],
   "bonuses": [
@@ -766,19 +687,6 @@
         "Increased XP and Stardust from hatching Eggs",
         "Increased XP from going up a Friendship level",
         "Increased limits on opening Gifts, receiving Gifts from PokéStop and Gym Photo Discs, and storing Gifts"
-      ]
-    },
-    {
-      "id": "event-tropical-paradise-2026-12-01t10-00-00",
-      "title": "Tropical Paradise",
-      "category": "Event",
-      "start": "2026-12-01T10:00:00",
-      "end": "2026-12-07T20:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "2× Raid XP",
-        "5× Mega Energy for exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once"
       ]
     },
     {
@@ -832,6 +740,20 @@
       ]
     },
     {
+      "id": "choose-your-path-choose-your-path-daydream-destinations-december-15-2026-2026-12-15t10-00-00",
+      "title": "Choose Your Path: Daydream Destinations (December 15, 2026)",
+      "category": "Choose Your Path",
+      "start": "2026-12-15T10:00:00",
+      "end": "2026-12-21T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "Battle (Team GO Rocket) — Extra Mysterious Components from Team GO Rocket Grunts",
+        "Catch (Candy) — Additional Candy for catching Pokémon with Nice Throws or better",
+        "Explore (Hatch) — 1/2 Egg Hatch Distance"
+      ]
+    },
+    {
       "id": "raid-day-clone-special-raid-day-2026-12-19t00-00-00",
       "title": "Clone Special Raid Day",
       "category": "Raid Day",
@@ -877,6 +799,20 @@
         "2× Candy from hatching Eggs*",
         "Increased chance of hatching Shiny Chingling",
         "Increased chance of receiving 2 km Eggs from spinning PokéStops"
+      ]
+    },
+    {
+      "id": "event-new-year-s-2027-2026-12-29t10-00-00",
+      "title": "New Year's 2027",
+      "category": "Event",
+      "start": "2026-12-29T10:00:00",
+      "end": "2027-01-04T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "Increased chance to encounter Shiny Abra",
+        "Shiny Aipom",
+        "and Shiny Popplio from Field Research and Timed Research"
       ]
     }
   ]

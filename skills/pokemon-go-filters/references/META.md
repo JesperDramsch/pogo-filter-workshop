@@ -1,6 +1,6 @@
 # Pokémon GO PvP Meta Reference — GENERATED, DO NOT HAND-EDIT
 
-- **Snapshot taken:** 2026-12-09T21:16:42.215Z
+- **Snapshot taken:** 2026-12-16T02:27:08.815Z
 - **Source:** pvpoke — https://github.com/pvpoke/pvpoke (MIT)
 - **Snapshot URL:** https://raw.githubusercontent.com/JesperDramsch/pogo-filter-workshop/main/src/data/pvp-rankings.json
 - **Depth:** top 30 per league, deduped by base dex
@@ -309,6 +309,49 @@ CP cap: 2500 CP
 
 ```
 959,36,823,89,718,671,778,160,640,395,537,799,146,487,911,143,181,812,593,38,845,658,477,131,365,809,157,635,977,895
+```
+
+### Holiday Cup `holiday-1500`
+
+Window: 2026-12-22 → 2026-12-29 (Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations)
+
+CP cap: 1500 CP
+
+| # | German | English | Dex | Ranked form | Score |
+|---:|---|---|---:|---|---:|
+| 1 | mimigma | mimikyu | 778 | — | 98.1 |
+| 2 | schlapor | lopunny | 428 | — | 95.2 |
+| 3 | relaxo | snorlax | 143 | — | 93.3 |
+| 4 | zobiris | sableye | 302 | `sableye_shadow` | 93 |
+| 5 | pyroleo | pyroar | 668 | — | 92.9 |
+| 6 | epitaff | annihilape | 979 | — | 92 |
+| 7 | muntier | vigoroth | 288 | `vigoroth_shadow` | 91.9 |
+| 8 | duokles | doublade | 680 | — | 91.8 |
+| 9 | wiesenior | furret | 162 | — | 91.8 |
+| 10 | leufeo | litleo | 667 | — | 91.8 |
+| 11 | vulnona | ninetales | 38 | `ninetales_alolan` | 91.8 |
+| 12 | kolowal | cetitan | 975 | — | 91.5 |
+| 13 | amagarga | aurorus | 699 | — | 91.2 |
+| 14 | dummisel | dunsparce | 206 | — | 91 |
+| 15 | knogga | marowak | 105 | `marowak_alolan` | 90.8 |
+| 16 | pachirisu | pachirisu | 417 | — | 90.7 |
+| 17 | schlurplek | lickilicky | 463 | — | 90.5 |
+| 18 | zapplalek | eelektrik | 603 | — | 90.4 |
+| 19 | lapras | lapras | 131 | — | 90.4 |
+| 20 | wampitz | bellibolt | 939 | — | 90.3 |
+| 21 | kryppuk | spiritomb | 442 | — | 90.2 |
+| 22 | walraisa | walrein | 365 | — | 89.9 |
+| 23 | durengard | aegislash | 681 | `aegislash_shield` | 89.7 |
+| 24 | corasonn | corsola | 222 | `corsola_galarian` | 89.4 |
+| 25 | miltank | miltank | 241 | — | 89.4 |
+| 26 | snobilikat | persian | 53 | — | 89.4 |
+| 27 | morpeko | morpeko | 877 | `morpeko_full_belly` | 89.1 |
+| 28 | kommandutan | oranguru | 765 | — | 89.1 |
+| 29 | glurak | charizard | 6 | `charizard_shadow` | 88.4 |
+| 30 | keifel | piloswine | 221 | — | 88.4 |
+
+```
+778,428,143,302,668,979,288,680,162,667,38,975,699,206,105,417,463,603,131,939,442,365,681,222,241,53,877,765,6,221
 ```
 
 ### Mega Master League `mega-10000`

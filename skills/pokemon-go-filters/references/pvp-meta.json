@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T22:24:58.413Z",
-  "fetchedAt": "2026-12-09T21:16:42.215Z",
+  "generatedAt": "2026-12-16T02:27:13.705Z",
+  "fetchedAt": "2026-12-16T02:27:08.815Z",
   "topN": 30,
   "source": "pvpoke",
   "sourceUrls": {
@@ -8,7 +8,7 @@
     "upstream": "https://github.com/pvpoke/pvpoke (MIT)"
   },
   "gameMasterWatch": {
-    "checkedAt": "2026-12-12T22:24:56.691Z",
+    "checkedAt": "2026-12-16T02:27:11.598Z",
     "lastChangeAt": "2026-12-01T23:54:17.957Z",
     "lastChangeSummary": "14 move(s) changed",
     "movesChanged": [
@@ -2731,6 +2731,450 @@
           "names": {
             "de": "regidrago",
             "en": "regidrago"
+          }
+        }
+      ]
+    },
+    "holiday-1500": {
+      "id": "holiday-1500",
+      "name": "Holiday Cup",
+      "cpCap": 1500,
+      "window": {
+        "eventName": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+        "start": "2026-12-22T21:00:00.000Z",
+        "end": "2026-12-29T21:00:00.000Z"
+      },
+      "species": [
+        {
+          "rank": 1,
+          "dex": 778,
+          "name": "Mimikyu",
+          "speciesId": "mimikyu",
+          "score": 98.1,
+          "forms": [
+            "mimikyu"
+          ],
+          "names": {
+            "de": "mimigma",
+            "en": "mimikyu"
+          }
+        },
+        {
+          "rank": 2,
+          "dex": 428,
+          "name": "Lopunny",
+          "speciesId": "lopunny",
+          "score": 95.2,
+          "forms": [
+            "lopunny"
+          ],
+          "names": {
+            "de": "schlapor",
+            "en": "lopunny"
+          }
+        },
+        {
+          "rank": 3,
+          "dex": 143,
+          "name": "Snorlax",
+          "speciesId": "snorlax",
+          "score": 93.3,
+          "forms": [
+            "snorlax",
+            "snorlax_shadow"
+          ],
+          "names": {
+            "de": "relaxo",
+            "en": "snorlax"
+          }
+        },
+        {
+          "rank": 4,
+          "dex": 302,
+          "name": "Sableye",
+          "speciesId": "sableye_shadow",
+          "score": 93,
+          "forms": [
+            "sableye_shadow",
+            "sableye"
+          ],
+          "names": {
+            "de": "zobiris",
+            "en": "sableye"
+          }
+        },
+        {
+          "rank": 5,
+          "dex": 668,
+          "name": "Pyroar",
+          "speciesId": "pyroar",
+          "score": 92.9,
+          "forms": [
+            "pyroar"
+          ],
+          "names": {
+            "de": "pyroleo",
+            "en": "pyroar"
+          }
+        },
+        {
+          "rank": 6,
+          "dex": 979,
+          "name": "Annihilape",
+          "speciesId": "annihilape",
+          "score": 92,
+          "forms": [
+            "annihilape",
+            "annihilape_shadow"
+          ],
+          "names": {
+            "de": "epitaff",
+            "en": "annihilape"
+          }
+        },
+        {
+          "rank": 7,
+          "dex": 288,
+          "name": "Vigoroth",
+          "speciesId": "vigoroth_shadow",
+          "score": 91.9,
+          "forms": [
+            "vigoroth_shadow",
+            "vigoroth"
+          ],
+          "names": {
+            "de": "muntier",
+            "en": "vigoroth"
+          }
+        },
+        {
+          "rank": 8,
+          "dex": 680,
+          "name": "Doublade",
+          "speciesId": "doublade",
+          "score": 91.8,
+          "forms": [
+            "doublade"
+          ],
+          "names": {
+            "de": "duokles",
+            "en": "doublade"
+          }
+        },
+        {
+          "rank": 9,
+          "dex": 162,
+          "name": "Furret",
+          "speciesId": "furret",
+          "score": 91.8,
+          "forms": [
+            "furret"
+          ],
+          "names": {
+            "de": "wiesenior",
+            "en": "furret"
+          }
+        },
+        {
+          "rank": 10,
+          "dex": 667,
+          "name": "Litleo",
+          "speciesId": "litleo",
+          "score": 91.8,
+          "forms": [
+            "litleo"
+          ],
+          "names": {
+            "de": "leufeo",
+            "en": "litleo"
+          }
+        },
+        {
+          "rank": 11,
+          "dex": 38,
+          "name": "Ninetales",
+          "speciesId": "ninetales_alolan",
+          "score": 91.8,
+          "forms": [
+            "ninetales_alolan",
+            "ninetales_alolan_shadow"
+          ],
+          "names": {
+            "de": "vulnona",
+            "en": "ninetales"
+          }
+        },
+        {
+          "rank": 12,
+          "dex": 975,
+          "name": "Cetitan",
+          "speciesId": "cetitan",
+          "score": 91.5,
+          "forms": [
+            "cetitan"
+          ],
+          "names": {
+            "de": "kolowal",
+            "en": "cetitan"
+          }
+        },
+        {
+          "rank": 13,
+          "dex": 699,
+          "name": "Aurorus",
+          "speciesId": "aurorus",
+          "score": 91.2,
+          "forms": [
+            "aurorus",
+            "aurorus_shadow"
+          ],
+          "names": {
+            "de": "amagarga",
+            "en": "aurorus"
+          }
+        },
+        {
+          "rank": 14,
+          "dex": 206,
+          "name": "Dunsparce",
+          "speciesId": "dunsparce",
+          "score": 91,
+          "forms": [
+            "dunsparce"
+          ],
+          "names": {
+            "de": "dummisel",
+            "en": "dunsparce"
+          }
+        },
+        {
+          "rank": 15,
+          "dex": 105,
+          "name": "Marowak",
+          "speciesId": "marowak_alolan",
+          "score": 90.8,
+          "forms": [
+            "marowak_alolan",
+            "marowak_alolan_shadow"
+          ],
+          "names": {
+            "de": "knogga",
+            "en": "marowak"
+          }
+        },
+        {
+          "rank": 16,
+          "dex": 417,
+          "name": "Pachirisu",
+          "speciesId": "pachirisu",
+          "score": 90.7,
+          "forms": [
+            "pachirisu"
+          ],
+          "names": {
+            "de": "pachirisu",
+            "en": "pachirisu"
+          }
+        },
+        {
+          "rank": 17,
+          "dex": 463,
+          "name": "Lickilicky",
+          "speciesId": "lickilicky",
+          "score": 90.5,
+          "forms": [
+            "lickilicky"
+          ],
+          "names": {
+            "de": "schlurplek",
+            "en": "lickilicky"
+          }
+        },
+        {
+          "rank": 18,
+          "dex": 603,
+          "name": "Eelektrik",
+          "speciesId": "eelektrik",
+          "score": 90.4,
+          "forms": [
+            "eelektrik"
+          ],
+          "names": {
+            "de": "zapplalek",
+            "en": "eelektrik"
+          }
+        },
+        {
+          "rank": 19,
+          "dex": 131,
+          "name": "Lapras",
+          "speciesId": "lapras",
+          "score": 90.4,
+          "forms": [
+            "lapras",
+            "lapras_shadow"
+          ],
+          "names": {
+            "de": "lapras",
+            "en": "lapras"
+          }
+        },
+        {
+          "rank": 20,
+          "dex": 939,
+          "name": "Bellibolt",
+          "speciesId": "bellibolt",
+          "score": 90.3,
+          "forms": [
+            "bellibolt"
+          ],
+          "names": {
+            "de": "wampitz",
+            "en": "bellibolt"
+          }
+        },
+        {
+          "rank": 21,
+          "dex": 442,
+          "name": "Spiritomb",
+          "speciesId": "spiritomb",
+          "score": 90.2,
+          "forms": [
+            "spiritomb"
+          ],
+          "names": {
+            "de": "kryppuk",
+            "en": "spiritomb"
+          }
+        },
+        {
+          "rank": 22,
+          "dex": 365,
+          "name": "Walrein",
+          "speciesId": "walrein",
+          "score": 89.9,
+          "forms": [
+            "walrein",
+            "walrein_shadow"
+          ],
+          "names": {
+            "de": "walraisa",
+            "en": "walrein"
+          }
+        },
+        {
+          "rank": 23,
+          "dex": 681,
+          "name": "Aegislash",
+          "speciesId": "aegislash_shield",
+          "score": 89.7,
+          "forms": [
+            "aegislash_shield"
+          ],
+          "names": {
+            "de": "durengard",
+            "en": "aegislash"
+          }
+        },
+        {
+          "rank": 24,
+          "dex": 222,
+          "name": "Corsola",
+          "speciesId": "corsola_galarian",
+          "score": 89.4,
+          "forms": [
+            "corsola_galarian"
+          ],
+          "names": {
+            "de": "corasonn",
+            "en": "corsola"
+          }
+        },
+        {
+          "rank": 25,
+          "dex": 241,
+          "name": "Miltank",
+          "speciesId": "miltank",
+          "score": 89.4,
+          "forms": [
+            "miltank"
+          ],
+          "names": {
+            "de": "miltank",
+            "en": "miltank"
+          }
+        },
+        {
+          "rank": 26,
+          "dex": 53,
+          "name": "Persian",
+          "speciesId": "persian",
+          "score": 89.4,
+          "forms": [
+            "persian",
+            "persian_shadow"
+          ],
+          "names": {
+            "de": "snobilikat",
+            "en": "persian"
+          }
+        },
+        {
+          "rank": 27,
+          "dex": 877,
+          "name": "Morpeko",
+          "speciesId": "morpeko_full_belly",
+          "score": 89.1,
+          "forms": [
+            "morpeko_full_belly"
+          ],
+          "names": {
+            "de": "morpeko",
+            "en": "morpeko"
+          }
+        },
+        {
+          "rank": 28,
+          "dex": 765,
+          "name": "Oranguru",
+          "speciesId": "oranguru",
+          "score": 89.1,
+          "forms": [
+            "oranguru"
+          ],
+          "names": {
+            "de": "kommandutan",
+            "en": "oranguru"
+          }
+        },
+        {
+          "rank": 29,
+          "dex": 6,
+          "name": "Charizard",
+          "speciesId": "charizard_shadow",
+          "score": 88.4,
+          "forms": [
+            "charizard_shadow",
+            "charizard"
+          ],
+          "names": {
+            "de": "glurak",
+            "en": "charizard"
+          }
+        },
+        {
+          "rank": 30,
+          "dex": 221,
+          "name": "Piloswine",
+          "speciesId": "piloswine",
+          "score": 88.4,
+          "forms": [
+            "piloswine",
+            "piloswine_shadow"
+          ],
+          "names": {
+            "de": "keifel",
+            "en": "piloswine"
           }
         }
       ]

@@ -1,6 +1,16 @@
 {
   "fetchedAt": "2026-12-01T23:54:14.469Z",
   "source": "scrapedduck",
+  "takeover": {
+    "id": "choose-your-path-daydream-destinations-december-15-2026@2026-12-15T10:00",
+    "title": "Choose Your Path: Daydream Destinations (December 15, 2026)",
+    "start": "2026-12-15T10:00:00",
+    "end": "2026-12-21T20:00:00",
+    "attempts": [
+      "2026-12-16"
+    ],
+    "settled": false
+  },
   "bulk": {
     "metric": "baseDefense*baseStamina",
     "topFraction": 0.125,
