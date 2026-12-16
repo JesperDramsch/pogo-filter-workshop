@@ -1,11 +1,24 @@
 {
-  "fetchedAt": "2026-12-16T02:27:11.598Z",
+  "fetchedAt": "2026-12-16T17:22:57.831Z",
   "sources": {
     "pvp": "pvpoke-gamemaster",
     "pve": "alexelgt/game_masters",
-    "pveBatch": "2026-12-15T01:10:32.344Z"
+    "pveBatch": "2026-12-16T00:08:20.585Z"
   },
   "history": [
+    {
+      "at": "2026-12-16T17:22:57.831Z",
+      "stream": "pve",
+      "summary": "1 move(s) changed",
+      "changes": [
+        {
+          "move": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        }
+      ]
+    },
     {
       "at": "2026-12-16T02:27:11.598Z",
       "stream": "pve",
@@ -6047,6 +6060,12 @@
       "durationMs": 2000,
       "energyDelta": -100,
       "pokemonType": "POKEMON_TYPE_FLYING"
+    },
+    "VM_MOVE_TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS": {
+      "power": 125,
+      "durationMs": 1500,
+      "energyDelta": -100,
+      "pokemonType": "POKEMON_TYPE_ICE"
     },
     "VM_MOVE_TEMP_EVOLUTION_MEGA_V0609_POKEMON_CHANDELURE": {
       "power": 145,

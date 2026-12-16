@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T02:27:05.207Z",
+  "fetchedAt": "2026-12-16T17:22:51.938Z",
   "raids": {
     "mega": [
       {
@@ -280,173 +280,196 @@
     ],
     "lvl3": [
       {
-        "id": "RAICHU",
-        "form": "RAICHU",
+        "id": "WOBBUFFET",
+        "form": "WOBBUFFET",
         "names": {
-          "en": "Raichu",
-          "de": "Raichu",
-          "fr": "Raichu",
-          "it": "Raichu",
-          "ja": "ライチュウ",
-          "ko": "라이츄",
-          "es": "Raichu"
+          "en": "Wobbuffet",
+          "de": "Woingenau",
+          "fr": "Qulbutoké",
+          "it": "Wobbuffet",
+          "ja": "ソーナンス",
+          "ko": "마자용",
+          "es": "Wobbuffet"
         },
         "types": [
-          "electric"
+          "psychic"
         ],
         "resistorTypes": [
-          "ground",
-          "grass",
-          "electric",
-          "dragon"
-        ],
-        "seMoveTypes": [
-          "ground"
-        ]
-      },
-      {
-        "id": "GARCHOMP",
-        "form": "GARCHOMP",
-        "names": {
-          "en": "Garchomp",
-          "de": "Knakrack",
-          "fr": "Carchacrok",
-          "it": "Garchomp",
-          "ja": "ガブリアス",
-          "ko": "한카리아스",
-          "es": "Garchomp"
-        },
-        "types": [
-          "dragon",
-          "ground"
-        ],
-        "resistorTypes": [
-          "flying",
-          "bug",
-          "grass",
-          "fairy"
-        ],
-        "seMoveTypes": [
-          "ice",
-          "dragon",
-          "fairy"
-        ]
-      },
-      {
-        "id": "RILLABOOM",
-        "form": "RILLABOOM",
-        "names": {
-          "en": "Rillaboom",
-          "de": "Gortrom",
-          "fr": "Gorythmic",
-          "it": "Rillaboom",
-          "ja": "ゴリランダー",
-          "ko": "고릴타",
-          "es": "Rillaboom"
-        },
-        "types": [
-          "grass"
-        ],
-        "resistorTypes": [
-          "flying",
-          "poison",
-          "bug",
           "steel",
-          "fire",
-          "grass",
-          "dragon"
+          "psychic",
+          "dark"
         ],
         "seMoveTypes": [
           "bug",
-          "fire",
-          "flying",
+          "dark",
+          "ghost"
+        ]
+      },
+      {
+        "id": "CHIMECHO",
+        "form": "CHIMECHO",
+        "names": {
+          "en": "Chimecho",
+          "de": "Palimpalim",
+          "fr": "Éoko",
+          "it": "Chimecho",
+          "ja": "チリーン",
+          "ko": "치렁",
+          "es": "Chimecho"
+        },
+        "types": [
+          "psychic"
+        ],
+        "resistorTypes": [
+          "steel",
+          "psychic",
+          "dark"
+        ],
+        "seMoveTypes": [
+          "bug",
+          "dark",
+          "ghost"
+        ]
+      },
+      {
+        "id": "BRAVIARY",
+        "form": "BRAVIARY_HISUIAN",
+        "names": {
+          "en": "Hisuian Braviary",
+          "de": "Hisuian-Washakwil",
+          "fr": "Gueriaigle de Hisuian",
+          "it": "Braviary di Hisuian",
+          "ja": "ウォーグル",
+          "ko": "워글",
+          "es": "Braviary de Galar"
+        },
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "resistorTypes": [
+          "rock",
+          "steel",
+          "electric",
+          "psychic",
+          "dark"
+        ],
+        "seMoveTypes": [
+          "dark",
+          "electric",
+          "ghost",
           "ice",
-          "poison"
+          "rock"
         ]
       }
     ],
     "lvl1": [
       {
-        "id": "BAGON",
-        "form": "BAGON",
+        "id": "SABLEYE",
+        "form": "SABLEYE",
         "names": {
-          "en": "Bagon",
-          "de": "Kindwurm",
-          "fr": "Draby",
-          "it": "Bagon",
-          "ja": "タツベイ",
-          "ko": "아공이",
-          "es": "Bagon"
+          "en": "Sableye",
+          "de": "Zobiris",
+          "fr": "Ténéfix",
+          "it": "Sableye",
+          "ja": "ヤミラミ",
+          "ko": "깜까미",
+          "es": "Sableye"
         },
         "types": [
-          "dragon"
+          "dark",
+          "ghost"
         ],
         "resistorTypes": [
-          "steel",
-          "fairy"
-        ],
-        "seMoveTypes": [
-          "dragon",
-          "fairy",
-          "ice"
-        ]
-      },
-      {
-        "id": "LITTEN",
-        "form": "LITTEN",
-        "names": {
-          "en": "Litten",
-          "de": "Flamiau",
-          "fr": "Flamiaou",
-          "it": "Litten",
-          "ja": "ニャビー",
-          "ko": "냐오불",
-          "es": "Litten"
-        },
-        "types": [
-          "fire"
-        ],
-        "resistorTypes": [
-          "rock",
-          "fire",
-          "water",
-          "dragon"
-        ],
-        "seMoveTypes": [
-          "ground",
-          "rock",
-          "water"
-        ]
-      },
-      {
-        "id": "FRIGIBAX",
-        "form": "FRIGIBAX",
-        "names": {
-          "en": "Frigibax",
-          "de": "Frospino",
-          "fr": "Frigodo",
-          "it": "Frigibax",
-          "ja": "セビエ",
-          "ko": "드니차",
-          "es": "Frigibax"
-        },
-        "types": [
-          "dragon",
-          "ice"
-        ],
-        "resistorTypes": [
-          "steel",
-          "fire",
-          "water",
-          "ice",
-          "fairy"
-        ],
-        "seMoveTypes": [
-          "dragon",
-          "fairy",
+          "normal",
           "fighting",
-          "rock",
-          "steel"
+          "dark",
+          "fairy"
+        ],
+        "seMoveTypes": [
+          "fairy"
+        ]
+      },
+      {
+        "id": "MEDITITE",
+        "form": "MEDITITE",
+        "names": {
+          "en": "Meditite",
+          "de": "Meditie",
+          "fr": "Méditikka",
+          "it": "Meditite",
+          "ja": "アサナン",
+          "ko": "요가랑",
+          "es": "Meditite"
+        },
+        "types": [
+          "fighting",
+          "psychic"
+        ],
+        "resistorTypes": [
+          "flying",
+          "bug",
+          "ghost",
+          "psychic",
+          "fairy"
+        ],
+        "seMoveTypes": [
+          "fairy",
+          "flying",
+          "ghost"
+        ]
+      },
+      {
+        "id": "TIMBURR",
+        "form": "TIMBURR",
+        "names": {
+          "en": "Timburr",
+          "de": "Praktibalk",
+          "fr": "Charpenti",
+          "it": "Timburr",
+          "ja": "ドッコラー",
+          "ko": "으랏차",
+          "es": "Timburr"
+        },
+        "types": [
+          "fighting"
+        ],
+        "resistorTypes": [
+          "flying",
+          "poison",
+          "bug",
+          "ghost",
+          "psychic",
+          "fairy"
+        ],
+        "seMoveTypes": [
+          "fairy",
+          "flying",
+          "psychic"
+        ]
+      },
+      {
+        "id": "YAMASK",
+        "form": "YAMASK",
+        "names": {
+          "en": "Yamask",
+          "de": "Makabaja",
+          "fr": "Tutafeh",
+          "it": "Yamask",
+          "ja": "デスマス",
+          "ko": "데스마스",
+          "es": "Yamask"
+        },
+        "types": [
+          "ghost"
+        ],
+        "resistorTypes": [
+          "normal",
+          "dark"
+        ],
+        "seMoveTypes": [
+          "dark",
+          "ghost"
         ]
       }
     ],
@@ -747,6 +770,75 @@
             "rock",
             "water",
             "electric"
+          ]
+        }
+      ]
+    },
+    {
+      "eventID": "lugia-in-5-star-raid-battles-december-2026",
+      "name": "Lugia in 5-star Raid Battles",
+      "eventType": "raid-battles",
+      "start": "2026-12-23T06:00:00.000",
+      "end": "2026-12-29T22:00:00.000",
+      "isShadow": false,
+      "isMega": false,
+      "bosses": [
+        {
+          "id": "LUGIA",
+          "form": "LUGIA_NORMAL",
+          "names": {
+            "en": "Lugia"
+          },
+          "types": [
+            "psychic",
+            "flying"
+          ],
+          "resistorTypes": [
+            "rock",
+            "steel",
+            "electric",
+            "psychic",
+            "dark"
+          ],
+          "seMoveTypes": [
+            "rock",
+            "ghost",
+            "electric",
+            "ice",
+            "dark"
+          ]
+        }
+      ]
+    },
+    {
+      "eventID": "mega-glalie-in-mega-raids-december-2026",
+      "name": "Mega Glalie in Mega Raids",
+      "eventType": "raid-battles",
+      "start": "2026-12-23T06:00:00.000",
+      "end": "2026-12-29T22:00:00.000",
+      "isShadow": false,
+      "isMega": true,
+      "bosses": [
+        {
+          "id": "GLALIE",
+          "form": null,
+          "names": {
+            "en": "Mega Glalie"
+          },
+          "types": [
+            "ice"
+          ],
+          "resistorTypes": [
+            "steel",
+            "fire",
+            "water",
+            "ice"
+          ],
+          "seMoveTypes": [
+            "fighting",
+            "rock",
+            "steel",
+            "fire"
           ]
         }
       ]

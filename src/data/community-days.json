@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T02:27:10.249Z",
+  "fetchedAt": "2026-12-16T17:22:56.053Z",
   "legacy": [
     {
       "date": "2024-12-21",
@@ -523,6 +523,15 @@
       "event": "Treecko Community Day Classic",
       "dex": [
         252
+      ],
+      "background": null,
+      "source": "leak-duck"
+    },
+    {
+      "date": "2027-01-16",
+      "event": "Charcadet Community Day",
+      "dex": [
+        935
       ],
       "background": null,
       "source": "leak-duck"
