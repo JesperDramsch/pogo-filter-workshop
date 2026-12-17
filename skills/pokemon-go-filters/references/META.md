@@ -1,6 +1,6 @@
 # Pokémon GO PvP Meta Reference — GENERATED, DO NOT HAND-EDIT
 
-- **Snapshot taken:** 2026-12-16T02:27:08.815Z
+- **Snapshot taken:** 2026-12-17T13:22:59.778Z
 - **Source:** pvpoke — https://github.com/pvpoke/pvpoke (MIT)
 - **Snapshot URL:** https://raw.githubusercontent.com/JesperDramsch/pogo-filter-workshop/main/src/data/pvp-rankings.json
 - **Depth:** top 30 per league, deduped by base dex
@@ -182,92 +182,6 @@ Ready-made filter — copy verbatim, this is the app's own output:
 
 ## Cups
 
-### Mega Great League `mega-1500`
-
-Window: 2027-02-23 → 2027-03-02 (Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations)
-
-CP cap: 1500 CP
-
-| # | German | English | Dex | Ranked form | Score |
-|---:|---|---|---:|---|---:|
-| 1 | zobiris | sableye | 302 | `sableye_mega` | 94.2 |
-| 2 | melmetal | melmetal | 809 | — | 93.9 |
-| 3 | mimigma | mimikyu | 778 | — | 93.5 |
-| 4 | pixi | clefable | 36 | — | 92.5 |
-| 5 | urgl | cramorant | 845 | — | 92.4 |
-| 6 | vulnona | ninetales | 38 | `ninetales_shadow` | 92.4 |
-| 7 | morlord | quagsire | 195 | — | 92.3 |
-| 8 | altaria | altaria | 334 | — | 92 |
-| 9 | florges | florges | 671 | — | 92 |
-| 10 | schlapor | lopunny | 428 | — | 91.8 |
-| 11 | granforgita | tinkaton | 959 | — | 91.7 |
-| 12 | corasonn | corsola | 222 | `corsola_galarian` | 91.5 |
-| 13 | krarmor | corviknight | 823 | — | 91.5 |
-| 14 | suelord | clodsire | 980 | — | 91.4 |
-| 15 | trikephalo | hydreigon | 635 | `hydreigon_shadow` | 91.4 |
-| 16 | muntier | vigoroth | 288 | — | 91.3 |
-| 17 | knogga | marowak | 105 | — | 91.2 |
-| 18 | schlingking | guzzlord | 799 | — | 90.8 |
-| 19 | aggrostella | toxapex | 748 | — | 90.7 |
-| 20 | aranestro | araquanid | 752 | — | 90.6 |
-| 21 | azumarill | azumarill | 184 | — | 90.6 |
-| 22 | ibitak | fearow | 22 | — | 90.5 |
-| 23 | apoquallyp | jellicent | 593 | — | 90.5 |
-| 24 | gortrom | rillaboom | 812 | — | 90.5 |
-| 25 | flunschlik | stunfisk | 618 | — | 90.5 |
-| 26 | nachtara | umbreon | 197 | — | 90.4 |
-| 27 | impoleon | empoleon | 395 | — | 90.2 |
-| 28 | akkup | charjabug | 737 | — | 90.1 |
-| 29 | dummisel | dunsparce | 206 | — | 90.1 |
-| 30 | calamanero | malamar | 687 | `malamar_mega` | 90.1 |
-
-```
-302,809,778,36,845,38,195,334,671,428,959,222,823,980,635,288,105,799,748,752,184,22,593,812,618,197,395,737,206,687
-```
-
-### Mountain Cup `mountain-1500`
-
-Window: 2026-12-08 → 2026-12-15 (Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations)
-
-CP cap: 1500 CP
-
-| # | German | English | Dex | Ranked form | Score |
-|---:|---|---|---:|---|---:|
-| 1 | krarmor | corviknight | 823 | — | 97.9 |
-| 2 | grebbit | diggersby | 660 | — | 94.4 |
-| 3 | morlord | quagsire | 195 | `quagsire_shadow` | 93.9 |
-| 4 | sumpex | swampert | 260 | `swampert_shadow` | 93.3 |
-| 5 | tenterra | toedscruel | 949 | — | 92.6 |
-| 6 | skorgla | gligar | 207 | — | 91.1 |
-| 7 | durengard | aegislash | 681 | `aegislash_shield` | 91 |
-| 8 | lapras | lapras | 131 | — | 90.2 |
-| 9 | walraisa | walrein | 365 | — | 90.2 |
-| 10 | branawarz | seismitoad | 537 | — | 89.5 |
-| 11 | burmadame | wormadam | 413 | `wormadam_trash` | 89.3 |
-| 12 | gastrodon | gastrodon | 423 | — | 88.8 |
-| 13 | seejong | sealeo | 364 | — | 88.5 |
-| 14 | impoleon | empoleon | 395 | `empoleon_shadow` | 88 |
-| 15 | forstellka | forretress | 205 | — | 87.6 |
-| 16 | melmetal | melmetal | 809 | — | 87.6 |
-| 17 | lucario | lucario | 448 | — | 87.3 |
-| 18 | duokles | doublade | 680 | — | 87 |
-| 19 | jugong | dewgong | 87 | `dewgong_shadow` | 86.7 |
-| 20 | oghnatoll | runerigus | 867 | — | 86.6 |
-| 21 | tentantel | ferrothorn | 598 | — | 86.3 |
-| 22 | keifel | piloswine | 221 | — | 86.3 |
-| 23 | welsar | whiscash | 340 | — | 85.9 |
-| 24 | panzaeron | skarmory | 227 | — | 85.5 |
-| 25 | rexblisar | abomasnow | 460 | — | 85 |
-| 26 | knogga | marowak | 105 | — | 84.9 |
-| 27 | gladimperio | kingambit | 983 | — | 84.7 |
-| 28 | kolowal | cetitan | 975 | — | 84.3 |
-| 29 | chelterrar | torterra | 389 | — | 84.3 |
-| 30 | colossand | palossand | 770 | — | 84.2 |
-
-```
-823,660,195,260,949,207,681,131,365,537,413,423,364,395,205,809,448,680,87,867,598,221,340,227,460,105,983,975,389,770
-```
-
 ### Mega Ultra League `mega-2500`
 
 Window: 2027-02-23 → 2027-03-02 (Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations)
@@ -395,6 +309,49 @@ CP cap: none (uncapped)
 
 ```
 382,484,130,445,888,149,384,383,483,150,646,248,376,249,792,380,381,652,214,260,373,250,655,306,36,80,730,6,791,212
+```
+
+### Mega Great League `mega-1500`
+
+Window: 2027-02-23 → 2027-03-02 (Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations)
+
+CP cap: 1500 CP
+
+| # | German | English | Dex | Ranked form | Score |
+|---:|---|---|---:|---|---:|
+| 1 | zobiris | sableye | 302 | `sableye_mega` | 94.2 |
+| 2 | melmetal | melmetal | 809 | — | 93.9 |
+| 3 | mimigma | mimikyu | 778 | — | 93.5 |
+| 4 | pixi | clefable | 36 | — | 92.5 |
+| 5 | urgl | cramorant | 845 | — | 92.4 |
+| 6 | vulnona | ninetales | 38 | `ninetales_shadow` | 92.4 |
+| 7 | morlord | quagsire | 195 | — | 92.3 |
+| 8 | altaria | altaria | 334 | — | 92 |
+| 9 | florges | florges | 671 | — | 92 |
+| 10 | schlapor | lopunny | 428 | — | 91.8 |
+| 11 | granforgita | tinkaton | 959 | — | 91.7 |
+| 12 | corasonn | corsola | 222 | `corsola_galarian` | 91.5 |
+| 13 | krarmor | corviknight | 823 | — | 91.5 |
+| 14 | suelord | clodsire | 980 | — | 91.4 |
+| 15 | trikephalo | hydreigon | 635 | `hydreigon_shadow` | 91.4 |
+| 16 | muntier | vigoroth | 288 | — | 91.3 |
+| 17 | knogga | marowak | 105 | — | 91.2 |
+| 18 | schlingking | guzzlord | 799 | — | 90.8 |
+| 19 | aggrostella | toxapex | 748 | — | 90.7 |
+| 20 | aranestro | araquanid | 752 | — | 90.6 |
+| 21 | azumarill | azumarill | 184 | — | 90.6 |
+| 22 | ibitak | fearow | 22 | — | 90.5 |
+| 23 | apoquallyp | jellicent | 593 | — | 90.5 |
+| 24 | gortrom | rillaboom | 812 | — | 90.5 |
+| 25 | flunschlik | stunfisk | 618 | — | 90.5 |
+| 26 | nachtara | umbreon | 197 | — | 90.4 |
+| 27 | impoleon | empoleon | 395 | — | 90.2 |
+| 28 | akkup | charjabug | 737 | — | 90.1 |
+| 29 | dummisel | dunsparce | 206 | — | 90.1 |
+| 30 | calamanero | malamar | 687 | `malamar_mega` | 90.1 |
+
+```
+302,809,778,36,845,38,195,334,671,428,959,222,823,980,635,288,105,799,748,752,184,22,593,812,618,197,395,737,206,687
 ```
 
 ### Catch Cup `catch-1500`
