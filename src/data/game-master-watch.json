@@ -1,11 +1,30 @@
 {
-  "fetchedAt": "2026-12-16T17:22:57.831Z",
+  "fetchedAt": "2026-12-18T12:57:21.347Z",
   "sources": {
     "pvp": "pvpoke-gamemaster",
     "pve": "alexelgt/game_masters",
-    "pveBatch": "2026-12-16T00:08:20.585Z"
+    "pveBatch": "2026-12-18T01:53:53.345Z"
   },
   "history": [
+    {
+      "at": "2026-12-18T12:57:21.347Z",
+      "stream": "pve",
+      "summary": "2 move(s) changed",
+      "changes": [
+        {
+          "move": "V0617_MOVE_ARMOR_CANNON",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "V0618_MOVE_BITTER_BLADE",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        }
+      ]
+    },
     {
       "at": "2026-12-16T17:22:57.831Z",
       "stream": "pve",
@@ -5994,6 +6013,18 @@
       "durationMs": 1000,
       "energyDelta": 18,
       "pokemonType": "POKEMON_TYPE_WATER"
+    },
+    "V0617_MOVE_ARMOR_CANNON": {
+      "power": 160,
+      "durationMs": 1500,
+      "energyDelta": -100,
+      "pokemonType": "POKEMON_TYPE_FIRE"
+    },
+    "V0618_MOVE_BITTER_BLADE": {
+      "power": 75,
+      "durationMs": 2000,
+      "energyDelta": -33,
+      "pokemonType": "POKEMON_TYPE_FIRE"
     },
     "VM_MOVE_TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL": {
       "power": 140,

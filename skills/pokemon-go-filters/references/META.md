@@ -1,6 +1,6 @@
 # Pokémon GO PvP Meta Reference — GENERATED, DO NOT HAND-EDIT
 
-- **Snapshot taken:** 2026-12-17T13:22:59.778Z
+- **Snapshot taken:** 2026-12-18T12:57:18.901Z
 - **Source:** pvpoke — https://github.com/pvpoke/pvpoke (MIT)
 - **Snapshot URL:** https://raw.githubusercontent.com/JesperDramsch/pogo-filter-workshop/main/src/data/pvp-rankings.json
 - **Depth:** top 30 per league, deduped by base dex
@@ -283,17 +283,17 @@ CP cap: none (uncapped)
 | 5 | zacian | zacian | 888 | `zacian_crowned_sword` | 93 |
 | 6 | dragoran | dragonite | 149 | `dragonite_mega` | 92.4 |
 | 7 | rayquaza | rayquaza | 384 | `rayquaza_mega` | 92.3 |
-| 8 | groudon | groudon | 383 | `groudon_primal` | 92 |
+| 8 | groudon | groudon | 383 | `groudon_primal` | 92.1 |
 | 9 | dialga | dialga | 483 | `dialga_origin` | 91.6 |
 | 10 | mewtu | mewtwo | 150 | `mewtwo_mega_y` | 90.7 |
 | 11 | kyurem | kyurem | 646 | `kyurem_white` | 90.1 |
 | 12 | despotar | tyranitar | 248 | `tyranitar_mega` | 89.6 |
 | 13 | metagross | metagross | 376 | `metagross_mega` | 89.5 |
-| 14 | lugia | lugia | 249 | — | 87.7 |
+| 14 | lugia | lugia | 249 | — | 87.8 |
 | 15 | lunala | lunala | 792 | — | 86.9 |
 | 16 | latias | latias | 380 | `latias_mega` | 86.8 |
 | 17 | latios | latios | 381 | `latios_mega` | 86 |
-| 18 | brigaron | chesnaught | 652 | `chesnaught_mega` | 85.4 |
+| 18 | brigaron | chesnaught | 652 | `chesnaught_mega` | 85.3 |
 | 19 | skaraborn | heracross | 214 | `heracross_mega` | 84.4 |
 | 20 | sumpex | swampert | 260 | `swampert_mega` | 84.1 |
 | 21 | brutalanda | salamence | 373 | `salamence_mega` | 83.8 |
@@ -302,13 +302,13 @@ CP cap: none (uncapped)
 | 24 | stolloss | aggron | 306 | `aggron_mega` | 81.4 |
 | 25 | pixi | clefable | 36 | `clefable_mega` | 81.1 |
 | 26 | lahmus | slowbro | 80 | `slowbro_mega` | 80.4 |
-| 27 | primarene | primarina | 730 | — | 80.3 |
-| 28 | glurak | charizard | 6 | `charizard_mega_y` | 80.2 |
+| 27 | glurak | charizard | 6 | `charizard_mega_y` | 80.3 |
+| 28 | primarene | primarina | 730 | — | 80.3 |
 | 29 | solgaleo | solgaleo | 791 | — | 80.2 |
 | 30 | scherox | scizor | 212 | `scizor_mega` | 79.2 |
 
 ```
-382,484,130,445,888,149,384,383,483,150,646,248,376,249,792,380,381,652,214,260,373,250,655,306,36,80,730,6,791,212
+382,484,130,445,888,149,384,383,483,150,646,248,376,249,792,380,381,652,214,260,373,250,655,306,36,80,6,730,791,212
 ```
 
 ### Mega Great League `mega-1500`

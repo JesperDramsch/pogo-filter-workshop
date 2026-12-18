@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T13:22:59.778Z",
+  "fetchedAt": "2026-12-18T12:57:18.901Z",
   "topN": 30,
   "source": "pvpoke",
   "leagues": {
@@ -1861,7 +1861,7 @@
           "dex": 383,
           "name": "Groudon",
           "speciesId": "groudon_primal",
-          "score": 92,
+          "score": 92.1,
           "forms": [
             "groudon_primal",
             "groudon",
@@ -1943,7 +1943,7 @@
           "dex": 249,
           "name": "Lugia",
           "speciesId": "lugia",
-          "score": 87.7,
+          "score": 87.8,
           "forms": [
             "lugia",
             "lugia_shadow"
@@ -1990,7 +1990,7 @@
           "dex": 652,
           "name": "Chesnaught",
           "speciesId": "chesnaught_mega",
-          "score": 85.4,
+          "score": 85.3,
           "forms": [
             "chesnaught_mega",
             "chesnaught_shadow",
@@ -2095,6 +2095,21 @@
           "eliteMoves": []
         },
         {
+          "dex": 6,
+          "name": "Charizard",
+          "speciesId": "charizard_mega_y",
+          "score": 80.3,
+          "forms": [
+            "charizard_mega_y",
+            "charizard_mega_x",
+            "charizard"
+          ],
+          "eliteMoves": [
+            "blast burn",
+            "dragon breath"
+          ]
+        },
+        {
           "dex": 730,
           "name": "Primarina",
           "speciesId": "primarina",
@@ -2104,21 +2119,6 @@
           ],
           "eliteMoves": [
             "hydro cannon"
-          ]
-        },
-        {
-          "dex": 6,
-          "name": "Charizard",
-          "speciesId": "charizard_mega_y",
-          "score": 80.2,
-          "forms": [
-            "charizard_mega_y",
-            "charizard_mega_x",
-            "charizard"
-          ],
-          "eliteMoves": [
-            "blast burn",
-            "dragon breath"
           ]
         },
         {

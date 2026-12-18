@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T13:23:03.535Z",
-  "fetchedAt": "2026-12-17T13:22:59.778Z",
+  "generatedAt": "2026-12-18T12:57:22.789Z",
+  "fetchedAt": "2026-12-18T12:57:18.901Z",
   "topN": 30,
   "source": "pvpoke",
   "sourceUrls": {
@@ -8,7 +8,7 @@
     "upstream": "https://github.com/pvpoke/pvpoke (MIT)"
   },
   "gameMasterWatch": {
-    "checkedAt": "2026-12-16T17:22:57.831Z",
+    "checkedAt": "2026-12-18T12:57:21.347Z",
     "lastChangeAt": "2026-12-01T23:54:17.957Z",
     "lastChangeSummary": "14 move(s) changed",
     "movesChanged": [
@@ -2400,7 +2400,7 @@
           "dex": 383,
           "name": "Groudon",
           "speciesId": "groudon_primal",
-          "score": 92,
+          "score": 92.1,
           "forms": [
             "groudon_primal",
             "groudon",
@@ -2498,7 +2498,7 @@
           "dex": 249,
           "name": "Lugia",
           "speciesId": "lugia",
-          "score": 87.7,
+          "score": 87.8,
           "forms": [
             "lugia",
             "lugia_shadow"
@@ -2559,7 +2559,7 @@
           "dex": 652,
           "name": "Chesnaught",
           "speciesId": "chesnaught_mega",
-          "score": 85.4,
+          "score": 85.3,
           "forms": [
             "chesnaught_mega",
             "chesnaught_shadow",
@@ -2694,6 +2694,22 @@
         },
         {
           "rank": 27,
+          "dex": 6,
+          "name": "Charizard",
+          "speciesId": "charizard_mega_y",
+          "score": 80.3,
+          "forms": [
+            "charizard_mega_y",
+            "charizard_mega_x",
+            "charizard"
+          ],
+          "names": {
+            "de": "glurak",
+            "en": "charizard"
+          }
+        },
+        {
+          "rank": 28,
           "dex": 730,
           "name": "Primarina",
           "speciesId": "primarina",
@@ -2704,22 +2720,6 @@
           "names": {
             "de": "primarene",
             "en": "primarina"
-          }
-        },
-        {
-          "rank": 28,
-          "dex": 6,
-          "name": "Charizard",
-          "speciesId": "charizard_mega_y",
-          "score": 80.2,
-          "forms": [
-            "charizard_mega_y",
-            "charizard_mega_x",
-            "charizard"
-          ],
-          "names": {
-            "de": "glurak",
-            "en": "charizard"
           }
         },
         {
