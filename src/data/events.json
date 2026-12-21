@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T12:33:28.731Z",
+  "fetchedAt": "2026-12-21T15:42:30.195Z",
   "feedHealth": {
     "status": "passing",
     "since": "2026-12-04T14:59:32.327Z"
@@ -208,168 +208,6 @@
           "types": [
             "rock",
             "flying"
-          ]
-        }
-      ],
-      "researchDex": [],
-      "research": [],
-      "unresolved": [],
-      "hasCostumes": false
-    },
-    {
-      "id": "community-day-december-community-day-2026-2026-12-12t14-00-00",
-      "title": "December Community Day 2026",
-      "category": "Community Day",
-      "start": "2026-12-12T14:00:00",
-      "end": "2026-12-13T17:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "spawnDex": [
-        37,
-        393,
-        443,
-        570,
-        624,
-        633,
-        810,
-        813,
-        816,
-        827,
-        915,
-        957,
-        996
-      ],
-      "spawns": [
-        "Deino",
-        "Frigibax",
-        "Gible",
-        "Grookey",
-        "Lechonk",
-        "Nickit",
-        "Pawniard",
-        "Piplup",
-        "Scorbunny",
-        "Sobble",
-        "Tinkatink",
-        "Vulpix",
-        "Zorua"
-      ],
-      "spawnForms": [
-        {
-          "name": "Alolan Vulpix",
-          "dex": 37,
-          "region": "alola",
-          "types": [
-            "ice"
-          ]
-        },
-        {
-          "name": "Vulpix",
-          "dex": 37,
-          "region": null,
-          "types": [
-            "fire"
-          ]
-        },
-        {
-          "name": "Piplup",
-          "dex": 393,
-          "region": null,
-          "types": [
-            "water"
-          ]
-        },
-        {
-          "name": "Gible",
-          "dex": 443,
-          "region": null,
-          "types": [
-            "dragon",
-            "ground"
-          ]
-        },
-        {
-          "name": "Zorua",
-          "dex": 570,
-          "region": null,
-          "types": [
-            "dark"
-          ]
-        },
-        {
-          "name": "Pawniard",
-          "dex": 624,
-          "region": null,
-          "types": [
-            "dark",
-            "steel"
-          ]
-        },
-        {
-          "name": "Deino",
-          "dex": 633,
-          "region": null,
-          "types": [
-            "dark",
-            "dragon"
-          ]
-        },
-        {
-          "name": "Grookey",
-          "dex": 810,
-          "region": null,
-          "types": [
-            "grass"
-          ]
-        },
-        {
-          "name": "Scorbunny",
-          "dex": 813,
-          "region": null,
-          "types": [
-            "fire"
-          ]
-        },
-        {
-          "name": "Sobble",
-          "dex": 816,
-          "region": null,
-          "types": [
-            "water"
-          ]
-        },
-        {
-          "name": "Nickit",
-          "dex": 827,
-          "region": null,
-          "types": [
-            "dark"
-          ]
-        },
-        {
-          "name": "Lechonk",
-          "dex": 915,
-          "region": null,
-          "types": [
-            "normal"
-          ]
-        },
-        {
-          "name": "Tinkatink",
-          "dex": 957,
-          "region": null,
-          "types": [
-            "fairy",
-            "steel"
-          ]
-        },
-        {
-          "name": "Frigibax",
-          "dex": 996,
-          "region": null,
-          "types": [
-            "dragon",
-            "ice"
           ]
         }
       ],
@@ -645,13 +483,6 @@
   ],
   "signals": [
     {
-      "id": "community_day|community-day-december-community-day-2026-2026-12-12t14-00-00",
-      "kind": "community_day",
-      "title": "December Community Day 2026",
-      "start": "2026-12-12T14:00:00",
-      "end": "2026-12-13T17:00:00"
-    },
-    {
       "id": "max|max-mondays-dynamax-eevee-during-max-monday-2026-12-14t06-00-00",
       "kind": "max",
       "title": "Dynamax Eevee during Max Monday",
@@ -685,6 +516,13 @@
       "title": "Treecko Community Day Classic",
       "start": "2027-01-02T14:00:00",
       "end": "2027-01-02T17:00:00"
+    },
+    {
+      "id": "max|max-mondays-dynamax-roggenrola-during-max-monday-2027-01-04t06-00-00",
+      "kind": "max",
+      "title": "Dynamax Roggenrola during Max Monday",
+      "start": "2027-01-04T06:00:00",
+      "end": "2027-01-04T21:00:00"
     }
   ],
   "bonuses": [
@@ -752,27 +590,6 @@
       "bonuses": [
         "Increased Stardust for catching Minior",
         "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
-      ]
-    },
-    {
-      "id": "community-day-december-community-day-2026-2026-12-12t14-00-00",
-      "title": "December Community Day 2026",
-      "category": "Community Day",
-      "start": "2026-12-12T14:00:00",
-      "end": "2026-12-13T17:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "1-hour Lures*",
-        "1/2 Hatch Distance when Eggs are placed into Incubators during the event period",
-        "2x Catch Candy",
-        "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
-        "2x Stardust for catching Pokémon",
-        "2x XP for catching Pokémon",
-        "3-hour Incense**",
-        "Increased Spawns",
-        "Trades made will require 50% less Stardust*",
-        "Up to two Special Trades can be made per day*"
       ]
     },
     {

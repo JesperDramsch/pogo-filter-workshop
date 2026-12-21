@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T13:22:57.956Z",
+  "fetchedAt": "2026-12-21T15:42:25.666Z",
   "raids": {
     "mega": [
       {
@@ -613,6 +613,34 @@
             "fighting",
             "ground",
             "fire"
+          ]
+        }
+      ]
+    },
+    {
+      "eventID": "max-mondays-2026-12-28",
+      "name": "Dynamax Magikarp during Max Monday",
+      "eventType": "max-mondays",
+      "start": "2026-12-28T06:00:00.000",
+      "end": "2026-12-28T21:00:00.000",
+      "bosses": [
+        {
+          "id": "MAGIKARP",
+          "form": "MAGIKARP_NORMAL",
+          "names": {
+            "en": "Magikarp"
+          },
+          "types": [
+            "water"
+          ],
+          "resistorTypes": [
+            "water",
+            "grass",
+            "dragon"
+          ],
+          "seMoveTypes": [
+            "grass",
+            "electric"
           ]
         }
       ]
