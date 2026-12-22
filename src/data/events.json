@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T15:42:30.195Z",
+  "fetchedAt": "2026-12-22T14:17:13.630Z",
   "feedHealth": {
     "status": "passing",
     "since": "2026-12-04T14:59:32.327Z"
@@ -28,161 +28,6 @@
         "Meowth",
         "Pikachu"
       ],
-      "unresolved": [],
-      "hasCostumes": false
-    },
-    {
-      "id": "event-pok-mon-champions-celebration-event-2026-2026-12-08t10-00-00",
-      "title": "Pokémon Champions Celebration Event 2026",
-      "category": "Event",
-      "start": "2026-12-08T10:00:00",
-      "end": "2026-12-14T20:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "spawnDex": [
-        4,
-        137,
-        258,
-        326,
-        330,
-        359,
-        371,
-        396,
-        443,
-        546,
-        767,
-        810,
-        973
-      ],
-      "spawns": [
-        "Absol",
-        "Bagon",
-        "Charmander",
-        "Cottonee",
-        "Flamigo",
-        "Flygon",
-        "Gible",
-        "Grookey",
-        "Grumpig",
-        "Mudkip",
-        "Porygon",
-        "Starly",
-        "Wimpod"
-      ],
-      "spawnForms": [
-        {
-          "name": "Charmander",
-          "dex": 4,
-          "region": null,
-          "types": [
-            "fire"
-          ]
-        },
-        {
-          "name": "Porygon",
-          "dex": 137,
-          "region": null,
-          "types": [
-            "normal"
-          ]
-        },
-        {
-          "name": "Mudkip",
-          "dex": 258,
-          "region": null,
-          "types": [
-            "water"
-          ]
-        },
-        {
-          "name": "Grumpig",
-          "dex": 326,
-          "region": null,
-          "types": [
-            "psychic"
-          ]
-        },
-        {
-          "name": "Flygon",
-          "dex": 330,
-          "region": null,
-          "types": [
-            "ground",
-            "dragon"
-          ]
-        },
-        {
-          "name": "Absol",
-          "dex": 359,
-          "region": null,
-          "types": [
-            "dark"
-          ]
-        },
-        {
-          "name": "Bagon",
-          "dex": 371,
-          "region": null,
-          "types": [
-            "dragon"
-          ]
-        },
-        {
-          "name": "Starly",
-          "dex": 396,
-          "region": null,
-          "types": [
-            "normal",
-            "flying"
-          ]
-        },
-        {
-          "name": "Gible",
-          "dex": 443,
-          "region": null,
-          "types": [
-            "dragon",
-            "ground"
-          ]
-        },
-        {
-          "name": "Cottonee",
-          "dex": 546,
-          "region": null,
-          "types": [
-            "grass",
-            "fairy"
-          ]
-        },
-        {
-          "name": "Wimpod",
-          "dex": 767,
-          "region": null,
-          "types": [
-            "bug",
-            "water"
-          ]
-        },
-        {
-          "name": "Grookey",
-          "dex": 810,
-          "region": null,
-          "types": [
-            "grass"
-          ]
-        },
-        {
-          "name": "Flamigo",
-          "dex": 973,
-          "region": null,
-          "types": [
-            "flying",
-            "fighting"
-          ]
-        }
-      ],
-      "researchDex": [],
-      "research": [],
       "unresolved": [],
       "hasCostumes": false
     },
@@ -228,12 +73,20 @@
         114,
         194,
         225,
+        361,
+        459,
+        554,
         582,
-        615
+        615,
+        712
       ],
       "spawns": [
+        "Bergmite",
         "Cryogonal",
+        "Darumaka",
         "Delibird",
+        "Snorunt",
+        "Snover",
         "Tangela",
         "Vanillite",
         "Wooper"
@@ -266,6 +119,31 @@
           ]
         },
         {
+          "name": "Snorunt",
+          "dex": 361,
+          "region": null,
+          "types": [
+            "ice"
+          ]
+        },
+        {
+          "name": "Snover",
+          "dex": 459,
+          "region": null,
+          "types": [
+            "grass",
+            "ice"
+          ]
+        },
+        {
+          "name": "Galarian Darumaka",
+          "dex": 554,
+          "region": "galar",
+          "types": [
+            "ice"
+          ]
+        },
+        {
           "name": "Vanillite",
           "dex": 582,
           "region": null,
@@ -276,6 +154,14 @@
         {
           "name": "Cryogonal",
           "dex": 615,
+          "region": null,
+          "types": [
+            "ice"
+          ]
+        },
+        {
+          "name": "Bergmite",
+          "dex": 712,
           "region": null,
           "types": [
             "ice"
@@ -343,6 +229,82 @@
       ],
       "researchDex": [],
       "research": [],
+      "unresolved": [],
+      "hasCostumes": false
+    },
+    {
+      "id": "event-winter-marathon-warming-up-2027-01-05t10-00-00",
+      "title": "Winter Marathon: Warming Up",
+      "category": "Event",
+      "start": "2027-01-05T10:00:00",
+      "end": "2027-01-11T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "spawnDex": [
+        56,
+        66,
+        296,
+        559
+      ],
+      "spawns": [
+        "Machop",
+        "Makuhita",
+        "Mankey",
+        "Scraggy"
+      ],
+      "spawnForms": [
+        {
+          "name": "Mankey",
+          "dex": 56,
+          "region": null,
+          "types": [
+            "fighting"
+          ]
+        },
+        {
+          "name": "Machop",
+          "dex": 66,
+          "region": null,
+          "types": [
+            "fighting"
+          ]
+        },
+        {
+          "name": "Makuhita",
+          "dex": 296,
+          "region": null,
+          "types": [
+            "fighting"
+          ]
+        },
+        {
+          "name": "Scraggy",
+          "dex": 559,
+          "region": null,
+          "types": [
+            "dark",
+            "fighting"
+          ]
+        }
+      ],
+      "researchDex": [
+        25,
+        56,
+        66,
+        559,
+        739,
+        852,
+        973
+      ],
+      "research": [
+        "Clobbopus",
+        "Crabrawler",
+        "Flamigo",
+        "Machop",
+        "Mankey",
+        "Pikachu",
+        "Scraggy"
+      ],
       "unresolved": [],
       "hasCostumes": false
     }
@@ -479,16 +441,31 @@
         "Wynaut"
       ],
       "unresolved": []
+    },
+    {
+      "id": "event-winter-marathon-warming-up-2027-01-05t10-00-00-eggs",
+      "title": "Winter Marathon: Warming Up",
+      "category": "Event",
+      "start": "2027-01-05T10:00:00",
+      "end": "2027-01-11T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "eggDex": [
+        83,
+        236,
+        447,
+        852
+      ],
+      "eggs": [
+        "Clobbopus",
+        "Farfetch'd",
+        "Riolu",
+        "Tyrogue"
+      ],
+      "unresolved": []
     }
   ],
   "signals": [
-    {
-      "id": "max|max-mondays-dynamax-eevee-during-max-monday-2026-12-14t06-00-00",
-      "kind": "max",
-      "title": "Dynamax Eevee during Max Monday",
-      "start": "2026-12-14T06:00:00",
-      "end": "2026-12-14T21:00:00"
-    },
     {
       "id": "takeover|choose-your-path-choose-your-path-daydream-destinations-december-15-2026-2026-12-15t10-00-00",
       "kind": "takeover",
@@ -561,22 +538,6 @@
         "Increased XP and Stardust from hatching Eggs",
         "Increased XP from going up a Friendship level",
         "Increased limits on opening Gifts, receiving Gifts from PokéStop and Gym Photo Discs, and storing Gifts"
-      ]
-    },
-    {
-      "id": "event-pok-mon-champions-celebration-event-2026-2026-12-08t10-00-00",
-      "title": "Pokémon Champions Celebration Event 2026",
-      "category": "Event",
-      "start": "2026-12-08T10:00:00",
-      "end": "2026-12-14T20:00:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "2× Candy for catching Pokémon*",
-        "3,000 additional XP from completing Raid Battles",
-        "7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME",
-        "GO Pass Deluxe: Receive up to two free Raid Passes per day from spinning Gym Photo Discs",
-        "Increased chance to encounter Kecleon at PokéStops"
       ]
     },
     {
@@ -681,6 +642,43 @@
         "3-hour Incense*",
         "3x Catch XP",
         "Increased Spawns"
+      ]
+    },
+    {
+      "id": "event-winter-marathon-warming-up-2027-01-05t10-00-00",
+      "title": "Winter Marathon: Warming Up",
+      "category": "Event",
+      "start": "2027-01-05T10:00:00",
+      "end": "2027-01-11T20:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "2× XP for spinning PokéStops with the free GO Pass",
+        "3× XP for spinning PokéStops with GO Pass Deluxe",
+        "Boosted Shiny odds for Machop and Scraggy",
+        "¼ Egg Hatch Distance for Eggs incubated during the event with GO Pass Deluxe",
+        "½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass"
+      ]
+    },
+    {
+      "id": "go-pass-go-pass-january-2027-01-05t10-00-00",
+      "title": "GO Pass: January",
+      "category": "GO Pass",
+      "start": "2027-01-05T10:00:00",
+      "end": "2027-02-02T10:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "2× Daily Adventure Incense duration",
+        "2× Friendship bonus damage in raids",
+        "Hold 10 more Gifts in your Item Bag",
+        "Hold up to 20 more Gifts in your Item Bag",
+        "Increased XP and Stardust from hatching Eggs",
+        "Increased XP from increasing Friendship levels",
+        "Open up to 40 Gifts per day",
+        "Open up to 50 Gifts per day",
+        "Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs",
+        "Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs"
       ]
     }
   ]

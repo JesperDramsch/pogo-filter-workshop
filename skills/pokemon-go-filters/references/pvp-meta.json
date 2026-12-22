@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:26:54.951Z",
+  "generatedAt": "2026-12-22T14:17:15.733Z",
   "fetchedAt": "2026-12-18T12:57:18.901Z",
   "topN": 30,
   "source": "pvpoke",
@@ -8,7 +8,7 @@
     "upstream": "https://github.com/pvpoke/pvpoke (MIT)"
   },
   "gameMasterWatch": {
-    "checkedAt": "2026-12-19T12:26:53.539Z",
+    "checkedAt": "2026-12-22T14:17:14.278Z",
     "lastChangeAt": "2026-12-01T23:54:17.957Z",
     "lastChangeSummary": "14 move(s) changed",
     "movesChanged": [

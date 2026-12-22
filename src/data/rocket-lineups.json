@@ -1,21 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T23:54:14.469Z",
+  "fetchedAt": "2026-12-22T14:17:09.546Z",
   "source": "scrapedduck",
-  "takeover": {
-    "id": "choose-your-path-daydream-destinations-december-15-2026@2026-12-15T10:00",
-    "title": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-    "start": "2026-12-15T10:00:00",
-    "end": "2026-12-21T20:00:00",
-    "attempts": [
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
-      "2026-12-19",
-      "2026-12-20",
-      "2026-12-21"
-    ],
-    "settled": false
-  },
   "bulk": {
     "metric": "baseDefense*baseStamina",
     "topFraction": 0.125,
@@ -739,9 +724,9 @@
             "fighting"
           ],
           "candidates": {
-            "total": 337,
+            "total": 338,
             "weakTo": {
-              "fighting": 128,
+              "fighting": 129,
               "flying": 74,
               "normal": 0
             }
@@ -1072,7 +1057,7 @@
             "grass"
           ],
           "candidates": {
-            "total": 100,
+            "total": 101,
             "weakTo": {
               "bug": 12,
               "dark": 10,
@@ -1231,7 +1216,7 @@
             "grass"
           ],
           "candidates": {
-            "total": 211,
+            "total": 212,
             "weakTo": {
               "flying": 97,
               "water": 9
@@ -1551,10 +1536,10 @@
             "poison"
           ],
           "candidates": {
-            "total": 236,
+            "total": 237,
             "weakTo": {
               "fairy": 24,
-              "fighting": 52,
+              "fighting": 53,
               "ghost": 27,
               "grass": 25,
               "rock": 180
@@ -1740,7 +1725,7 @@
             "steel"
           ],
           "candidates": {
-            "total": 100,
+            "total": 101,
             "weakTo": {
               "fairy": 6,
               "ghost": 13,
@@ -1919,9 +1904,9 @@
             "psychic"
           ],
           "candidates": {
-            "total": 274,
+            "total": 275,
             "weakTo": {
-              "fighting": 32,
+              "fighting": 33,
               "fire": 63,
               "ghost": 94
             }
@@ -2268,7 +2253,7 @@
             "water"
           ],
           "candidates": {
-            "total": 203,
+            "total": 204,
             "weakTo": {
               "dragon": 10,
               "flying": 15,
@@ -2450,7 +2435,7 @@
             "rock"
           ],
           "candidates": {
-            "total": 215,
+            "total": 216,
             "weakTo": {
               "bug": 24,
               "dragon": 8,
@@ -2634,10 +2619,10 @@
             "ghost"
           ],
           "candidates": {
-            "total": 122,
+            "total": 123,
             "weakTo": {
               "dark": 66,
-              "fighting": 29,
+              "fighting": 30,
               "psychic": 9
             }
           },
@@ -2815,7 +2800,7 @@
             "rock"
           ],
           "candidates": {
-            "total": 166,
+            "total": 167,
             "weakTo": {
               "bug": 9,
               "electric": 86,
@@ -3348,7 +3333,7 @@
             "ice"
           ],
           "candidates": {
-            "total": 166,
+            "total": 167,
             "weakTo": {
               "dragon": 48,
               "flying": 24,
@@ -3892,7 +3877,7 @@
             "steel"
           ],
           "candidates": {
-            "total": 89,
+            "total": 90,
             "weakTo": {
               "fairy": 12,
               "ice": 25,

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T15:42:25.666Z",
+  "fetchedAt": "2026-12-22T14:17:09.259Z",
   "raids": {
     "mega": [
       {
@@ -586,37 +586,6 @@
     }
   ],
   "eventMaxBattles": [
-    {
-      "eventID": "max-mondays-2026-12-21",
-      "name": "Dynamax Alolan Sandshrew during Max Monday",
-      "eventType": "max-mondays",
-      "start": "2026-12-21T06:00:00.000",
-      "end": "2026-12-21T21:00:00.000",
-      "bosses": [
-        {
-          "id": "SANDSHREW",
-          "form": "SANDSHREW_ALOLA",
-          "names": {
-            "en": "Sandshrew"
-          },
-          "types": [
-            "ice",
-            "steel"
-          ],
-          "resistorTypes": [
-            "steel",
-            "fire",
-            "water",
-            "electric"
-          ],
-          "seMoveTypes": [
-            "fighting",
-            "ground",
-            "fire"
-          ]
-        }
-      ]
-    },
     {
       "eventID": "max-mondays-2026-12-28",
       "name": "Dynamax Magikarp during Max Monday",
