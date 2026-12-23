@@ -1,6 +1,6 @@
 # Pokémon GO PvP Meta Reference — GENERATED, DO NOT HAND-EDIT
 
-- **Snapshot taken:** 2026-12-18T12:57:18.901Z
+- **Snapshot taken:** 2026-12-23T13:58:57.412Z
 - **Source:** pvpoke — https://github.com/pvpoke/pvpoke (MIT)
 - **Snapshot URL:** https://raw.githubusercontent.com/JesperDramsch/pogo-filter-workshop/main/src/data/pvp-rankings.json
 - **Depth:** top 30 per league, deduped by base dex
@@ -17,7 +17,7 @@
 
 ## Move rebalance watch
 
-Last observed Trainer-Battle stat change: **2026-12-01** — 14 move(s) changed (BLEAKWIND_STORM, BRUTAL_SWING, CHILLING_WATER_PLUS, CROSS_CHOP, DIG, HEAT_WAVE, MUD_BOMB, PSYSTRIKE, ROCK_SLIDE, ROCK_THROW, SANDSEAR_STORM, SYNCHRONOISE).
+Last observed Trainer-Battle stat change: **2026-12-23** — 5 move(s) changed (ARMOR_CANNON, BITTER_BLADE, DISCHARGE_PLUS, ICE_BEAM_PLUS, MULTI_ATTACK).
 
 Rankings lag a rebalance by days, so treat the tables below with caution if that date is recent.
 
@@ -194,8 +194,8 @@ CP cap: 2500 CP
 | 2 | pixi | clefable | 36 | — | 93.7 |
 | 3 | krarmor | corviknight | 823 | — | 93.6 |
 | 4 | sleimok | muk | 89 | `muk_alolan` | 93.1 |
-| 5 | zygarde | zygarde | 718 | `zygarde_complete` | 93.1 |
-| 6 | florges | florges | 671 | — | 93 |
+| 5 | florges | florges | 671 | — | 93 |
+| 6 | zygarde | zygarde | 718 | `zygarde_complete` | 93 |
 | 7 | mimigma | mimikyu | 778 | — | 92.2 |
 | 8 | impergator | feraligatr | 160 | — | 92.1 |
 | 9 | viridium | virizion | 640 | — | 91.9 |
@@ -206,23 +206,23 @@ CP cap: 2500 CP
 | 14 | giratina | giratina | 487 | `giratina_altered` | 91.5 |
 | 15 | skelokrok | skeledirge | 911 | — | 91.4 |
 | 16 | relaxo | snorlax | 143 | `snorlax_shadow` | 91.3 |
-| 17 | ampharos | ampharos | 181 | — | 91.1 |
-| 18 | gortrom | rillaboom | 812 | — | 91.1 |
+| 17 | gortrom | rillaboom | 812 | — | 91.1 |
+| 18 | ampharos | ampharos | 181 | — | 91 |
 | 19 | apoquallyp | jellicent | 593 | — | 90.9 |
 | 20 | vulnona | ninetales | 38 | `ninetales_alolan` | 90.9 |
 | 21 | urgl | cramorant | 845 | — | 90.7 |
 | 22 | quajutsu | greninja | 658 | `greninja_shadow` | 90.6 |
 | 23 | zwirrfinst | dusknoir | 477 | — | 90.4 |
 | 24 | lapras | lapras | 131 | — | 90.4 |
-| 25 | walraisa | walrein | 365 | `walrein_shadow` | 90.4 |
-| 26 | melmetal | melmetal | 809 | — | 90.3 |
+| 25 | melmetal | melmetal | 809 | — | 90.4 |
+| 26 | walraisa | walrein | 365 | `walrein_shadow` | 90.4 |
 | 27 | tornupto | typhlosion | 157 | — | 90.2 |
 | 28 | trikephalo | hydreigon | 635 | `hydreigon_shadow` | 90.1 |
-| 29 | heerashai | dondozo | 977 | — | 90 |
-| 30 | regidrago | regidrago | 895 | — | 90 |
+| 29 | cresselia | cresselia | 488 | — | 90 |
+| 30 | heerashai | dondozo | 977 | — | 90 |
 
 ```
-959,36,823,89,718,671,778,160,640,395,537,799,146,487,911,143,181,812,593,38,845,658,477,131,365,809,157,635,977,895
+959,36,823,89,671,718,778,160,640,395,537,799,146,487,911,143,812,181,593,38,845,658,477,131,809,365,157,635,488,977
 ```
 
 ### Holiday Cup `holiday-1500`
@@ -281,34 +281,34 @@ CP cap: none (uncapped)
 | 3 | garados | gyarados | 130 | `gyarados_mega` | 93.9 |
 | 4 | knakrack | garchomp | 445 | `garchomp_mega` | 93.2 |
 | 5 | zacian | zacian | 888 | `zacian_crowned_sword` | 93 |
-| 6 | dragoran | dragonite | 149 | `dragonite_mega` | 92.4 |
-| 7 | rayquaza | rayquaza | 384 | `rayquaza_mega` | 92.3 |
+| 6 | dragoran | dragonite | 149 | `dragonite_mega` | 92.5 |
+| 7 | rayquaza | rayquaza | 384 | `rayquaza_mega` | 92.4 |
 | 8 | groudon | groudon | 383 | `groudon_primal` | 92.1 |
 | 9 | dialga | dialga | 483 | `dialga_origin` | 91.6 |
-| 10 | mewtu | mewtwo | 150 | `mewtwo_mega_y` | 90.7 |
+| 10 | mewtu | mewtwo | 150 | `mewtwo_mega_y` | 90.8 |
 | 11 | kyurem | kyurem | 646 | `kyurem_white` | 90.1 |
-| 12 | despotar | tyranitar | 248 | `tyranitar_mega` | 89.6 |
-| 13 | metagross | metagross | 376 | `metagross_mega` | 89.5 |
-| 14 | lugia | lugia | 249 | — | 87.8 |
-| 15 | lunala | lunala | 792 | — | 86.9 |
+| 12 | metagross | metagross | 376 | `metagross_mega` | 89.7 |
+| 13 | despotar | tyranitar | 248 | `tyranitar_mega` | 89.6 |
+| 14 | lugia | lugia | 249 | — | 87.7 |
+| 15 | lunala | lunala | 792 | — | 87 |
 | 16 | latias | latias | 380 | `latias_mega` | 86.8 |
-| 17 | latios | latios | 381 | `latios_mega` | 86 |
+| 17 | latios | latios | 381 | `latios_mega` | 85.9 |
 | 18 | brigaron | chesnaught | 652 | `chesnaught_mega` | 85.3 |
 | 19 | skaraborn | heracross | 214 | `heracross_mega` | 84.4 |
-| 20 | sumpex | swampert | 260 | `swampert_mega` | 84.1 |
+| 20 | sumpex | swampert | 260 | `swampert_mega` | 84.2 |
 | 21 | brutalanda | salamence | 373 | `salamence_mega` | 83.8 |
 | 22 | ho-oh | ho-oh | 250 | — | 83.3 |
 | 23 | fennexis | delphox | 655 | `delphox_mega` | 82 |
-| 24 | stolloss | aggron | 306 | `aggron_mega` | 81.4 |
+| 24 | stolloss | aggron | 306 | `aggron_mega` | 81.5 |
 | 25 | pixi | clefable | 36 | `clefable_mega` | 81.1 |
-| 26 | lahmus | slowbro | 80 | `slowbro_mega` | 80.4 |
+| 26 | lahmus | slowbro | 80 | `slowbro_mega` | 80.5 |
 | 27 | glurak | charizard | 6 | `charizard_mega_y` | 80.3 |
 | 28 | primarene | primarina | 730 | — | 80.3 |
 | 29 | solgaleo | solgaleo | 791 | — | 80.2 |
 | 30 | scherox | scizor | 212 | `scizor_mega` | 79.2 |
 
 ```
-382,484,130,445,888,149,384,383,483,150,646,248,376,249,792,380,381,652,214,260,373,250,655,306,36,80,6,730,791,212
+382,484,130,445,888,149,384,383,483,150,646,376,248,249,792,380,381,652,214,260,373,250,655,306,36,80,6,730,791,212
 ```
 
 ### Mega Great League `mega-1500`
@@ -343,7 +343,7 @@ CP cap: 1500 CP
 | 22 | ibitak | fearow | 22 | — | 90.5 |
 | 23 | apoquallyp | jellicent | 593 | — | 90.5 |
 | 24 | gortrom | rillaboom | 812 | — | 90.5 |
-| 25 | flunschlik | stunfisk | 618 | — | 90.5 |
+| 25 | flunschlik | stunfisk | 618 | — | 90.4 |
 | 26 | nachtara | umbreon | 197 | — | 90.4 |
 | 27 | impoleon | empoleon | 395 | — | 90.2 |
 | 28 | akkup | charjabug | 737 | — | 90.1 |

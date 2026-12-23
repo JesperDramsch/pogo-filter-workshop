@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T14:17:15.733Z",
-  "fetchedAt": "2026-12-18T12:57:18.901Z",
+  "generatedAt": "2026-12-23T13:59:01.961Z",
+  "fetchedAt": "2026-12-23T13:58:57.412Z",
   "topN": 30,
   "source": "pvpoke",
   "sourceUrls": {
@@ -8,24 +8,15 @@
     "upstream": "https://github.com/pvpoke/pvpoke (MIT)"
   },
   "gameMasterWatch": {
-    "checkedAt": "2026-12-22T14:17:14.278Z",
-    "lastChangeAt": "2026-12-01T23:54:17.957Z",
-    "lastChangeSummary": "14 move(s) changed",
+    "checkedAt": "2026-12-23T13:58:59.887Z",
+    "lastChangeAt": "2026-12-23T13:58:59.887Z",
+    "lastChangeSummary": "5 move(s) changed",
     "movesChanged": [
-      "BLEAKWIND_STORM",
-      "BRUTAL_SWING",
-      "CHILLING_WATER_PLUS",
-      "CROSS_CHOP",
-      "DIG",
-      "HEAT_WAVE",
-      "MUD_BOMB",
-      "PSYSTRIKE",
-      "ROCK_SLIDE",
-      "ROCK_THROW",
-      "SANDSEAR_STORM",
-      "SYNCHRONOISE",
-      "TRIPLE_AXEL",
-      "WILDBOLT_STORM"
+      "ARMOR_CANNON",
+      "BITTER_BLADE",
+      "DISCHARGE_PLUS",
+      "ICE_BEAM_PLUS",
+      "MULTI_ATTACK"
     ]
   },
   "leagues": {
@@ -1451,20 +1442,6 @@
         },
         {
           "rank": 5,
-          "dex": 718,
-          "name": "Zygarde",
-          "speciesId": "zygarde_complete",
-          "score": 93.1,
-          "forms": [
-            "zygarde_complete"
-          ],
-          "names": {
-            "de": "zygarde",
-            "en": "zygarde"
-          }
-        },
-        {
-          "rank": 6,
           "dex": 671,
           "name": "Florges",
           "speciesId": "florges",
@@ -1475,6 +1452,20 @@
           "names": {
             "de": "florges",
             "en": "florges"
+          }
+        },
+        {
+          "rank": 6,
+          "dex": 718,
+          "name": "Zygarde",
+          "speciesId": "zygarde_complete",
+          "score": 93,
+          "forms": [
+            "zygarde_complete"
+          ],
+          "names": {
+            "de": "zygarde",
+            "en": "zygarde"
           }
         },
         {
@@ -1624,21 +1615,6 @@
         },
         {
           "rank": 17,
-          "dex": 181,
-          "name": "Ampharos",
-          "speciesId": "ampharos",
-          "score": 91.1,
-          "forms": [
-            "ampharos",
-            "ampharos_shadow"
-          ],
-          "names": {
-            "de": "ampharos",
-            "en": "ampharos"
-          }
-        },
-        {
-          "rank": 18,
           "dex": 812,
           "name": "Rillaboom",
           "speciesId": "rillaboom",
@@ -1649,6 +1625,21 @@
           "names": {
             "de": "gortrom",
             "en": "rillaboom"
+          }
+        },
+        {
+          "rank": 18,
+          "dex": 181,
+          "name": "Ampharos",
+          "speciesId": "ampharos",
+          "score": 91,
+          "forms": [
+            "ampharos",
+            "ampharos_shadow"
+          ],
+          "names": {
+            "de": "ampharos",
+            "en": "ampharos"
           }
         },
         {
@@ -1744,6 +1735,20 @@
         },
         {
           "rank": 25,
+          "dex": 809,
+          "name": "Melmetal",
+          "speciesId": "melmetal",
+          "score": 90.4,
+          "forms": [
+            "melmetal"
+          ],
+          "names": {
+            "de": "melmetal",
+            "en": "melmetal"
+          }
+        },
+        {
+          "rank": 26,
           "dex": 365,
           "name": "Walrein",
           "speciesId": "walrein_shadow",
@@ -1755,20 +1760,6 @@
           "names": {
             "de": "walraisa",
             "en": "walrein"
-          }
-        },
-        {
-          "rank": 26,
-          "dex": 809,
-          "name": "Melmetal",
-          "speciesId": "melmetal",
-          "score": 90.3,
-          "forms": [
-            "melmetal"
-          ],
-          "names": {
-            "de": "melmetal",
-            "en": "melmetal"
           }
         },
         {
@@ -1803,6 +1794,21 @@
         },
         {
           "rank": 29,
+          "dex": 488,
+          "name": "Cresselia",
+          "speciesId": "cresselia",
+          "score": 90,
+          "forms": [
+            "cresselia",
+            "cresselia_shadow"
+          ],
+          "names": {
+            "de": "cresselia",
+            "en": "cresselia"
+          }
+        },
+        {
+          "rank": 30,
           "dex": 977,
           "name": "Dondozo",
           "speciesId": "dondozo",
@@ -1813,20 +1819,6 @@
           "names": {
             "de": "heerashai",
             "en": "dondozo"
-          }
-        },
-        {
-          "rank": 30,
-          "dex": 895,
-          "name": "Regidrago",
-          "speciesId": "regidrago",
-          "score": 90,
-          "forms": [
-            "regidrago"
-          ],
-          "names": {
-            "de": "regidrago",
-            "en": "regidrago"
           }
         }
       ]
@@ -2369,7 +2361,7 @@
           "dex": 149,
           "name": "Dragonite",
           "speciesId": "dragonite_mega",
-          "score": 92.4,
+          "score": 92.5,
           "forms": [
             "dragonite_mega",
             "dragonite_shadow",
@@ -2385,7 +2377,7 @@
           "dex": 384,
           "name": "Rayquaza",
           "speciesId": "rayquaza_mega",
-          "score": 92.3,
+          "score": 92.4,
           "forms": [
             "rayquaza_mega",
             "rayquaza"
@@ -2432,7 +2424,7 @@
           "dex": 150,
           "name": "Mewtwo",
           "speciesId": "mewtwo_mega_y",
-          "score": 90.7,
+          "score": 90.8,
           "forms": [
             "mewtwo_mega_y",
             "mewtwo_mega_x",
@@ -2463,6 +2455,22 @@
         },
         {
           "rank": 12,
+          "dex": 376,
+          "name": "Metagross",
+          "speciesId": "metagross_mega",
+          "score": 89.7,
+          "forms": [
+            "metagross_mega",
+            "metagross",
+            "metagross_shadow"
+          ],
+          "names": {
+            "de": "metagross",
+            "en": "metagross"
+          }
+        },
+        {
+          "rank": 13,
           "dex": 248,
           "name": "Tyranitar",
           "speciesId": "tyranitar_mega",
@@ -2478,27 +2486,11 @@
           }
         },
         {
-          "rank": 13,
-          "dex": 376,
-          "name": "Metagross",
-          "speciesId": "metagross_mega",
-          "score": 89.5,
-          "forms": [
-            "metagross_mega",
-            "metagross",
-            "metagross_shadow"
-          ],
-          "names": {
-            "de": "metagross",
-            "en": "metagross"
-          }
-        },
-        {
           "rank": 14,
           "dex": 249,
           "name": "Lugia",
           "speciesId": "lugia",
-          "score": 87.8,
+          "score": 87.7,
           "forms": [
             "lugia",
             "lugia_shadow"
@@ -2513,7 +2505,7 @@
           "dex": 792,
           "name": "Lunala",
           "speciesId": "lunala",
-          "score": 86.9,
+          "score": 87,
           "forms": [
             "lunala"
           ],
@@ -2543,7 +2535,7 @@
           "dex": 381,
           "name": "Latios",
           "speciesId": "latios_mega",
-          "score": 86,
+          "score": 85.9,
           "forms": [
             "latios_mega",
             "latios_shadow",
@@ -2590,7 +2582,7 @@
           "dex": 260,
           "name": "Swampert",
           "speciesId": "swampert_mega",
-          "score": 84.1,
+          "score": 84.2,
           "forms": [
             "swampert_mega",
             "swampert_shadow",
@@ -2653,7 +2645,7 @@
           "dex": 306,
           "name": "Aggron",
           "speciesId": "aggron_mega",
-          "score": 81.4,
+          "score": 81.5,
           "forms": [
             "aggron_mega",
             "aggron_shadow",
@@ -2683,7 +2675,7 @@
           "dex": 80,
           "name": "Slowbro",
           "speciesId": "slowbro_mega",
-          "score": 80.4,
+          "score": 80.5,
           "forms": [
             "slowbro_mega"
           ],
@@ -3120,7 +3112,7 @@
           "dex": 618,
           "name": "Stunfisk",
           "speciesId": "stunfisk",
-          "score": 90.5,
+          "score": 90.4,
           "forms": [
             "stunfisk",
             "stunfisk_galarian"

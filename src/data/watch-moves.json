@@ -1,7 +1,39 @@
 {
-  "fetchedAt": "2026-12-22T14:17:14.278Z",
+  "fetchedAt": "2026-12-23T13:58:59.887Z",
   "signatureLearners": 5,
   "moves": [
+    {
+      "move": "ARMOR_CANNON",
+      "change": "added",
+      "at": "2026-12-23T13:58:59.887Z",
+      "learners": []
+    },
+    {
+      "move": "BITTER_BLADE",
+      "change": "added",
+      "at": "2026-12-23T13:58:59.887Z",
+      "learners": []
+    },
+    {
+      "move": "DISCHARGE_PLUS",
+      "change": "added",
+      "at": "2026-12-23T13:58:59.887Z",
+      "learners": []
+    },
+    {
+      "move": "ICE_BEAM_PLUS",
+      "change": "added",
+      "at": "2026-12-23T13:58:59.887Z",
+      "learners": []
+    },
+    {
+      "move": "MULTI_ATTACK",
+      "change": "added",
+      "at": "2026-12-23T13:58:59.887Z",
+      "learners": [
+        773
+      ]
+    },
     {
       "move": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE",
       "change": "added",

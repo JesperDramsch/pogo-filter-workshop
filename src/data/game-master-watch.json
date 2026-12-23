@@ -1,11 +1,48 @@
 {
-  "fetchedAt": "2026-12-22T14:17:14.278Z",
+  "fetchedAt": "2026-12-23T13:58:59.887Z",
   "sources": {
     "pvp": "pvpoke-gamemaster",
     "pve": "alexelgt/game_masters",
     "pveBatch": "2026-12-22T06:17:08.875Z"
   },
   "history": [
+    {
+      "at": "2026-12-23T13:58:59.887Z",
+      "stream": "pvp",
+      "summary": "5 move(s) changed",
+      "changes": [
+        {
+          "move": "ARMOR_CANNON",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "BITTER_BLADE",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "DISCHARGE_PLUS",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "ICE_BEAM_PLUS",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        },
+        {
+          "move": "MULTI_ATTACK",
+          "field": "*",
+          "from": null,
+          "to": "added"
+        }
+      ]
+    },
     {
       "at": "2026-12-22T14:17:14.278Z",
       "stream": "pve",
@@ -934,6 +971,19 @@
       "cooldown": 500,
       "turns": 1
     },
+    "ARMOR_CANNON": {
+      "power": 90,
+      "energy": 40,
+      "energyGain": 0,
+      "cooldown": 500,
+      "turns": 1,
+      "buffs": [
+        0,
+        -2
+      ],
+      "buffTarget": "self",
+      "buffApplyChance": "1"
+    },
     "ASTONISH": {
       "power": 12,
       "energy": 0,
@@ -1021,6 +1071,19 @@
       "energyGain": 4,
       "cooldown": 500,
       "turns": 1
+    },
+    "BITTER_BLADE": {
+      "power": 60,
+      "energy": 40,
+      "energyGain": 0,
+      "cooldown": 500,
+      "turns": 1,
+      "buffs": [
+        0,
+        1
+      ],
+      "buffTarget": "self",
+      "buffApplyChance": "1"
     },
     "BLAST_BURN": {
       "power": 110,
@@ -1408,6 +1471,13 @@
     "DISCHARGE": {
       "power": 55,
       "energy": 40,
+      "energyGain": 0,
+      "cooldown": 500,
+      "turns": 1
+    },
+    "DISCHARGE_PLUS": {
+      "power": 50,
+      "energy": 35,
       "energyGain": 0,
       "cooldown": 500,
       "turns": 1
@@ -2199,6 +2269,13 @@
       "cooldown": 500,
       "turns": 1
     },
+    "ICE_BEAM_PLUS": {
+      "power": 80,
+      "energy": 50,
+      "energyGain": 0,
+      "cooldown": 500,
+      "turns": 1
+    },
     "ICE_BURN": {
       "power": 120,
       "energy": 60,
@@ -2603,6 +2680,13 @@
       "energyGain": 10,
       "cooldown": 1500,
       "turns": 3
+    },
+    "MULTI_ATTACK": {
+      "power": 75,
+      "energy": 40,
+      "energyGain": 0,
+      "cooldown": 500,
+      "turns": 1
     },
     "MYSTICAL_FIRE": {
       "power": 60,

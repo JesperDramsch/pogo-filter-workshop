@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T14:17:09.259Z",
+  "fetchedAt": "2026-12-23T13:58:55.254Z",
   "raids": {
     "mega": [
       {
@@ -63,191 +63,128 @@
     ],
     "lvl3": [
       {
-        "id": "GOLEM",
-        "form": "GOLEM_ALOLA",
+        "id": "SUDOWOODO",
+        "form": "SUDOWOODO_WINTER_2025",
         "names": {
-          "en": "Alolan Golem",
-          "de": "Alola-Geowaz",
-          "fr": "Grolem d'Alola",
-          "it": "Golem di Alola",
-          "ja": "アローラ ゴローニャ",
-          "ko": "알로라 딱구리",
-          "es": "Golem de Alola"
+          "en": "Sudowoodo",
+          "de": "Mogelbaum",
+          "fr": "Simularbre",
+          "it": "Sudowoodo",
+          "ja": "ウソッキー",
+          "ko": "꼬지모",
+          "es": "Sudowoodo"
         },
         "types": [
-          "rock",
-          "electric"
+          "rock"
         ],
         "resistorTypes": [
           "fighting",
           "ground",
-          "steel",
-          "grass",
-          "electric",
-          "dragon"
+          "steel"
         ],
         "seMoveTypes": [
-          "ground",
           "fighting",
           "grass",
+          "ground",
+          "steel",
           "water"
         ]
       },
       {
-        "id": "MAGNETON",
-        "form": "MAGNETON",
+        "id": "TANGROWTH",
+        "form": "TANGROWTH_WINTER_2026_01",
         "names": {
-          "en": "Magneton",
-          "de": "Magneton",
-          "fr": "Magnéton",
-          "it": "Magneton",
-          "ja": "レアコイル",
-          "ko": "레어코일",
-          "es": "Magneton"
+          "en": "Tangrowth",
+          "de": "Tangoloss",
+          "fr": "Bouldeneu",
+          "it": "Tangrowth",
+          "ja": "モジャンボ",
+          "ko": "덩쿠림보",
+          "es": "Tangrowth"
         },
         "types": [
-          "electric",
-          "steel"
+          "grass"
         ],
         "resistorTypes": [
-          "ground",
+          "flying",
+          "poison",
+          "bug",
           "steel",
           "fire",
           "grass",
-          "electric",
           "dragon"
         ],
         "seMoveTypes": [
-          "ground",
-          "fighting",
-          "fire"
+          "bug",
+          "fire",
+          "flying",
+          "ice",
+          "poison"
         ]
       },
       {
-        "id": "MAROWAK",
-        "form": "MAROWAK_ALOLA",
+        "id": "CHARJABUG",
+        "form": "CHARJABUG_WINTER_2025",
         "names": {
-          "en": "Alolan Marowak",
-          "de": "Alola-Knogga",
-          "fr": "Ossatueur d'Alola",
-          "it": "Marowak di Alola",
-          "ja": "アローラ ガラガラ",
-          "ko": "알로라 텅구리",
-          "es": "Marowak de Alola"
+          "en": "Charjabug",
+          "de": "Akkup",
+          "fr": "Chrysapile",
+          "it": "Charjabug",
+          "ja": "デンヂムシ",
+          "ko": "전지충이",
+          "es": "Charjabug"
         },
         "types": [
-          "fire",
-          "ghost"
+          "bug",
+          "electric"
         ],
         "resistorTypes": [
-          "normal",
-          "rock",
+          "fighting",
+          "poison",
+          "ground",
+          "ghost",
+          "steel",
           "fire",
-          "water",
+          "electric",
           "dragon",
-          "dark"
+          "fairy"
         ],
         "seMoveTypes": [
-          "dark",
-          "ghost",
+          "fire",
+          "rock"
+        ]
+      },
+      {
+        "id": "CLODSIRE",
+        "form": "CLODSIRE_WINTER_2026_01",
+        "names": {
+          "en": "Clodsire",
+          "de": "Suelord",
+          "fr": "Terraiste",
+          "it": "Clodsire",
+          "ja": "ドオー",
+          "ko": "토오",
+          "es": "Clodsire"
+        },
+        "types": [
+          "poison",
+          "ground"
+        ],
+        "resistorTypes": [
+          "flying",
           "ground",
-          "rock",
+          "bug",
+          "ghost"
+        ],
+        "seMoveTypes": [
+          "ground",
+          "ice",
+          "psychic",
           "water"
         ]
       }
     ],
     "lvl1": [
-      {
-        "id": "GROWLITHE",
-        "form": "GROWLITHE_HISUIAN",
-        "names": {
-          "en": "Hisuian Growlithe",
-          "de": "Hisuian-Fukano",
-          "fr": "Caninos de Hisuian",
-          "it": "Growlithe di Hisuian",
-          "ja": "ガーディ",
-          "ko": "가디",
-          "es": "Growlithe de Galar"
-        },
-        "types": [
-          "fire",
-          "rock"
-        ],
-        "resistorTypes": [
-          "fighting",
-          "ground",
-          "rock",
-          "water",
-          "dragon"
-        ],
-        "seMoveTypes": [
-          "ground",
-          "water",
-          "fighting",
-          "rock"
-        ]
-      },
-      {
-        "id": "BRONZOR",
-        "form": "BRONZOR",
-        "names": {
-          "en": "Bronzor",
-          "de": "Bronzel",
-          "fr": "Archéomire",
-          "it": "Bronzor",
-          "ja": "ドーミラー",
-          "ko": "동미러",
-          "es": "Bronzor"
-        },
-        "types": [
-          "steel",
-          "psychic"
-        ],
-        "resistorTypes": [
-          "steel",
-          "fire",
-          "water",
-          "electric",
-          "psychic",
-          "dark"
-        ],
-        "seMoveTypes": [
-          "dark",
-          "fire",
-          "ghost",
-          "ground"
-        ]
-      },
-      {
-        "id": "HELIOPTILE",
-        "form": "HELIOPTILE",
-        "names": {
-          "en": "Helioptile",
-          "de": "Eguana",
-          "fr": "Galvaran",
-          "it": "Helioptile",
-          "ja": "エリキテル",
-          "ko": "목도리키텔",
-          "es": "Helioptile"
-        },
-        "types": [
-          "electric",
-          "normal"
-        ],
-        "resistorTypes": [
-          "ground",
-          "rock",
-          "ghost",
-          "steel",
-          "grass",
-          "electric",
-          "dragon"
-        ],
-        "seMoveTypes": [
-          "fighting",
-          "ground"
-        ]
-      },
       {
         "id": "DEDENNE",
         "form": "DEDENNE",
@@ -275,6 +212,58 @@
         "seMoveTypes": [
           "ground",
           "poison"
+        ]
+      },
+      {
+        "id": "WOOLOO",
+        "form": "WOOLOO",
+        "names": {
+          "en": "Wooloo",
+          "de": "Wolly",
+          "fr": "Moumouton",
+          "it": "Wooloo",
+          "ja": "ウールー",
+          "ko": "우르",
+          "es": "Wooloo"
+        },
+        "types": [
+          "normal"
+        ],
+        "resistorTypes": [
+          "rock",
+          "ghost",
+          "steel"
+        ],
+        "seMoveTypes": [
+          "fighting"
+        ]
+      },
+      {
+        "id": "ROLYCOLY",
+        "form": "ROLYCOLY",
+        "names": {
+          "en": "Rolycoly",
+          "de": "Klonkett",
+          "fr": "Charbi",
+          "it": "Rolycoly",
+          "ja": "タンドン",
+          "ko": "탄동",
+          "es": "Rolycoly"
+        },
+        "types": [
+          "rock"
+        ],
+        "resistorTypes": [
+          "fighting",
+          "ground",
+          "steel"
+        ],
+        "seMoveTypes": [
+          "fighting",
+          "grass",
+          "ground",
+          "steel",
+          "water"
         ]
       }
     ],
@@ -580,6 +569,111 @@
             "electric",
             "ice",
             "dark"
+          ]
+        }
+      ]
+    },
+    {
+      "eventID": "mega-falinks-in-mega-raids-december-2026",
+      "name": "Mega Falinks in Mega Raids",
+      "eventType": "raid-battles",
+      "start": "2026-12-30T06:00:00.000",
+      "end": "2027-01-05T22:00:00.000",
+      "isShadow": false,
+      "isMega": true,
+      "bosses": [
+        {
+          "id": "FALINKS",
+          "form": null,
+          "names": {
+            "en": "Mega Falinks"
+          },
+          "types": [
+            "fighting"
+          ],
+          "resistorTypes": [
+            "flying",
+            "poison",
+            "bug",
+            "ghost",
+            "psychic",
+            "fairy"
+          ],
+          "seMoveTypes": [
+            "flying",
+            "psychic",
+            "fairy"
+          ]
+        }
+      ]
+    },
+    {
+      "eventID": "tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026",
+      "name": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
+      "eventType": "raid-battles",
+      "start": "2026-12-30T06:00:00.000",
+      "end": "2027-01-05T22:00:00.000",
+      "isShadow": false,
+      "isMega": false,
+      "bosses": [
+        {
+          "id": "TORNADUS",
+          "form": "TORNADUS_THERIAN",
+          "names": {
+            "en": "Tornadus"
+          },
+          "types": [
+            "flying"
+          ],
+          "resistorTypes": [
+            "rock",
+            "steel",
+            "electric"
+          ],
+          "seMoveTypes": [
+            "rock",
+            "electric",
+            "ice"
+          ]
+        },
+        {
+          "id": "THUNDURUS",
+          "form": "THUNDURUS_THERIAN",
+          "names": {
+            "en": "Thundurus"
+          },
+          "types": [
+            "electric",
+            "flying"
+          ],
+          "resistorTypes": [
+            "ground",
+            "rock",
+            "steel",
+            "electric",
+            "dragon"
+          ],
+          "seMoveTypes": [
+            "rock",
+            "ice"
+          ]
+        },
+        {
+          "id": "LANDORUS",
+          "form": "LANDORUS_THERIAN",
+          "names": {
+            "en": "Landorus"
+          },
+          "types": [
+            "ground",
+            "flying"
+          ],
+          "resistorTypes": [
+            "flying"
+          ],
+          "seMoveTypes": [
+            "water",
+            "ice"
           ]
         }
       ]

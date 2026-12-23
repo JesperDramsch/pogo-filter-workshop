@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T14:17:12.932Z",
+  "fetchedAt": "2026-12-23T13:58:58.248Z",
   "sources": {
     "classes": "game master",
     "released": "pvpoke/pvpoke",
@@ -945,6 +945,19 @@
       ]
     },
     {
+      "key": "478_1",
+      "dex": 478,
+      "kind": "mega",
+      "types": [
+        "ice",
+        "ghost"
+      ],
+      "boostTypes": [
+        "ice",
+        "ghost"
+      ]
+    },
+    {
       "key": "531_1",
       "dex": 531,
       "kind": "mega",
@@ -1047,9 +1060,7 @@
       ]
     }
   ],
-  "upcomingMegaDex": [
-    478
-  ],
+  "upcomingMegaDex": [],
   "showcase": {
     "coefficients": {
       "height": 800,
