@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T14:17:13.630Z",
+  "fetchedAt": "2026-12-24T14:01:53.203Z",
   "feedHealth": {
     "status": "passing",
     "since": "2026-12-04T14:59:32.327Z"
@@ -28,36 +28,6 @@
         "Meowth",
         "Pikachu"
       ],
-      "unresolved": [],
-      "hasCostumes": false
-    },
-    {
-      "id": "event-minior-showers-geminids-2026-2026-12-11t17-00-00",
-      "title": "Minior Showers: Geminids 2026",
-      "category": "Event",
-      "start": "2026-12-11T17:00:00",
-      "end": "2026-12-16T23:59:00",
-      "isLocalTime": true,
-      "venue": null,
-      "spawnDex": [
-        774
-      ],
-      "spawns": [
-        "Minior"
-      ],
-      "spawnForms": [
-        {
-          "name": "Minior (Meteor Form)",
-          "dex": 774,
-          "region": null,
-          "types": [
-            "rock",
-            "flying"
-          ]
-        }
-      ],
-      "researchDex": [],
-      "research": [],
       "unresolved": [],
       "hasCostumes": false
     },
@@ -538,19 +508,6 @@
         "Increased XP and Stardust from hatching Eggs",
         "Increased XP from going up a Friendship level",
         "Increased limits on opening Gifts, receiving Gifts from PokéStop and Gym Photo Discs, and storing Gifts"
-      ]
-    },
-    {
-      "id": "event-minior-showers-geminids-2026-2026-12-11t17-00-00",
-      "title": "Minior Showers: Geminids 2026",
-      "category": "Event",
-      "start": "2026-12-11T17:00:00",
-      "end": "2026-12-16T23:59:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "Increased Stardust for catching Minior",
-        "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
       ]
     },
     {

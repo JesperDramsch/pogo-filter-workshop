@@ -1,63 +1,66 @@
 {
-  "fetchedAt": "2026-12-23T13:58:55.254Z",
+  "fetchedAt": "2026-12-24T14:01:44.040Z",
   "raids": {
     "mega": [
       {
-        "id": "SKARMORY",
-        "form": "SKARMORY_MEGA",
+        "id": "GLALIE",
+        "form": "GLALIE_MEGA",
         "names": {
-          "en": "Mega Skarmory",
-          "de": "Mega-Panzaeron",
-          "fr": "Méga-Airmure",
-          "it": "MegaSkarmory",
-          "ja": "メガエアームド",
-          "ko": "메가무장조",
-          "es": "Mega-Skarmory"
+          "en": "Mega Glalie",
+          "de": "Mega-Firnontor",
+          "fr": "Méga-Oniglali",
+          "it": "MegaGlalie",
+          "ja": "メガオニゴーリ",
+          "ko": "메가얼음귀신",
+          "es": "Mega-Glalie"
         },
         "types": [
-          "steel",
-          "flying"
+          "ice"
         ],
         "resistorTypes": [
           "steel",
           "fire",
           "water",
-          "electric"
+          "ice"
         ],
         "seMoveTypes": [
-          "electric",
-          "fire"
+          "fighting",
+          "fire",
+          "rock",
+          "steel"
         ]
       }
     ],
     "lvl5": [
       {
-        "id": "HO_OH",
-        "form": "HO_OH",
+        "id": "LUGIA",
+        "form": "LUGIA",
         "names": {
-          "en": "Ho-Oh",
-          "de": "Ho-Oh",
-          "fr": "Ho-Oh",
-          "it": "Ho-Oh",
-          "ja": "ホウオウ",
-          "ko": "칠색조",
-          "es": "Ho-Oh"
+          "en": "Lugia",
+          "de": "Lugia",
+          "fr": "Lugia",
+          "it": "Lugia",
+          "ja": "ルギア",
+          "ko": "루기아",
+          "es": "Lugia"
         },
         "types": [
-          "fire",
+          "psychic",
           "flying"
         ],
         "resistorTypes": [
           "rock",
-          "fire",
-          "water",
+          "steel",
           "electric",
-          "dragon"
+          "psychic",
+          "dark"
         ],
         "seMoveTypes": [
-          "rock",
+          "dark",
           "electric",
-          "water"
+          "ghost",
+          "ice",
+          "rock"
         ]
       }
     ],
@@ -469,111 +472,6 @@
   "maxBattles": {},
   "eventRaids": [
     {
-      "eventID": "lugia-in-5-star-raid-battles-december-2026",
-      "name": "Lugia in 5-star Raid Battles",
-      "eventType": "raid-battles",
-      "start": "2026-12-23T06:00:00.000",
-      "end": "2026-12-29T22:00:00.000",
-      "isShadow": false,
-      "isMega": false,
-      "bosses": [
-        {
-          "id": "LUGIA",
-          "form": "LUGIA_NORMAL",
-          "names": {
-            "en": "Lugia"
-          },
-          "types": [
-            "psychic",
-            "flying"
-          ],
-          "resistorTypes": [
-            "rock",
-            "steel",
-            "electric",
-            "psychic",
-            "dark"
-          ],
-          "seMoveTypes": [
-            "rock",
-            "ghost",
-            "electric",
-            "ice",
-            "dark"
-          ]
-        }
-      ]
-    },
-    {
-      "eventID": "mega-glalie-in-mega-raids-december-2026",
-      "name": "Mega Glalie in Mega Raids",
-      "eventType": "raid-battles",
-      "start": "2026-12-23T06:00:00.000",
-      "end": "2026-12-29T22:00:00.000",
-      "isShadow": false,
-      "isMega": true,
-      "bosses": [
-        {
-          "id": "GLALIE",
-          "form": null,
-          "names": {
-            "en": "Mega Glalie"
-          },
-          "types": [
-            "ice"
-          ],
-          "resistorTypes": [
-            "steel",
-            "fire",
-            "water",
-            "ice"
-          ],
-          "seMoveTypes": [
-            "fighting",
-            "rock",
-            "steel",
-            "fire"
-          ]
-        }
-      ]
-    },
-    {
-      "eventID": "raidhour20261223",
-      "name": "Lugia Raid Hour",
-      "eventType": "raid-hour",
-      "start": "2026-12-23T18:00:00.000",
-      "end": "2026-12-23T19:00:00.000",
-      "isShadow": false,
-      "isMega": false,
-      "bosses": [
-        {
-          "id": "LUGIA",
-          "form": "LUGIA_NORMAL",
-          "names": {
-            "en": "Lugia"
-          },
-          "types": [
-            "psychic",
-            "flying"
-          ],
-          "resistorTypes": [
-            "rock",
-            "steel",
-            "electric",
-            "psychic",
-            "dark"
-          ],
-          "seMoveTypes": [
-            "rock",
-            "ghost",
-            "electric",
-            "ice",
-            "dark"
-          ]
-        }
-      ]
-    },
-    {
       "eventID": "mega-falinks-in-mega-raids-december-2026",
       "name": "Mega Falinks in Mega Raids",
       "eventType": "raid-battles",
@@ -613,6 +511,77 @@
       "eventType": "raid-battles",
       "start": "2026-12-30T06:00:00.000",
       "end": "2027-01-05T22:00:00.000",
+      "isShadow": false,
+      "isMega": false,
+      "bosses": [
+        {
+          "id": "TORNADUS",
+          "form": "TORNADUS_THERIAN",
+          "names": {
+            "en": "Tornadus"
+          },
+          "types": [
+            "flying"
+          ],
+          "resistorTypes": [
+            "rock",
+            "steel",
+            "electric"
+          ],
+          "seMoveTypes": [
+            "rock",
+            "electric",
+            "ice"
+          ]
+        },
+        {
+          "id": "THUNDURUS",
+          "form": "THUNDURUS_THERIAN",
+          "names": {
+            "en": "Thundurus"
+          },
+          "types": [
+            "electric",
+            "flying"
+          ],
+          "resistorTypes": [
+            "ground",
+            "rock",
+            "steel",
+            "electric",
+            "dragon"
+          ],
+          "seMoveTypes": [
+            "rock",
+            "ice"
+          ]
+        },
+        {
+          "id": "LANDORUS",
+          "form": "LANDORUS_THERIAN",
+          "names": {
+            "en": "Landorus"
+          },
+          "types": [
+            "ground",
+            "flying"
+          ],
+          "resistorTypes": [
+            "flying"
+          ],
+          "seMoveTypes": [
+            "water",
+            "ice"
+          ]
+        }
+      ]
+    },
+    {
+      "eventID": "raidhour20261230",
+      "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
+      "eventType": "raid-hour",
+      "start": "2026-12-30T18:00:00.000",
+      "end": "2026-12-30T19:00:00.000",
       "isShadow": false,
       "isMega": false,
       "bosses": [
