@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-24T14:01:55.938Z",
-  "fetchedAt": "2026-12-24T14:01:51.109Z",
+  "generatedAt": "2026-12-25T13:59:13.776Z",
+  "fetchedAt": "2026-12-25T13:59:08.967Z",
   "topN": 30,
-  "source": "lily-dex",
+  "source": "pvpoke",
   "sourceUrls": {
     "snapshot": "https://raw.githubusercontent.com/JesperDramsch/pogo-filter-workshop/main/src/data/pvp-rankings.json",
     "upstream": "https://github.com/pvpoke/pvpoke (MIT)"
   },
   "gameMasterWatch": {
-    "checkedAt": "2026-12-23T13:58:59.887Z",
+    "checkedAt": "2026-12-25T13:59:11.733Z",
     "lastChangeAt": "2026-12-23T13:58:59.887Z",
     "lastChangeSummary": "5 move(s) changed",
     "movesChanged": [
@@ -27,9 +27,11 @@
           "rank": 1,
           "dex": 809,
           "name": "Melmetal",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "melmetal",
+          "score": 94.1,
+          "forms": [
+            "melmetal"
+          ],
           "names": {
             "de": "melmetal",
             "en": "melmetal"
@@ -39,9 +41,11 @@
           "rank": 2,
           "dex": 778,
           "name": "Mimikyu",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "mimikyu",
+          "score": 93.5,
+          "forms": [
+            "mimikyu"
+          ],
           "names": {
             "de": "mimigma",
             "en": "mimikyu"
@@ -51,9 +55,11 @@
           "rank": 3,
           "dex": 845,
           "name": "Cramorant",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "cramorant",
+          "score": 92.6,
+          "forms": [
+            "cramorant"
+          ],
           "names": {
             "de": "urgl",
             "en": "cramorant"
@@ -63,9 +69,12 @@
           "rank": 4,
           "dex": 195,
           "name": "Quagsire",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "quagsire_shadow",
+          "score": 92.5,
+          "forms": [
+            "quagsire_shadow",
+            "quagsire"
+          ],
           "names": {
             "de": "morlord",
             "en": "quagsire"
@@ -75,9 +84,14 @@
           "rank": 5,
           "dex": 38,
           "name": "Ninetales",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "ninetales_shadow",
+          "score": 92.3,
+          "forms": [
+            "ninetales_shadow",
+            "ninetales",
+            "ninetales_alolan_shadow",
+            "ninetales_alolan"
+          ],
           "names": {
             "de": "vulnona",
             "en": "ninetales"
@@ -87,9 +101,11 @@
           "rank": 6,
           "dex": 36,
           "name": "Clefable",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "clefable",
+          "score": 92.2,
+          "forms": [
+            "clefable"
+          ],
           "names": {
             "de": "pixi",
             "en": "clefable"
@@ -99,9 +115,12 @@
           "rank": 7,
           "dex": 334,
           "name": "Altaria",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "altaria",
+          "score": 91.9,
+          "forms": [
+            "altaria",
+            "altaria_shadow"
+          ],
           "names": {
             "de": "altaria",
             "en": "altaria"
@@ -111,9 +130,11 @@
           "rank": 8,
           "dex": 428,
           "name": "Lopunny",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "lopunny",
+          "score": 91.9,
+          "forms": [
+            "lopunny"
+          ],
           "names": {
             "de": "schlapor",
             "en": "lopunny"
@@ -123,9 +144,11 @@
           "rank": 9,
           "dex": 671,
           "name": "Florges",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "florges",
+          "score": 91.8,
+          "forms": [
+            "florges"
+          ],
           "names": {
             "de": "florges",
             "en": "florges"
@@ -135,9 +158,11 @@
           "rank": 10,
           "dex": 222,
           "name": "Corsola",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "corsola_galarian",
+          "score": 91.7,
+          "forms": [
+            "corsola_galarian"
+          ],
           "names": {
             "de": "corasonn",
             "en": "corsola"
@@ -147,9 +172,11 @@
           "rank": 11,
           "dex": 980,
           "name": "Clodsire",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "clodsire",
+          "score": 91.6,
+          "forms": [
+            "clodsire"
+          ],
           "names": {
             "de": "suelord",
             "en": "clodsire"
@@ -159,9 +186,12 @@
           "rank": 12,
           "dex": 823,
           "name": "Corviknight",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "corviknight",
+          "score": 91.5,
+          "forms": [
+            "corviknight",
+            "corviknight_shadow"
+          ],
           "names": {
             "de": "krarmor",
             "en": "corviknight"
@@ -171,9 +201,12 @@
           "rank": 13,
           "dex": 288,
           "name": "Vigoroth",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "vigoroth",
+          "score": 91.5,
+          "forms": [
+            "vigoroth",
+            "vigoroth_shadow"
+          ],
           "names": {
             "de": "muntier",
             "en": "vigoroth"
@@ -183,9 +216,12 @@
           "rank": 14,
           "dex": 635,
           "name": "Hydreigon",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "hydreigon_shadow",
+          "score": 91.4,
+          "forms": [
+            "hydreigon_shadow",
+            "hydreigon"
+          ],
           "names": {
             "de": "trikephalo",
             "en": "hydreigon"
@@ -195,9 +231,14 @@
           "rank": 15,
           "dex": 105,
           "name": "Marowak",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "marowak",
+          "score": 91.2,
+          "forms": [
+            "marowak",
+            "marowak_shadow",
+            "marowak_alolan_shadow",
+            "marowak_alolan"
+          ],
           "names": {
             "de": "knogga",
             "en": "marowak"
@@ -207,9 +248,11 @@
           "rank": 16,
           "dex": 959,
           "name": "Tinkaton",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "tinkaton",
+          "score": 91.1,
+          "forms": [
+            "tinkaton"
+          ],
           "names": {
             "de": "granforgita",
             "en": "tinkaton"
@@ -219,9 +262,11 @@
           "rank": 17,
           "dex": 799,
           "name": "Guzzlord",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "guzzlord",
+          "score": 90.9,
+          "forms": [
+            "guzzlord"
+          ],
           "names": {
             "de": "schlingking",
             "en": "guzzlord"
@@ -231,9 +276,11 @@
           "rank": 18,
           "dex": 593,
           "name": "Jellicent",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "jellicent",
+          "score": 90.9,
+          "forms": [
+            "jellicent"
+          ],
           "names": {
             "de": "apoquallyp",
             "en": "jellicent"
@@ -243,9 +290,11 @@
           "rank": 19,
           "dex": 748,
           "name": "Toxapex",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "toxapex",
+          "score": 90.8,
+          "forms": [
+            "toxapex"
+          ],
           "names": {
             "de": "aggrostella",
             "en": "toxapex"
@@ -255,9 +304,12 @@
           "rank": 20,
           "dex": 302,
           "name": "Sableye",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "sableye_shadow",
+          "score": 90.7,
+          "forms": [
+            "sableye_shadow",
+            "sableye"
+          ],
           "names": {
             "de": "zobiris",
             "en": "sableye"
@@ -267,9 +319,11 @@
           "rank": 21,
           "dex": 812,
           "name": "Rillaboom",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "rillaboom",
+          "score": 90.6,
+          "forms": [
+            "rillaboom"
+          ],
           "names": {
             "de": "gortrom",
             "en": "rillaboom"
@@ -279,9 +333,12 @@
           "rank": 22,
           "dex": 618,
           "name": "Stunfisk",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "stunfisk",
+          "score": 90.5,
+          "forms": [
+            "stunfisk",
+            "stunfisk_galarian"
+          ],
           "names": {
             "de": "flunschlik",
             "en": "stunfisk"
@@ -291,9 +348,11 @@
           "rank": 23,
           "dex": 22,
           "name": "Fearow",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "fearow",
+          "score": 90.4,
+          "forms": [
+            "fearow"
+          ],
           "names": {
             "de": "ibitak",
             "en": "fearow"
@@ -303,9 +362,12 @@
           "rank": 24,
           "dex": 979,
           "name": "Annihilape",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "annihilape_shadow",
+          "score": 90.3,
+          "forms": [
+            "annihilape_shadow",
+            "annihilape"
+          ],
           "names": {
             "de": "epitaff",
             "en": "annihilape"
@@ -315,9 +377,12 @@
           "rank": 25,
           "dex": 752,
           "name": "Araquanid",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "araquanid",
+          "score": 90.3,
+          "forms": [
+            "araquanid",
+            "araquanid_shadow"
+          ],
           "names": {
             "de": "aranestro",
             "en": "araquanid"
@@ -327,9 +392,12 @@
           "rank": 26,
           "dex": 395,
           "name": "Empoleon",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "empoleon",
+          "score": 90.3,
+          "forms": [
+            "empoleon",
+            "empoleon_shadow"
+          ],
           "names": {
             "de": "impoleon",
             "en": "empoleon"
@@ -339,9 +407,11 @@
           "rank": 27,
           "dex": 206,
           "name": "Dunsparce",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "dunsparce",
+          "score": 90.2,
+          "forms": [
+            "dunsparce"
+          ],
           "names": {
             "de": "dummisel",
             "en": "dunsparce"
@@ -351,9 +421,12 @@
           "rank": 28,
           "dex": 68,
           "name": "Machamp",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "machamp_shadow",
+          "score": 90.2,
+          "forms": [
+            "machamp_shadow",
+            "machamp"
+          ],
           "names": {
             "de": "machomei",
             "en": "machamp"
@@ -363,9 +436,12 @@
           "rank": 29,
           "dex": 687,
           "name": "Malamar",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "malamar_shadow",
+          "score": 90.2,
+          "forms": [
+            "malamar_shadow",
+            "malamar"
+          ],
           "names": {
             "de": "calamanero",
             "en": "malamar"
@@ -375,9 +451,11 @@
           "rank": 30,
           "dex": 197,
           "name": "Umbreon",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "umbreon",
+          "score": 90.2,
+          "forms": [
+            "umbreon"
+          ],
           "names": {
             "de": "nachtara",
             "en": "umbreon"
@@ -396,9 +474,11 @@
           "rank": 1,
           "dex": 959,
           "name": "Tinkaton",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "tinkaton",
+          "score": 94.9,
+          "forms": [
+            "tinkaton"
+          ],
           "names": {
             "de": "granforgita",
             "en": "tinkaton"
@@ -408,9 +488,12 @@
           "rank": 2,
           "dex": 823,
           "name": "Corviknight",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "corviknight",
+          "score": 93.7,
+          "forms": [
+            "corviknight",
+            "corviknight_shadow"
+          ],
           "names": {
             "de": "krarmor",
             "en": "corviknight"
@@ -420,9 +503,11 @@
           "rank": 3,
           "dex": 36,
           "name": "Clefable",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "clefable",
+          "score": 93.4,
+          "forms": [
+            "clefable"
+          ],
           "names": {
             "de": "pixi",
             "en": "clefable"
@@ -432,9 +517,11 @@
           "rank": 4,
           "dex": 718,
           "name": "Zygarde",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "zygarde_complete",
+          "score": 93.2,
+          "forms": [
+            "zygarde_complete"
+          ],
           "names": {
             "de": "zygarde",
             "en": "zygarde"
@@ -444,9 +531,11 @@
           "rank": 5,
           "dex": 671,
           "name": "Florges",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "florges",
+          "score": 92.7,
+          "forms": [
+            "florges"
+          ],
           "names": {
             "de": "florges",
             "en": "florges"
@@ -456,9 +545,11 @@
           "rank": 6,
           "dex": 640,
           "name": "Virizion",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "virizion",
+          "score": 92.3,
+          "forms": [
+            "virizion"
+          ],
           "names": {
             "de": "viridium",
             "en": "virizion"
@@ -468,9 +559,12 @@
           "rank": 7,
           "dex": 160,
           "name": "Feraligatr",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "feraligatr_shadow",
+          "score": 92.2,
+          "forms": [
+            "feraligatr_shadow",
+            "feraligatr"
+          ],
           "names": {
             "de": "impergator",
             "en": "feraligatr"
@@ -480,9 +574,11 @@
           "rank": 8,
           "dex": 778,
           "name": "Mimikyu",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "mimikyu",
+          "score": 92.2,
+          "forms": [
+            "mimikyu"
+          ],
           "names": {
             "de": "mimigma",
             "en": "mimikyu"
@@ -492,9 +588,12 @@
           "rank": 9,
           "dex": 89,
           "name": "Muk",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "muk_alolan",
+          "score": 92.2,
+          "forms": [
+            "muk_alolan",
+            "muk_alolan_shadow"
+          ],
           "names": {
             "de": "sleimok",
             "en": "muk"
@@ -504,9 +603,13 @@
           "rank": 10,
           "dex": 487,
           "name": "Giratina",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "giratina_altered",
+          "score": 91.9,
+          "forms": [
+            "giratina_altered",
+            "giratina_altered_shadow",
+            "giratina_origin"
+          ],
           "names": {
             "de": "giratina",
             "en": "giratina"
@@ -516,9 +619,12 @@
           "rank": 11,
           "dex": 395,
           "name": "Empoleon",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "empoleon",
+          "score": 91.8,
+          "forms": [
+            "empoleon",
+            "empoleon_shadow"
+          ],
           "names": {
             "de": "impoleon",
             "en": "empoleon"
@@ -528,9 +634,11 @@
           "rank": 12,
           "dex": 537,
           "name": "Seismitoad",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "seismitoad",
+          "score": 91.7,
+          "forms": [
+            "seismitoad"
+          ],
           "names": {
             "de": "branawarz",
             "en": "seismitoad"
@@ -540,9 +648,11 @@
           "rank": 13,
           "dex": 799,
           "name": "Guzzlord",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "guzzlord",
+          "score": 91.6,
+          "forms": [
+            "guzzlord"
+          ],
           "names": {
             "de": "schlingking",
             "en": "guzzlord"
@@ -552,9 +662,11 @@
           "rank": 14,
           "dex": 146,
           "name": "Moltres",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "moltres_galarian",
+          "score": 91.6,
+          "forms": [
+            "moltres_galarian"
+          ],
           "names": {
             "de": "lavados",
             "en": "moltres"
@@ -564,9 +676,12 @@
           "rank": 15,
           "dex": 143,
           "name": "Snorlax",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "snorlax_shadow",
+          "score": 91.6,
+          "forms": [
+            "snorlax_shadow",
+            "snorlax"
+          ],
           "names": {
             "de": "relaxo",
             "en": "snorlax"
@@ -576,9 +691,11 @@
           "rank": 16,
           "dex": 911,
           "name": "Skeledirge",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "skeledirge",
+          "score": 91.4,
+          "forms": [
+            "skeledirge"
+          ],
           "names": {
             "de": "skelokrok",
             "en": "skeledirge"
@@ -588,9 +705,11 @@
           "rank": 17,
           "dex": 593,
           "name": "Jellicent",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "jellicent",
+          "score": 91.2,
+          "forms": [
+            "jellicent"
+          ],
           "names": {
             "de": "apoquallyp",
             "en": "jellicent"
@@ -600,9 +719,12 @@
           "rank": 18,
           "dex": 181,
           "name": "Ampharos",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "ampharos",
+          "score": 91.1,
+          "forms": [
+            "ampharos",
+            "ampharos_shadow"
+          ],
           "names": {
             "de": "ampharos",
             "en": "ampharos"
@@ -612,9 +734,11 @@
           "rank": 19,
           "dex": 845,
           "name": "Cramorant",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "cramorant",
+          "score": 90.9,
+          "forms": [
+            "cramorant"
+          ],
           "names": {
             "de": "urgl",
             "en": "cramorant"
@@ -624,9 +748,11 @@
           "rank": 20,
           "dex": 812,
           "name": "Rillaboom",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "rillaboom",
+          "score": 90.9,
+          "forms": [
+            "rillaboom"
+          ],
           "names": {
             "de": "gortrom",
             "en": "rillaboom"
@@ -636,9 +762,12 @@
           "rank": 21,
           "dex": 658,
           "name": "Greninja",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "greninja_shadow",
+          "score": 90.8,
+          "forms": [
+            "greninja_shadow",
+            "greninja"
+          ],
           "names": {
             "de": "quajutsu",
             "en": "greninja"
@@ -648,9 +777,11 @@
           "rank": 22,
           "dex": 809,
           "name": "Melmetal",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "melmetal",
+          "score": 90.6,
+          "forms": [
+            "melmetal"
+          ],
           "names": {
             "de": "melmetal",
             "en": "melmetal"
@@ -660,9 +791,14 @@
           "rank": 23,
           "dex": 38,
           "name": "Ninetales",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "ninetales_alolan",
+          "score": 90.6,
+          "forms": [
+            "ninetales_alolan",
+            "ninetales_alolan_shadow",
+            "ninetales",
+            "ninetales_shadow"
+          ],
           "names": {
             "de": "vulnona",
             "en": "ninetales"
@@ -672,9 +808,12 @@
           "rank": 24,
           "dex": 477,
           "name": "Dusknoir",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "dusknoir",
+          "score": 90.4,
+          "forms": [
+            "dusknoir",
+            "dusknoir_shadow"
+          ],
           "names": {
             "de": "zwirrfinst",
             "en": "dusknoir"
@@ -684,9 +823,12 @@
           "rank": 25,
           "dex": 131,
           "name": "Lapras",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "lapras",
+          "score": 90.4,
+          "forms": [
+            "lapras",
+            "lapras_shadow"
+          ],
           "names": {
             "de": "lapras",
             "en": "lapras"
@@ -696,9 +838,12 @@
           "rank": 26,
           "dex": 365,
           "name": "Walrein",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "walrein_shadow",
+          "score": 90.4,
+          "forms": [
+            "walrein_shadow",
+            "walrein"
+          ],
           "names": {
             "de": "walraisa",
             "en": "walrein"
@@ -708,9 +853,12 @@
           "rank": 27,
           "dex": 157,
           "name": "Typhlosion",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "typhlosion",
+          "score": 90.3,
+          "forms": [
+            "typhlosion",
+            "typhlosion_shadow"
+          ],
           "names": {
             "de": "tornupto",
             "en": "typhlosion"
@@ -720,9 +868,12 @@
           "rank": 28,
           "dex": 635,
           "name": "Hydreigon",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "hydreigon_shadow",
+          "score": 90.2,
+          "forms": [
+            "hydreigon_shadow",
+            "hydreigon"
+          ],
           "names": {
             "de": "trikephalo",
             "en": "hydreigon"
@@ -732,9 +883,11 @@
           "rank": 29,
           "dex": 977,
           "name": "Dondozo",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "dondozo",
+          "score": 90.1,
+          "forms": [
+            "dondozo"
+          ],
           "names": {
             "de": "heerashai",
             "en": "dondozo"
@@ -744,9 +897,12 @@
           "rank": 30,
           "dex": 488,
           "name": "Cresselia",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "cresselia",
+          "score": 90,
+          "forms": [
+            "cresselia",
+            "cresselia_shadow"
+          ],
           "names": {
             "de": "cresselia",
             "en": "cresselia"
@@ -765,9 +921,13 @@
           "rank": 1,
           "dex": 484,
           "name": "Palkia",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "palkia_origin",
+          "score": 98.3,
+          "forms": [
+            "palkia_origin",
+            "palkia_shadow",
+            "palkia"
+          ],
           "names": {
             "de": "palkia",
             "en": "palkia"
@@ -777,9 +937,12 @@
           "rank": 2,
           "dex": 888,
           "name": "Zacian",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "zacian_crowned_sword",
+          "score": 97.1,
+          "forms": [
+            "zacian_crowned_sword",
+            "zacian_hero"
+          ],
           "names": {
             "de": "zacian",
             "en": "zacian"
@@ -789,9 +952,13 @@
           "rank": 3,
           "dex": 646,
           "name": "Kyurem",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "kyurem_white",
+          "score": 93.9,
+          "forms": [
+            "kyurem_white",
+            "kyurem_black",
+            "kyurem"
+          ],
           "names": {
             "de": "kyurem",
             "en": "kyurem"
@@ -801,9 +968,12 @@
           "rank": 4,
           "dex": 376,
           "name": "Metagross",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "metagross",
+          "score": 93.9,
+          "forms": [
+            "metagross",
+            "metagross_shadow"
+          ],
           "names": {
             "de": "metagross",
             "en": "metagross"
@@ -813,9 +983,12 @@
           "rank": 5,
           "dex": 382,
           "name": "Kyogre",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "kyogre",
+          "score": 93.8,
+          "forms": [
+            "kyogre",
+            "kyogre_shadow"
+          ],
           "names": {
             "de": "kyogre",
             "en": "kyogre"
@@ -825,9 +998,12 @@
           "rank": 6,
           "dex": 718,
           "name": "Zygarde",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "zygarde_complete",
+          "score": 93.3,
+          "forms": [
+            "zygarde_complete",
+            "zygarde"
+          ],
           "names": {
             "de": "zygarde",
             "en": "zygarde"
@@ -837,9 +1013,13 @@
           "rank": 7,
           "dex": 483,
           "name": "Dialga",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "dialga_origin",
+          "score": 93.2,
+          "forms": [
+            "dialga_origin",
+            "dialga_shadow",
+            "dialga"
+          ],
           "names": {
             "de": "dialga",
             "en": "dialga"
@@ -849,9 +1029,12 @@
           "rank": 8,
           "dex": 643,
           "name": "Reshiram",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "reshiram",
+          "score": 93,
+          "forms": [
+            "reshiram",
+            "reshiram_shadow"
+          ],
           "names": {
             "de": "reshiram",
             "en": "reshiram"
@@ -861,9 +1044,12 @@
           "rank": 9,
           "dex": 249,
           "name": "Lugia",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "lugia",
+          "score": 92,
+          "forms": [
+            "lugia",
+            "lugia_shadow"
+          ],
           "names": {
             "de": "lugia",
             "en": "lugia"
@@ -873,9 +1059,11 @@
           "rank": 10,
           "dex": 792,
           "name": "Lunala",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "lunala",
+          "score": 92,
+          "forms": [
+            "lunala"
+          ],
           "names": {
             "de": "lunala",
             "en": "lunala"
@@ -885,9 +1073,12 @@
           "rank": 11,
           "dex": 901,
           "name": "Ursaluna",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "ursaluna",
+          "score": 92,
+          "forms": [
+            "ursaluna",
+            "ursaluna_shadow"
+          ],
           "names": {
             "de": "ursaluna",
             "en": "ursaluna"
@@ -897,9 +1088,13 @@
           "rank": 12,
           "dex": 800,
           "name": "Necrozma",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "necrozma_dawn_wings",
+          "score": 91.9,
+          "forms": [
+            "necrozma_dawn_wings",
+            "necrozma_dusk_mane",
+            "necrozma"
+          ],
           "names": {
             "de": "necrozma",
             "en": "necrozma"
@@ -909,9 +1104,11 @@
           "rank": 13,
           "dex": 716,
           "name": "Xerneas",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "xerneas",
+          "score": 91.6,
+          "forms": [
+            "xerneas"
+          ],
           "names": {
             "de": "xerneas",
             "en": "xerneas"
@@ -921,9 +1118,12 @@
           "rank": 14,
           "dex": 889,
           "name": "Zamazenta",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "zamazenta_crowned_shield",
+          "score": 91.3,
+          "forms": [
+            "zamazenta_crowned_shield",
+            "zamazenta_hero"
+          ],
           "names": {
             "de": "zamazenta",
             "en": "zamazenta"
@@ -933,9 +1133,11 @@
           "rank": 15,
           "dex": 890,
           "name": "Eternatus",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "eternatus",
+          "score": 91.2,
+          "forms": [
+            "eternatus"
+          ],
           "names": {
             "de": "endynalos",
             "en": "eternatus"
@@ -945,9 +1147,12 @@
           "rank": 16,
           "dex": 250,
           "name": "Ho-Oh",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "ho_oh",
+          "score": 89.6,
+          "forms": [
+            "ho_oh",
+            "ho_oh_shadow"
+          ],
           "names": {
             "de": "ho-oh",
             "en": "ho-oh"
@@ -957,9 +1162,13 @@
           "rank": 17,
           "dex": 645,
           "name": "Landorus",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "landorus_therian",
+          "score": 89.5,
+          "forms": [
+            "landorus_therian",
+            "landorus_incarnate_shadow",
+            "landorus_incarnate"
+          ],
           "names": {
             "de": "demeteros",
             "en": "landorus"
@@ -969,9 +1178,11 @@
           "rank": 18,
           "dex": 802,
           "name": "Marshadow",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "marshadow",
+          "score": 88.9,
+          "forms": [
+            "marshadow"
+          ],
           "names": {
             "de": "marshadow",
             "en": "marshadow"
@@ -981,9 +1192,12 @@
           "rank": 19,
           "dex": 647,
           "name": "Keldeo",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "keldeo_resolute",
+          "score": 88.6,
+          "forms": [
+            "keldeo_resolute",
+            "keldeo_ordinary"
+          ],
           "names": {
             "de": "keldeo",
             "en": "keldeo"
@@ -993,9 +1207,12 @@
           "rank": 20,
           "dex": 644,
           "name": "Zekrom",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "zekrom",
+          "score": 88.2,
+          "forms": [
+            "zekrom",
+            "zekrom_shadow"
+          ],
           "names": {
             "de": "zekrom",
             "en": "zekrom"
@@ -1005,9 +1222,12 @@
           "rank": 21,
           "dex": 383,
           "name": "Groudon",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "groudon",
+          "score": 87.2,
+          "forms": [
+            "groudon",
+            "groudon_shadow"
+          ],
           "names": {
             "de": "groudon",
             "en": "groudon"
@@ -1017,9 +1237,12 @@
           "rank": 22,
           "dex": 445,
           "name": "Garchomp",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "garchomp_shadow",
+          "score": 86.5,
+          "forms": [
+            "garchomp_shadow",
+            "garchomp"
+          ],
           "names": {
             "de": "knakrack",
             "en": "garchomp"
@@ -1029,9 +1252,12 @@
           "rank": 23,
           "dex": 130,
           "name": "Gyarados",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "gyarados_shadow",
+          "score": 86.4,
+          "forms": [
+            "gyarados_shadow",
+            "gyarados"
+          ],
           "names": {
             "de": "garados",
             "en": "gyarados"
@@ -1041,9 +1267,11 @@
           "rank": 24,
           "dex": 809,
           "name": "Melmetal",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "melmetal",
+          "score": 86.3,
+          "forms": [
+            "melmetal"
+          ],
           "names": {
             "de": "melmetal",
             "en": "melmetal"
@@ -1053,9 +1281,11 @@
           "rank": 25,
           "dex": 671,
           "name": "Florges",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "florges",
+          "score": 86.2,
+          "forms": [
+            "florges"
+          ],
           "names": {
             "de": "florges",
             "en": "florges"
@@ -1065,9 +1295,12 @@
           "rank": 26,
           "dex": 381,
           "name": "Latios",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "latios_shadow",
+          "score": 85.6,
+          "forms": [
+            "latios_shadow",
+            "latios"
+          ],
           "names": {
             "de": "latios",
             "en": "latios"
@@ -1077,9 +1310,11 @@
           "rank": 27,
           "dex": 791,
           "name": "Solgaleo",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "solgaleo",
+          "score": 85.4,
+          "forms": [
+            "solgaleo"
+          ],
           "names": {
             "de": "solgaleo",
             "en": "solgaleo"
@@ -1089,9 +1324,12 @@
           "rank": 28,
           "dex": 905,
           "name": "Enamorus",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "enamorus_therian",
+          "score": 84.7,
+          "forms": [
+            "enamorus_therian",
+            "enamorus_incarnate"
+          ],
           "names": {
             "de": "cupidos",
             "en": "enamorus"
@@ -1101,9 +1339,11 @@
           "rank": 29,
           "dex": 730,
           "name": "Primarina",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "primarina",
+          "score": 83.6,
+          "forms": [
+            "primarina"
+          ],
           "names": {
             "de": "primarene",
             "en": "primarina"
@@ -1113,9 +1353,11 @@
           "rank": 30,
           "dex": 717,
           "name": "Yveltal",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "yveltal",
+          "score": 83.5,
+          "forms": [
+            "yveltal"
+          ],
           "names": {
             "de": "yveltal",
             "en": "yveltal"
@@ -1129,6 +1371,485 @@
     }
   },
   "cups": {
+    "mega-10000": {
+      "id": "mega-10000",
+      "name": "Mega Master League",
+      "cpCap": null,
+      "window": {
+        "eventName": "Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations",
+        "start": "2027-02-23T21:00:00.000Z",
+        "end": "2027-03-02T21:00:00.000Z"
+      },
+      "species": [
+        {
+          "rank": 1,
+          "dex": 382,
+          "name": "Kyogre",
+          "speciesId": "kyogre_primal",
+          "score": 99.5,
+          "forms": [
+            "kyogre_primal",
+            "kyogre",
+            "kyogre_shadow"
+          ],
+          "names": {
+            "de": "kyogre",
+            "en": "kyogre"
+          }
+        },
+        {
+          "rank": 2,
+          "dex": 484,
+          "name": "Palkia",
+          "speciesId": "palkia_origin",
+          "score": 94.9,
+          "forms": [
+            "palkia_origin",
+            "palkia_shadow",
+            "palkia"
+          ],
+          "names": {
+            "de": "palkia",
+            "en": "palkia"
+          }
+        },
+        {
+          "rank": 3,
+          "dex": 130,
+          "name": "Gyarados",
+          "speciesId": "gyarados_mega",
+          "score": 93.9,
+          "forms": [
+            "gyarados_mega",
+            "gyarados_shadow",
+            "gyarados"
+          ],
+          "names": {
+            "de": "garados",
+            "en": "gyarados"
+          }
+        },
+        {
+          "rank": 4,
+          "dex": 445,
+          "name": "Garchomp",
+          "speciesId": "garchomp_mega",
+          "score": 93.2,
+          "forms": [
+            "garchomp_mega",
+            "garchomp_shadow",
+            "garchomp"
+          ],
+          "names": {
+            "de": "knakrack",
+            "en": "garchomp"
+          }
+        },
+        {
+          "rank": 5,
+          "dex": 888,
+          "name": "Zacian",
+          "speciesId": "zacian_crowned_sword",
+          "score": 93,
+          "forms": [
+            "zacian_crowned_sword",
+            "zacian_hero"
+          ],
+          "names": {
+            "de": "zacian",
+            "en": "zacian"
+          }
+        },
+        {
+          "rank": 6,
+          "dex": 149,
+          "name": "Dragonite",
+          "speciesId": "dragonite_mega",
+          "score": 92.5,
+          "forms": [
+            "dragonite_mega",
+            "dragonite_shadow",
+            "dragonite"
+          ],
+          "names": {
+            "de": "dragoran",
+            "en": "dragonite"
+          }
+        },
+        {
+          "rank": 7,
+          "dex": 384,
+          "name": "Rayquaza",
+          "speciesId": "rayquaza_mega",
+          "score": 92.4,
+          "forms": [
+            "rayquaza_mega",
+            "rayquaza"
+          ],
+          "names": {
+            "de": "rayquaza",
+            "en": "rayquaza"
+          }
+        },
+        {
+          "rank": 8,
+          "dex": 383,
+          "name": "Groudon",
+          "speciesId": "groudon_primal",
+          "score": 92.1,
+          "forms": [
+            "groudon_primal",
+            "groudon",
+            "groudon_shadow"
+          ],
+          "names": {
+            "de": "groudon",
+            "en": "groudon"
+          }
+        },
+        {
+          "rank": 9,
+          "dex": 483,
+          "name": "Dialga",
+          "speciesId": "dialga_origin",
+          "score": 91.6,
+          "forms": [
+            "dialga_origin",
+            "dialga",
+            "dialga_shadow"
+          ],
+          "names": {
+            "de": "dialga",
+            "en": "dialga"
+          }
+        },
+        {
+          "rank": 10,
+          "dex": 150,
+          "name": "Mewtwo",
+          "speciesId": "mewtwo_mega_y",
+          "score": 90.8,
+          "forms": [
+            "mewtwo_mega_y",
+            "mewtwo_mega_x",
+            "mewtwo_shadow",
+            "mewtwo",
+            "mewtwo_armored"
+          ],
+          "names": {
+            "de": "mewtu",
+            "en": "mewtwo"
+          }
+        },
+        {
+          "rank": 11,
+          "dex": 646,
+          "name": "Kyurem",
+          "speciesId": "kyurem_white",
+          "score": 90.1,
+          "forms": [
+            "kyurem_white",
+            "kyurem_black",
+            "kyurem"
+          ],
+          "names": {
+            "de": "kyurem",
+            "en": "kyurem"
+          }
+        },
+        {
+          "rank": 12,
+          "dex": 376,
+          "name": "Metagross",
+          "speciesId": "metagross_mega",
+          "score": 89.7,
+          "forms": [
+            "metagross_mega",
+            "metagross",
+            "metagross_shadow"
+          ],
+          "names": {
+            "de": "metagross",
+            "en": "metagross"
+          }
+        },
+        {
+          "rank": 13,
+          "dex": 248,
+          "name": "Tyranitar",
+          "speciesId": "tyranitar_mega",
+          "score": 89.6,
+          "forms": [
+            "tyranitar_mega",
+            "tyranitar_shadow",
+            "tyranitar"
+          ],
+          "names": {
+            "de": "despotar",
+            "en": "tyranitar"
+          }
+        },
+        {
+          "rank": 14,
+          "dex": 249,
+          "name": "Lugia",
+          "speciesId": "lugia",
+          "score": 87.7,
+          "forms": [
+            "lugia",
+            "lugia_shadow"
+          ],
+          "names": {
+            "de": "lugia",
+            "en": "lugia"
+          }
+        },
+        {
+          "rank": 15,
+          "dex": 792,
+          "name": "Lunala",
+          "speciesId": "lunala",
+          "score": 87,
+          "forms": [
+            "lunala"
+          ],
+          "names": {
+            "de": "lunala",
+            "en": "lunala"
+          }
+        },
+        {
+          "rank": 16,
+          "dex": 380,
+          "name": "Latias",
+          "speciesId": "latias_mega",
+          "score": 86.8,
+          "forms": [
+            "latias_mega",
+            "latias_shadow",
+            "latias"
+          ],
+          "names": {
+            "de": "latias",
+            "en": "latias"
+          }
+        },
+        {
+          "rank": 17,
+          "dex": 381,
+          "name": "Latios",
+          "speciesId": "latios_mega",
+          "score": 85.9,
+          "forms": [
+            "latios_mega",
+            "latios_shadow",
+            "latios"
+          ],
+          "names": {
+            "de": "latios",
+            "en": "latios"
+          }
+        },
+        {
+          "rank": 18,
+          "dex": 652,
+          "name": "Chesnaught",
+          "speciesId": "chesnaught_mega",
+          "score": 85.3,
+          "forms": [
+            "chesnaught_mega",
+            "chesnaught_shadow",
+            "chesnaught"
+          ],
+          "names": {
+            "de": "brigaron",
+            "en": "chesnaught"
+          }
+        },
+        {
+          "rank": 19,
+          "dex": 214,
+          "name": "Heracross",
+          "speciesId": "heracross_mega",
+          "score": 84.4,
+          "forms": [
+            "heracross_mega",
+            "heracross"
+          ],
+          "names": {
+            "de": "skaraborn",
+            "en": "heracross"
+          }
+        },
+        {
+          "rank": 20,
+          "dex": 260,
+          "name": "Swampert",
+          "speciesId": "swampert_mega",
+          "score": 84.2,
+          "forms": [
+            "swampert_mega",
+            "swampert_shadow",
+            "swampert"
+          ],
+          "names": {
+            "de": "sumpex",
+            "en": "swampert"
+          }
+        },
+        {
+          "rank": 21,
+          "dex": 373,
+          "name": "Salamence",
+          "speciesId": "salamence_mega",
+          "score": 83.8,
+          "forms": [
+            "salamence_mega",
+            "salamence_shadow",
+            "salamence"
+          ],
+          "names": {
+            "de": "brutalanda",
+            "en": "salamence"
+          }
+        },
+        {
+          "rank": 22,
+          "dex": 250,
+          "name": "Ho-Oh",
+          "speciesId": "ho_oh",
+          "score": 83.3,
+          "forms": [
+            "ho_oh",
+            "ho_oh_shadow"
+          ],
+          "names": {
+            "de": "ho-oh",
+            "en": "ho-oh"
+          }
+        },
+        {
+          "rank": 23,
+          "dex": 655,
+          "name": "Delphox",
+          "speciesId": "delphox_mega",
+          "score": 82,
+          "forms": [
+            "delphox_mega",
+            "delphox_shadow",
+            "delphox"
+          ],
+          "names": {
+            "de": "fennexis",
+            "en": "delphox"
+          }
+        },
+        {
+          "rank": 24,
+          "dex": 306,
+          "name": "Aggron",
+          "speciesId": "aggron_mega",
+          "score": 81.5,
+          "forms": [
+            "aggron_mega",
+            "aggron_shadow",
+            "aggron"
+          ],
+          "names": {
+            "de": "stolloss",
+            "en": "aggron"
+          }
+        },
+        {
+          "rank": 25,
+          "dex": 36,
+          "name": "Clefable",
+          "speciesId": "clefable_mega",
+          "score": 81.1,
+          "forms": [
+            "clefable_mega"
+          ],
+          "names": {
+            "de": "pixi",
+            "en": "clefable"
+          }
+        },
+        {
+          "rank": 26,
+          "dex": 80,
+          "name": "Slowbro",
+          "speciesId": "slowbro_mega",
+          "score": 80.5,
+          "forms": [
+            "slowbro_mega"
+          ],
+          "names": {
+            "de": "lahmus",
+            "en": "slowbro"
+          }
+        },
+        {
+          "rank": 27,
+          "dex": 6,
+          "name": "Charizard",
+          "speciesId": "charizard_mega_y",
+          "score": 80.3,
+          "forms": [
+            "charizard_mega_y",
+            "charizard_mega_x",
+            "charizard"
+          ],
+          "names": {
+            "de": "glurak",
+            "en": "charizard"
+          }
+        },
+        {
+          "rank": 28,
+          "dex": 730,
+          "name": "Primarina",
+          "speciesId": "primarina",
+          "score": 80.3,
+          "forms": [
+            "primarina"
+          ],
+          "names": {
+            "de": "primarene",
+            "en": "primarina"
+          }
+        },
+        {
+          "rank": 29,
+          "dex": 791,
+          "name": "Solgaleo",
+          "speciesId": "solgaleo",
+          "score": 80.2,
+          "forms": [
+            "solgaleo"
+          ],
+          "names": {
+            "de": "solgaleo",
+            "en": "solgaleo"
+          }
+        },
+        {
+          "rank": 30,
+          "dex": 212,
+          "name": "Scizor",
+          "speciesId": "scizor_mega",
+          "score": 79.2,
+          "forms": [
+            "scizor_mega",
+            "scizor_shadow",
+            "scizor"
+          ],
+          "names": {
+            "de": "scherox",
+            "en": "scizor"
+          }
+        }
+      ]
+    },
     "holiday-1500": {
       "id": "holiday-1500",
       "name": "Holiday Cup",
@@ -1141,203 +1862,244 @@
       "species": [
         {
           "rank": 1,
-          "dex": 778,
-          "name": "Mimikyu",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "mimigma",
-            "en": "mimikyu"
-          }
-        },
-        {
-          "rank": 2,
-          "dex": 428,
-          "name": "Lopunny",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "schlapor",
-            "en": "lopunny"
-          }
-        },
-        {
-          "rank": 3,
-          "dex": 143,
-          "name": "Snorlax",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "relaxo",
-            "en": "snorlax"
-          }
-        },
-        {
-          "rank": 4,
-          "dex": 302,
-          "name": "Sableye",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "zobiris",
-            "en": "sableye"
-          }
-        },
-        {
-          "rank": 5,
-          "dex": 668,
-          "name": "Pyroar",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "pyroleo",
-            "en": "pyroar"
-          }
-        },
-        {
-          "rank": 6,
           "dex": 979,
           "name": "Annihilape",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "annihilape",
+          "score": 94.5,
+          "forms": [
+            "annihilape",
+            "annihilape_shadow"
+          ],
           "names": {
             "de": "epitaff",
             "en": "annihilape"
           }
         },
         {
-          "rank": 7,
-          "dex": 288,
-          "name": "Vigoroth",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "rank": 2,
+          "dex": 302,
+          "name": "Sableye",
+          "speciesId": "sableye_shadow",
+          "score": 94.5,
+          "forms": [
+            "sableye_shadow",
+            "sableye"
+          ],
           "names": {
-            "de": "muntier",
-            "en": "vigoroth"
+            "de": "zobiris",
+            "en": "sableye"
           }
         },
         {
-          "rank": 8,
-          "dex": 680,
-          "name": "Doublade",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "rank": 3,
+          "dex": 428,
+          "name": "Lopunny",
+          "speciesId": "lopunny",
+          "score": 94.3,
+          "forms": [
+            "lopunny"
+          ],
           "names": {
-            "de": "duokles",
-            "en": "doublade"
+            "de": "schlapor",
+            "en": "lopunny"
           }
         },
         {
-          "rank": 9,
-          "dex": 162,
-          "name": "Furret",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "wiesenior",
-            "en": "furret"
-          }
-        },
-        {
-          "rank": 10,
-          "dex": 667,
-          "name": "Litleo",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "leufeo",
-            "en": "litleo"
-          }
-        },
-        {
-          "rank": 11,
-          "dex": 38,
-          "name": "Ninetales",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "vulnona",
-            "en": "ninetales"
-          }
-        },
-        {
-          "rank": 12,
-          "dex": 975,
-          "name": "Cetitan",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "kolowal",
-            "en": "cetitan"
-          }
-        },
-        {
-          "rank": 13,
-          "dex": 699,
-          "name": "Aurorus",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "amagarga",
-            "en": "aurorus"
-          }
-        },
-        {
-          "rank": 14,
-          "dex": 206,
-          "name": "Dunsparce",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "dummisel",
-            "en": "dunsparce"
-          }
-        },
-        {
-          "rank": 15,
+          "rank": 4,
           "dex": 105,
           "name": "Marowak",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "marowak_alolan",
+          "score": 93.5,
+          "forms": [
+            "marowak_alolan",
+            "marowak_alolan_shadow"
+          ],
           "names": {
             "de": "knogga",
             "en": "marowak"
           }
         },
         {
-          "rank": 16,
-          "dex": 417,
-          "name": "Pachirisu",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "rank": 5,
+          "dex": 38,
+          "name": "Ninetales",
+          "speciesId": "ninetales_alolan",
+          "score": 93.4,
+          "forms": [
+            "ninetales_alolan",
+            "ninetales_alolan_shadow"
+          ],
           "names": {
-            "de": "pachirisu",
-            "en": "pachirisu"
+            "de": "vulnona",
+            "en": "ninetales"
+          }
+        },
+        {
+          "rank": 6,
+          "dex": 680,
+          "name": "Doublade",
+          "speciesId": "doublade",
+          "score": 93.2,
+          "forms": [
+            "doublade"
+          ],
+          "names": {
+            "de": "duokles",
+            "en": "doublade"
+          }
+        },
+        {
+          "rank": 7,
+          "dex": 699,
+          "name": "Aurorus",
+          "speciesId": "aurorus",
+          "score": 92.6,
+          "forms": [
+            "aurorus",
+            "aurorus_shadow"
+          ],
+          "names": {
+            "de": "amagarga",
+            "en": "aurorus"
+          }
+        },
+        {
+          "rank": 8,
+          "dex": 143,
+          "name": "Snorlax",
+          "speciesId": "snorlax",
+          "score": 92.6,
+          "forms": [
+            "snorlax",
+            "snorlax_shadow"
+          ],
+          "names": {
+            "de": "relaxo",
+            "en": "snorlax"
+          }
+        },
+        {
+          "rank": 9,
+          "dex": 668,
+          "name": "Pyroar",
+          "speciesId": "pyroar",
+          "score": 92.4,
+          "forms": [
+            "pyroar"
+          ],
+          "names": {
+            "de": "pyroleo",
+            "en": "pyroar"
+          }
+        },
+        {
+          "rank": 10,
+          "dex": 681,
+          "name": "Aegislash",
+          "speciesId": "aegislash_shield",
+          "score": 92.2,
+          "forms": [
+            "aegislash_shield"
+          ],
+          "names": {
+            "de": "durengard",
+            "en": "aegislash"
+          }
+        },
+        {
+          "rank": 11,
+          "dex": 442,
+          "name": "Spiritomb",
+          "speciesId": "spiritomb",
+          "score": 92.2,
+          "forms": [
+            "spiritomb"
+          ],
+          "names": {
+            "de": "kryppuk",
+            "en": "spiritomb"
+          }
+        },
+        {
+          "rank": 12,
+          "dex": 603,
+          "name": "Eelektrik",
+          "speciesId": "eelektrik",
+          "score": 91.8,
+          "forms": [
+            "eelektrik"
+          ],
+          "names": {
+            "de": "zapplalek",
+            "en": "eelektrik"
+          }
+        },
+        {
+          "rank": 13,
+          "dex": 288,
+          "name": "Vigoroth",
+          "speciesId": "vigoroth_shadow",
+          "score": 91.6,
+          "forms": [
+            "vigoroth_shadow",
+            "vigoroth"
+          ],
+          "names": {
+            "de": "muntier",
+            "en": "vigoroth"
+          }
+        },
+        {
+          "rank": 14,
+          "dex": 162,
+          "name": "Furret",
+          "speciesId": "furret",
+          "score": 91.2,
+          "forms": [
+            "furret"
+          ],
+          "names": {
+            "de": "wiesenior",
+            "en": "furret"
+          }
+        },
+        {
+          "rank": 15,
+          "dex": 975,
+          "name": "Cetitan",
+          "speciesId": "cetitan",
+          "score": 90.8,
+          "forms": [
+            "cetitan"
+          ],
+          "names": {
+            "de": "kolowal",
+            "en": "cetitan"
+          }
+        },
+        {
+          "rank": 16,
+          "dex": 667,
+          "name": "Litleo",
+          "speciesId": "litleo",
+          "score": 90.8,
+          "forms": [
+            "litleo"
+          ],
+          "names": {
+            "de": "leufeo",
+            "en": "litleo"
           }
         },
         {
           "rank": 17,
           "dex": 463,
           "name": "Lickilicky",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "lickilicky",
+          "score": 90.7,
+          "forms": [
+            "lickilicky"
+          ],
           "names": {
             "de": "schlurplek",
             "en": "lickilicky"
@@ -1345,107 +2107,129 @@
         },
         {
           "rank": 18,
-          "dex": 603,
-          "name": "Eelektrik",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "dex": 417,
+          "name": "Pachirisu",
+          "speciesId": "pachirisu",
+          "score": 90.5,
+          "forms": [
+            "pachirisu"
+          ],
           "names": {
-            "de": "zapplalek",
-            "en": "eelektrik"
+            "de": "pachirisu",
+            "en": "pachirisu"
           }
         },
         {
           "rank": 19,
+          "dex": 206,
+          "name": "Dunsparce",
+          "speciesId": "dunsparce",
+          "score": 90.4,
+          "forms": [
+            "dunsparce"
+          ],
+          "names": {
+            "de": "dummisel",
+            "en": "dunsparce"
+          }
+        },
+        {
+          "rank": 20,
+          "dex": 478,
+          "name": "Froslass",
+          "speciesId": "froslass",
+          "score": 90,
+          "forms": [
+            "froslass",
+            "froslass_shadow"
+          ],
+          "names": {
+            "de": "frosdedje",
+            "en": "froslass"
+          }
+        },
+        {
+          "rank": 21,
           "dex": 131,
           "name": "Lapras",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "lapras",
+          "score": 90,
+          "forms": [
+            "lapras",
+            "lapras_shadow"
+          ],
           "names": {
             "de": "lapras",
             "en": "lapras"
           }
         },
         {
-          "rank": 20,
+          "rank": 22,
           "dex": 939,
           "name": "Bellibolt",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "bellibolt",
+          "score": 89.9,
+          "forms": [
+            "bellibolt"
+          ],
           "names": {
             "de": "wampitz",
             "en": "bellibolt"
           }
         },
         {
-          "rank": 21,
-          "dex": 442,
-          "name": "Spiritomb",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "kryppuk",
-            "en": "spiritomb"
-          }
-        },
-        {
-          "rank": 22,
-          "dex": 365,
-          "name": "Walrein",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "walraisa",
-            "en": "walrein"
-          }
-        },
-        {
           "rank": 23,
-          "dex": 681,
-          "name": "Aegislash",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "dex": 6,
+          "name": "Charizard",
+          "speciesId": "charizard_shadow",
+          "score": 89.8,
+          "forms": [
+            "charizard_shadow",
+            "charizard"
+          ],
           "names": {
-            "de": "durengard",
-            "en": "aegislash"
+            "de": "glurak",
+            "en": "charizard"
           }
         },
         {
           "rank": 24,
-          "dex": 222,
-          "name": "Corsola",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "dex": 849,
+          "name": "Toxtricity",
+          "speciesId": "toxtricity",
+          "score": 89.7,
+          "forms": [
+            "toxtricity"
+          ],
           "names": {
-            "de": "corasonn",
-            "en": "corsola"
+            "de": "riffex",
+            "en": "toxtricity"
           }
         },
         {
           "rank": 25,
-          "dex": 241,
-          "name": "Miltank",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "dex": 806,
+          "name": "Blacephalon",
+          "speciesId": "blacephalon",
+          "score": 89.3,
+          "forms": [
+            "blacephalon"
+          ],
           "names": {
-            "de": "miltank",
-            "en": "miltank"
+            "de": "kopplosio",
+            "en": "blacephalon"
           }
         },
         {
           "rank": 26,
           "dex": 53,
           "name": "Persian",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "persian_shadow",
+          "score": 89.2,
+          "forms": [
+            "persian_shadow",
+            "persian"
+          ],
           "names": {
             "de": "snobilikat",
             "en": "persian"
@@ -1453,435 +2237,85 @@
         },
         {
           "rank": 27,
-          "dex": 877,
-          "name": "Morpeko",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "dex": 365,
+          "name": "Walrein",
+          "speciesId": "walrein",
+          "score": 89.1,
+          "forms": [
+            "walrein",
+            "walrein_shadow"
+          ],
           "names": {
-            "de": "morpeko",
-            "en": "morpeko"
+            "de": "walraisa",
+            "en": "walrein"
           }
         },
         {
           "rank": 28,
-          "dex": 765,
-          "name": "Oranguru",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "dex": 222,
+          "name": "Corsola",
+          "speciesId": "corsola_galarian",
+          "score": 88.9,
+          "forms": [
+            "corsola_galarian"
+          ],
           "names": {
-            "de": "kommandutan",
-            "en": "oranguru"
+            "de": "corasonn",
+            "en": "corsola"
           }
         },
         {
           "rank": 29,
-          "dex": 6,
-          "name": "Charizard",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "dex": 125,
+          "name": "Electabuzz",
+          "speciesId": "electabuzz_shadow",
+          "score": 88.8,
+          "forms": [
+            "electabuzz_shadow",
+            "electabuzz"
+          ],
           "names": {
-            "de": "glurak",
-            "en": "charizard"
+            "de": "elektek",
+            "en": "electabuzz"
           }
         },
         {
           "rank": 30,
-          "dex": 221,
-          "name": "Piloswine",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "dex": 241,
+          "name": "Miltank",
+          "speciesId": "miltank",
+          "score": 88.6,
+          "forms": [
+            "miltank"
+          ],
           "names": {
-            "de": "keifel",
-            "en": "piloswine"
+            "de": "miltank",
+            "en": "miltank"
           }
         }
       ]
     },
-    "mega-10000-10000": {
-      "id": "mega-10000-10000",
-      "name": "Mega Master",
-      "cpCap": null,
-      "window": null,
-      "species": [
-        {
-          "rank": 1,
-          "dex": 382,
-          "name": "Kyogre",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "kyogre",
-            "en": "kyogre"
-          }
-        },
-        {
-          "rank": 2,
-          "dex": 484,
-          "name": "Palkia",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "palkia",
-            "en": "palkia"
-          }
-        },
-        {
-          "rank": 3,
-          "dex": 130,
-          "name": "Gyarados",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "garados",
-            "en": "gyarados"
-          }
-        },
-        {
-          "rank": 4,
-          "dex": 445,
-          "name": "Garchomp",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "knakrack",
-            "en": "garchomp"
-          }
-        },
-        {
-          "rank": 5,
-          "dex": 888,
-          "name": "Zacian",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "zacian",
-            "en": "zacian"
-          }
-        },
-        {
-          "rank": 6,
-          "dex": 149,
-          "name": "Dragonite",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "dragoran",
-            "en": "dragonite"
-          }
-        },
-        {
-          "rank": 7,
-          "dex": 384,
-          "name": "Rayquaza",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "rayquaza",
-            "en": "rayquaza"
-          }
-        },
-        {
-          "rank": 8,
-          "dex": 383,
-          "name": "Groudon",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "groudon",
-            "en": "groudon"
-          }
-        },
-        {
-          "rank": 9,
-          "dex": 483,
-          "name": "Dialga",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "dialga",
-            "en": "dialga"
-          }
-        },
-        {
-          "rank": 10,
-          "dex": 150,
-          "name": "Mewtwo",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "mewtu",
-            "en": "mewtwo"
-          }
-        },
-        {
-          "rank": 11,
-          "dex": 646,
-          "name": "Kyurem",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "kyurem",
-            "en": "kyurem"
-          }
-        },
-        {
-          "rank": 12,
-          "dex": 376,
-          "name": "Metagross",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "metagross",
-            "en": "metagross"
-          }
-        },
-        {
-          "rank": 13,
-          "dex": 248,
-          "name": "Tyranitar",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "despotar",
-            "en": "tyranitar"
-          }
-        },
-        {
-          "rank": 14,
-          "dex": 249,
-          "name": "Lugia",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "lugia",
-            "en": "lugia"
-          }
-        },
-        {
-          "rank": 15,
-          "dex": 792,
-          "name": "Lunala",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "lunala",
-            "en": "lunala"
-          }
-        },
-        {
-          "rank": 16,
-          "dex": 380,
-          "name": "Latias",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "latias",
-            "en": "latias"
-          }
-        },
-        {
-          "rank": 17,
-          "dex": 381,
-          "name": "Latios",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "latios",
-            "en": "latios"
-          }
-        },
-        {
-          "rank": 18,
-          "dex": 652,
-          "name": "Chesnaught",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "brigaron",
-            "en": "chesnaught"
-          }
-        },
-        {
-          "rank": 19,
-          "dex": 214,
-          "name": "Heracross",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "skaraborn",
-            "en": "heracross"
-          }
-        },
-        {
-          "rank": 20,
-          "dex": 260,
-          "name": "Swampert",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "sumpex",
-            "en": "swampert"
-          }
-        },
-        {
-          "rank": 21,
-          "dex": 373,
-          "name": "Salamence",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "brutalanda",
-            "en": "salamence"
-          }
-        },
-        {
-          "rank": 22,
-          "dex": 250,
-          "name": "Ho-Oh",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "ho-oh",
-            "en": "ho-oh"
-          }
-        },
-        {
-          "rank": 23,
-          "dex": 655,
-          "name": "Delphox",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "fennexis",
-            "en": "delphox"
-          }
-        },
-        {
-          "rank": 24,
-          "dex": 306,
-          "name": "Aggron",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "stolloss",
-            "en": "aggron"
-          }
-        },
-        {
-          "rank": 25,
-          "dex": 36,
-          "name": "Clefable",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "pixi",
-            "en": "clefable"
-          }
-        },
-        {
-          "rank": 26,
-          "dex": 80,
-          "name": "Slowbro",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "lahmus",
-            "en": "slowbro"
-          }
-        },
-        {
-          "rank": 27,
-          "dex": 6,
-          "name": "Charizard",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "glurak",
-            "en": "charizard"
-          }
-        },
-        {
-          "rank": 28,
-          "dex": 730,
-          "name": "Primarina",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "primarene",
-            "en": "primarina"
-          }
-        },
-        {
-          "rank": 29,
-          "dex": 791,
-          "name": "Solgaleo",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "solgaleo",
-            "en": "solgaleo"
-          }
-        },
-        {
-          "rank": 30,
-          "dex": 212,
-          "name": "Scizor",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
-          "names": {
-            "de": "scherox",
-            "en": "scizor"
-          }
-        }
-      ]
-    },
-    "mega-1500-1500": {
-      "id": "mega-1500-1500",
-      "name": "Mega Great (Dec 29)",
+    "mega-1500": {
+      "id": "mega-1500",
+      "name": "Mega Great League",
       "cpCap": 1500,
-      "window": null,
+      "window": {
+        "eventName": "Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations",
+        "start": "2027-02-23T21:00:00.000Z",
+        "end": "2027-03-02T21:00:00.000Z"
+      },
       "species": [
         {
           "rank": 1,
           "dex": 302,
           "name": "Sableye",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "sableye_mega",
+          "score": 94.2,
+          "forms": [
+            "sableye_mega",
+            "sableye_shadow",
+            "sableye"
+          ],
           "names": {
             "de": "zobiris",
             "en": "sableye"
@@ -1891,9 +2325,11 @@
           "rank": 2,
           "dex": 809,
           "name": "Melmetal",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "melmetal",
+          "score": 93.9,
+          "forms": [
+            "melmetal"
+          ],
           "names": {
             "de": "melmetal",
             "en": "melmetal"
@@ -1903,9 +2339,11 @@
           "rank": 3,
           "dex": 778,
           "name": "Mimikyu",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "mimikyu",
+          "score": 93.5,
+          "forms": [
+            "mimikyu"
+          ],
           "names": {
             "de": "mimigma",
             "en": "mimikyu"
@@ -1915,9 +2353,12 @@
           "rank": 4,
           "dex": 36,
           "name": "Clefable",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "clefable",
+          "score": 92.5,
+          "forms": [
+            "clefable",
+            "clefable_mega"
+          ],
           "names": {
             "de": "pixi",
             "en": "clefable"
@@ -1927,9 +2368,11 @@
           "rank": 5,
           "dex": 845,
           "name": "Cramorant",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "cramorant",
+          "score": 92.4,
+          "forms": [
+            "cramorant"
+          ],
           "names": {
             "de": "urgl",
             "en": "cramorant"
@@ -1939,9 +2382,14 @@
           "rank": 6,
           "dex": 38,
           "name": "Ninetales",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "ninetales_shadow",
+          "score": 92.4,
+          "forms": [
+            "ninetales_shadow",
+            "ninetales",
+            "ninetales_alolan",
+            "ninetales_alolan_shadow"
+          ],
           "names": {
             "de": "vulnona",
             "en": "ninetales"
@@ -1951,9 +2399,12 @@
           "rank": 7,
           "dex": 195,
           "name": "Quagsire",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "quagsire",
+          "score": 92.3,
+          "forms": [
+            "quagsire",
+            "quagsire_shadow"
+          ],
           "names": {
             "de": "morlord",
             "en": "quagsire"
@@ -1963,9 +2414,12 @@
           "rank": 8,
           "dex": 334,
           "name": "Altaria",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "altaria",
+          "score": 92,
+          "forms": [
+            "altaria",
+            "altaria_shadow"
+          ],
           "names": {
             "de": "altaria",
             "en": "altaria"
@@ -1975,9 +2429,11 @@
           "rank": 9,
           "dex": 671,
           "name": "Florges",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "florges",
+          "score": 92,
+          "forms": [
+            "florges"
+          ],
           "names": {
             "de": "florges",
             "en": "florges"
@@ -1987,9 +2443,11 @@
           "rank": 10,
           "dex": 428,
           "name": "Lopunny",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "lopunny",
+          "score": 91.8,
+          "forms": [
+            "lopunny"
+          ],
           "names": {
             "de": "schlapor",
             "en": "lopunny"
@@ -1999,9 +2457,11 @@
           "rank": 11,
           "dex": 959,
           "name": "Tinkaton",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "tinkaton",
+          "score": 91.7,
+          "forms": [
+            "tinkaton"
+          ],
           "names": {
             "de": "granforgita",
             "en": "tinkaton"
@@ -2011,9 +2471,11 @@
           "rank": 12,
           "dex": 222,
           "name": "Corsola",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "corsola_galarian",
+          "score": 91.5,
+          "forms": [
+            "corsola_galarian"
+          ],
           "names": {
             "de": "corasonn",
             "en": "corsola"
@@ -2023,9 +2485,12 @@
           "rank": 13,
           "dex": 823,
           "name": "Corviknight",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "corviknight",
+          "score": 91.5,
+          "forms": [
+            "corviknight",
+            "corviknight_shadow"
+          ],
           "names": {
             "de": "krarmor",
             "en": "corviknight"
@@ -2035,9 +2500,11 @@
           "rank": 14,
           "dex": 980,
           "name": "Clodsire",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "clodsire",
+          "score": 91.4,
+          "forms": [
+            "clodsire"
+          ],
           "names": {
             "de": "suelord",
             "en": "clodsire"
@@ -2047,9 +2514,12 @@
           "rank": 15,
           "dex": 635,
           "name": "Hydreigon",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "hydreigon_shadow",
+          "score": 91.4,
+          "forms": [
+            "hydreigon_shadow",
+            "hydreigon"
+          ],
           "names": {
             "de": "trikephalo",
             "en": "hydreigon"
@@ -2059,9 +2529,12 @@
           "rank": 16,
           "dex": 288,
           "name": "Vigoroth",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "vigoroth",
+          "score": 91.3,
+          "forms": [
+            "vigoroth",
+            "vigoroth_shadow"
+          ],
           "names": {
             "de": "muntier",
             "en": "vigoroth"
@@ -2071,9 +2544,14 @@
           "rank": 17,
           "dex": 105,
           "name": "Marowak",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "marowak",
+          "score": 91.2,
+          "forms": [
+            "marowak",
+            "marowak_shadow",
+            "marowak_alolan",
+            "marowak_alolan_shadow"
+          ],
           "names": {
             "de": "knogga",
             "en": "marowak"
@@ -2083,9 +2561,11 @@
           "rank": 18,
           "dex": 799,
           "name": "Guzzlord",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "guzzlord",
+          "score": 90.8,
+          "forms": [
+            "guzzlord"
+          ],
           "names": {
             "de": "schlingking",
             "en": "guzzlord"
@@ -2095,9 +2575,11 @@
           "rank": 19,
           "dex": 748,
           "name": "Toxapex",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "toxapex",
+          "score": 90.7,
+          "forms": [
+            "toxapex"
+          ],
           "names": {
             "de": "aggrostella",
             "en": "toxapex"
@@ -2107,9 +2589,12 @@
           "rank": 20,
           "dex": 752,
           "name": "Araquanid",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "araquanid",
+          "score": 90.6,
+          "forms": [
+            "araquanid",
+            "araquanid_shadow"
+          ],
           "names": {
             "de": "aranestro",
             "en": "araquanid"
@@ -2119,9 +2604,11 @@
           "rank": 21,
           "dex": 184,
           "name": "Azumarill",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "azumarill",
+          "score": 90.6,
+          "forms": [
+            "azumarill"
+          ],
           "names": {
             "de": "azumarill",
             "en": "azumarill"
@@ -2131,9 +2618,11 @@
           "rank": 22,
           "dex": 22,
           "name": "Fearow",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "fearow",
+          "score": 90.5,
+          "forms": [
+            "fearow"
+          ],
           "names": {
             "de": "ibitak",
             "en": "fearow"
@@ -2143,9 +2632,11 @@
           "rank": 23,
           "dex": 593,
           "name": "Jellicent",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "jellicent",
+          "score": 90.5,
+          "forms": [
+            "jellicent"
+          ],
           "names": {
             "de": "apoquallyp",
             "en": "jellicent"
@@ -2155,9 +2646,11 @@
           "rank": 24,
           "dex": 812,
           "name": "Rillaboom",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "rillaboom",
+          "score": 90.5,
+          "forms": [
+            "rillaboom"
+          ],
           "names": {
             "de": "gortrom",
             "en": "rillaboom"
@@ -2167,9 +2660,12 @@
           "rank": 25,
           "dex": 618,
           "name": "Stunfisk",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "stunfisk",
+          "score": 90.4,
+          "forms": [
+            "stunfisk",
+            "stunfisk_galarian"
+          ],
           "names": {
             "de": "flunschlik",
             "en": "stunfisk"
@@ -2179,9 +2675,11 @@
           "rank": 26,
           "dex": 197,
           "name": "Umbreon",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "umbreon",
+          "score": 90.4,
+          "forms": [
+            "umbreon"
+          ],
           "names": {
             "de": "nachtara",
             "en": "umbreon"
@@ -2191,9 +2689,12 @@
           "rank": 27,
           "dex": 395,
           "name": "Empoleon",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "empoleon",
+          "score": 90.2,
+          "forms": [
+            "empoleon",
+            "empoleon_shadow"
+          ],
           "names": {
             "de": "impoleon",
             "en": "empoleon"
@@ -2203,9 +2704,12 @@
           "rank": 28,
           "dex": 737,
           "name": "Charjabug",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "charjabug",
+          "score": 90.1,
+          "forms": [
+            "charjabug",
+            "charjabug_shadow"
+          ],
           "names": {
             "de": "akkup",
             "en": "charjabug"
@@ -2215,9 +2719,11 @@
           "rank": 29,
           "dex": 206,
           "name": "Dunsparce",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "dunsparce",
+          "score": 90.1,
+          "forms": [
+            "dunsparce"
+          ],
           "names": {
             "de": "dummisel",
             "en": "dunsparce"
@@ -2227,9 +2733,13 @@
           "rank": 30,
           "dex": 687,
           "name": "Malamar",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "malamar_mega",
+          "score": 90.1,
+          "forms": [
+            "malamar_mega",
+            "malamar_shadow",
+            "malamar"
+          ],
           "names": {
             "de": "calamanero",
             "en": "malamar"
@@ -2237,19 +2747,25 @@
         }
       ]
     },
-    "mega-2500-2500": {
-      "id": "mega-2500-2500",
-      "name": "Mega Ultra (Dec 29)",
+    "mega-2500": {
+      "id": "mega-2500",
+      "name": "Mega Ultra League",
       "cpCap": 2500,
-      "window": null,
+      "window": {
+        "eventName": "Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations",
+        "start": "2027-02-23T21:00:00.000Z",
+        "end": "2027-03-02T21:00:00.000Z"
+      },
       "species": [
         {
           "rank": 1,
           "dex": 959,
           "name": "Tinkaton",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "tinkaton",
+          "score": 95.6,
+          "forms": [
+            "tinkaton"
+          ],
           "names": {
             "de": "granforgita",
             "en": "tinkaton"
@@ -2259,9 +2775,12 @@
           "rank": 2,
           "dex": 36,
           "name": "Clefable",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "clefable",
+          "score": 93.7,
+          "forms": [
+            "clefable",
+            "clefable_mega"
+          ],
           "names": {
             "de": "pixi",
             "en": "clefable"
@@ -2271,9 +2790,12 @@
           "rank": 3,
           "dex": 823,
           "name": "Corviknight",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "corviknight",
+          "score": 93.6,
+          "forms": [
+            "corviknight",
+            "corviknight_shadow"
+          ],
           "names": {
             "de": "krarmor",
             "en": "corviknight"
@@ -2283,9 +2805,12 @@
           "rank": 4,
           "dex": 89,
           "name": "Muk",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "muk_alolan",
+          "score": 93.1,
+          "forms": [
+            "muk_alolan",
+            "muk_alolan_shadow"
+          ],
           "names": {
             "de": "sleimok",
             "en": "muk"
@@ -2295,9 +2820,11 @@
           "rank": 5,
           "dex": 671,
           "name": "Florges",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "florges",
+          "score": 93,
+          "forms": [
+            "florges"
+          ],
           "names": {
             "de": "florges",
             "en": "florges"
@@ -2307,9 +2834,11 @@
           "rank": 6,
           "dex": 718,
           "name": "Zygarde",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "zygarde_complete",
+          "score": 93,
+          "forms": [
+            "zygarde_complete"
+          ],
           "names": {
             "de": "zygarde",
             "en": "zygarde"
@@ -2319,9 +2848,11 @@
           "rank": 7,
           "dex": 778,
           "name": "Mimikyu",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "mimikyu",
+          "score": 92.2,
+          "forms": [
+            "mimikyu"
+          ],
           "names": {
             "de": "mimigma",
             "en": "mimikyu"
@@ -2331,9 +2862,12 @@
           "rank": 8,
           "dex": 160,
           "name": "Feraligatr",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "feraligatr",
+          "score": 92.1,
+          "forms": [
+            "feraligatr",
+            "feraligatr_shadow"
+          ],
           "names": {
             "de": "impergator",
             "en": "feraligatr"
@@ -2343,9 +2877,11 @@
           "rank": 9,
           "dex": 640,
           "name": "Virizion",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "virizion",
+          "score": 91.9,
+          "forms": [
+            "virizion"
+          ],
           "names": {
             "de": "viridium",
             "en": "virizion"
@@ -2355,9 +2891,12 @@
           "rank": 10,
           "dex": 395,
           "name": "Empoleon",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "empoleon",
+          "score": 91.8,
+          "forms": [
+            "empoleon",
+            "empoleon_shadow"
+          ],
           "names": {
             "de": "impoleon",
             "en": "empoleon"
@@ -2367,9 +2906,11 @@
           "rank": 11,
           "dex": 537,
           "name": "Seismitoad",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "seismitoad",
+          "score": 91.7,
+          "forms": [
+            "seismitoad"
+          ],
           "names": {
             "de": "branawarz",
             "en": "seismitoad"
@@ -2379,9 +2920,11 @@
           "rank": 12,
           "dex": 799,
           "name": "Guzzlord",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "guzzlord",
+          "score": 91.6,
+          "forms": [
+            "guzzlord"
+          ],
           "names": {
             "de": "schlingking",
             "en": "guzzlord"
@@ -2391,9 +2934,11 @@
           "rank": 13,
           "dex": 146,
           "name": "Moltres",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "moltres_galarian",
+          "score": 91.6,
+          "forms": [
+            "moltres_galarian"
+          ],
           "names": {
             "de": "lavados",
             "en": "moltres"
@@ -2403,9 +2948,13 @@
           "rank": 14,
           "dex": 487,
           "name": "Giratina",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "giratina_altered",
+          "score": 91.5,
+          "forms": [
+            "giratina_altered",
+            "giratina_altered_shadow",
+            "giratina_origin"
+          ],
           "names": {
             "de": "giratina",
             "en": "giratina"
@@ -2415,9 +2964,11 @@
           "rank": 15,
           "dex": 911,
           "name": "Skeledirge",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "skeledirge",
+          "score": 91.4,
+          "forms": [
+            "skeledirge"
+          ],
           "names": {
             "de": "skelokrok",
             "en": "skeledirge"
@@ -2427,9 +2978,12 @@
           "rank": 16,
           "dex": 143,
           "name": "Snorlax",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "snorlax_shadow",
+          "score": 91.3,
+          "forms": [
+            "snorlax_shadow",
+            "snorlax"
+          ],
           "names": {
             "de": "relaxo",
             "en": "snorlax"
@@ -2439,9 +2993,11 @@
           "rank": 17,
           "dex": 812,
           "name": "Rillaboom",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "rillaboom",
+          "score": 91.1,
+          "forms": [
+            "rillaboom"
+          ],
           "names": {
             "de": "gortrom",
             "en": "rillaboom"
@@ -2451,9 +3007,12 @@
           "rank": 18,
           "dex": 181,
           "name": "Ampharos",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "ampharos",
+          "score": 91,
+          "forms": [
+            "ampharos",
+            "ampharos_shadow"
+          ],
           "names": {
             "de": "ampharos",
             "en": "ampharos"
@@ -2463,9 +3022,11 @@
           "rank": 19,
           "dex": 593,
           "name": "Jellicent",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "jellicent",
+          "score": 90.9,
+          "forms": [
+            "jellicent"
+          ],
           "names": {
             "de": "apoquallyp",
             "en": "jellicent"
@@ -2475,9 +3036,14 @@
           "rank": 20,
           "dex": 38,
           "name": "Ninetales",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "ninetales_alolan",
+          "score": 90.9,
+          "forms": [
+            "ninetales_alolan",
+            "ninetales_alolan_shadow",
+            "ninetales",
+            "ninetales_shadow"
+          ],
           "names": {
             "de": "vulnona",
             "en": "ninetales"
@@ -2487,9 +3053,11 @@
           "rank": 21,
           "dex": 845,
           "name": "Cramorant",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "cramorant",
+          "score": 90.7,
+          "forms": [
+            "cramorant"
+          ],
           "names": {
             "de": "urgl",
             "en": "cramorant"
@@ -2499,9 +3067,13 @@
           "rank": 22,
           "dex": 658,
           "name": "Greninja",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "greninja_shadow",
+          "score": 90.6,
+          "forms": [
+            "greninja_shadow",
+            "greninja_mega",
+            "greninja"
+          ],
           "names": {
             "de": "quajutsu",
             "en": "greninja"
@@ -2511,9 +3083,12 @@
           "rank": 23,
           "dex": 477,
           "name": "Dusknoir",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "dusknoir",
+          "score": 90.4,
+          "forms": [
+            "dusknoir",
+            "dusknoir_shadow"
+          ],
           "names": {
             "de": "zwirrfinst",
             "en": "dusknoir"
@@ -2523,9 +3098,12 @@
           "rank": 24,
           "dex": 131,
           "name": "Lapras",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "lapras",
+          "score": 90.4,
+          "forms": [
+            "lapras",
+            "lapras_shadow"
+          ],
           "names": {
             "de": "lapras",
             "en": "lapras"
@@ -2535,9 +3113,11 @@
           "rank": 25,
           "dex": 809,
           "name": "Melmetal",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "melmetal",
+          "score": 90.4,
+          "forms": [
+            "melmetal"
+          ],
           "names": {
             "de": "melmetal",
             "en": "melmetal"
@@ -2547,9 +3127,12 @@
           "rank": 26,
           "dex": 365,
           "name": "Walrein",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "walrein_shadow",
+          "score": 90.4,
+          "forms": [
+            "walrein_shadow",
+            "walrein"
+          ],
           "names": {
             "de": "walraisa",
             "en": "walrein"
@@ -2559,9 +3142,12 @@
           "rank": 27,
           "dex": 157,
           "name": "Typhlosion",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "typhlosion",
+          "score": 90.2,
+          "forms": [
+            "typhlosion",
+            "typhlosion_shadow"
+          ],
           "names": {
             "de": "tornupto",
             "en": "typhlosion"
@@ -2571,9 +3157,12 @@
           "rank": 28,
           "dex": 635,
           "name": "Hydreigon",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "hydreigon_shadow",
+          "score": 90.1,
+          "forms": [
+            "hydreigon_shadow",
+            "hydreigon"
+          ],
           "names": {
             "de": "trikephalo",
             "en": "hydreigon"
@@ -2583,9 +3172,12 @@
           "rank": 29,
           "dex": 488,
           "name": "Cresselia",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "cresselia",
+          "score": 90,
+          "forms": [
+            "cresselia",
+            "cresselia_shadow"
+          ],
           "names": {
             "de": "cresselia",
             "en": "cresselia"
@@ -2595,12 +3187,456 @@
           "rank": 30,
           "dex": 977,
           "name": "Dondozo",
-          "speciesId": null,
-          "score": null,
-          "forms": null,
+          "speciesId": "dondozo",
+          "score": 90,
+          "forms": [
+            "dondozo"
+          ],
           "names": {
             "de": "heerashai",
             "en": "dondozo"
+          }
+        }
+      ]
+    },
+    "catch-1500": {
+      "id": "catch-1500",
+      "name": "Catch Cup",
+      "cpCap": 1500,
+      "window": {
+        "eventName": "Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations",
+        "start": "2027-02-23T21:00:00.000Z",
+        "end": "2027-03-02T21:00:00.000Z"
+      },
+      "species": [
+        {
+          "rank": 1,
+          "dex": 630,
+          "name": "Mandibuzz",
+          "speciesId": "mandibuzz",
+          "score": 94.8,
+          "forms": [
+            "mandibuzz"
+          ],
+          "names": {
+            "de": "grypheldis",
+            "en": "mandibuzz"
+          }
+        },
+        {
+          "rank": 2,
+          "dex": 687,
+          "name": "Malamar",
+          "speciesId": "malamar_shadow",
+          "score": 91.7,
+          "forms": [
+            "malamar_shadow",
+            "malamar"
+          ],
+          "names": {
+            "de": "calamanero",
+            "en": "malamar"
+          }
+        },
+        {
+          "rank": 3,
+          "dex": 877,
+          "name": "Morpeko",
+          "speciesId": "morpeko_full_belly",
+          "score": 91.1,
+          "forms": [
+            "morpeko_full_belly"
+          ],
+          "names": {
+            "de": "morpeko",
+            "en": "morpeko"
+          }
+        },
+        {
+          "rank": 4,
+          "dex": 477,
+          "name": "Dusknoir",
+          "speciesId": "dusknoir_shadow",
+          "score": 90.5,
+          "forms": [
+            "dusknoir_shadow",
+            "dusknoir"
+          ],
+          "names": {
+            "de": "zwirrfinst",
+            "en": "dusknoir"
+          }
+        },
+        {
+          "rank": 5,
+          "dex": 980,
+          "name": "Clodsire",
+          "speciesId": "clodsire",
+          "score": 90.2,
+          "forms": [
+            "clodsire"
+          ],
+          "names": {
+            "de": "suelord",
+            "en": "clodsire"
+          }
+        },
+        {
+          "rank": 6,
+          "dex": 675,
+          "name": "Pangoro",
+          "speciesId": "pangoro",
+          "score": 90.2,
+          "forms": [
+            "pangoro"
+          ],
+          "names": {
+            "de": "pandagro",
+            "en": "pangoro"
+          }
+        },
+        {
+          "rank": 7,
+          "dex": 67,
+          "name": "Machoke",
+          "speciesId": "machoke_shadow",
+          "score": 90.1,
+          "forms": [
+            "machoke_shadow",
+            "machoke"
+          ],
+          "names": {
+            "de": "maschock",
+            "en": "machoke"
+          }
+        },
+        {
+          "rank": 8,
+          "dex": 452,
+          "name": "Drapion",
+          "speciesId": "drapion_shadow",
+          "score": 89.7,
+          "forms": [
+            "drapion_shadow",
+            "drapion"
+          ],
+          "names": {
+            "de": "piondragi",
+            "en": "drapion"
+          }
+        },
+        {
+          "rank": 9,
+          "dex": 777,
+          "name": "Togedemaru",
+          "speciesId": "togedemaru",
+          "score": 89.6,
+          "forms": [
+            "togedemaru"
+          ],
+          "names": {
+            "de": "togedemaru",
+            "en": "togedemaru"
+          }
+        },
+        {
+          "rank": 10,
+          "dex": 823,
+          "name": "Corviknight",
+          "speciesId": "corviknight",
+          "score": 89.5,
+          "forms": [
+            "corviknight"
+          ],
+          "names": {
+            "de": "krarmor",
+            "en": "corviknight"
+          }
+        },
+        {
+          "rank": 11,
+          "dex": 326,
+          "name": "Grumpig",
+          "speciesId": "grumpig",
+          "score": 89.1,
+          "forms": [
+            "grumpig",
+            "grumpig_shadow"
+          ],
+          "names": {
+            "de": "groink",
+            "en": "grumpig"
+          }
+        },
+        {
+          "rank": 12,
+          "dex": 189,
+          "name": "Jumpluff",
+          "speciesId": "jumpluff",
+          "score": 89,
+          "forms": [
+            "jumpluff"
+          ],
+          "names": {
+            "de": "papungha",
+            "en": "jumpluff"
+          }
+        },
+        {
+          "rank": 13,
+          "dex": 57,
+          "name": "Primeape",
+          "speciesId": "primeape",
+          "score": 88.8,
+          "forms": [
+            "primeape",
+            "primeape_shadow"
+          ],
+          "names": {
+            "de": "rasaff",
+            "en": "primeape"
+          }
+        },
+        {
+          "rank": 14,
+          "dex": 302,
+          "name": "Sableye",
+          "speciesId": "sableye",
+          "score": 88.6,
+          "forms": [
+            "sableye"
+          ],
+          "names": {
+            "de": "zobiris",
+            "en": "sableye"
+          }
+        },
+        {
+          "rank": 15,
+          "dex": 146,
+          "name": "Moltres",
+          "speciesId": "moltres_galarian",
+          "score": 88.4,
+          "forms": [
+            "moltres_galarian"
+          ],
+          "names": {
+            "de": "lavados",
+            "en": "moltres"
+          }
+        },
+        {
+          "rank": 16,
+          "dex": 979,
+          "name": "Annihilape",
+          "speciesId": "annihilape_shadow",
+          "score": 88.1,
+          "forms": [
+            "annihilape_shadow",
+            "annihilape"
+          ],
+          "names": {
+            "de": "epitaff",
+            "en": "annihilape"
+          }
+        },
+        {
+          "rank": 17,
+          "dex": 222,
+          "name": "Corsola",
+          "speciesId": "corsola_galarian",
+          "score": 88.1,
+          "forms": [
+            "corsola_galarian"
+          ],
+          "names": {
+            "de": "corasonn",
+            "en": "corsola"
+          }
+        },
+        {
+          "rank": 18,
+          "dex": 660,
+          "name": "Diggersby",
+          "speciesId": "diggersby",
+          "score": 87.7,
+          "forms": [
+            "diggersby"
+          ],
+          "names": {
+            "de": "grebbit",
+            "en": "diggersby"
+          }
+        },
+        {
+          "rank": 19,
+          "dex": 160,
+          "name": "Feraligatr",
+          "speciesId": "feraligatr",
+          "score": 87.7,
+          "forms": [
+            "feraligatr"
+          ],
+          "names": {
+            "de": "impergator",
+            "en": "feraligatr"
+          }
+        },
+        {
+          "rank": 20,
+          "dex": 587,
+          "name": "Emolga",
+          "speciesId": "emolga",
+          "score": 87.6,
+          "forms": [
+            "emolga"
+          ],
+          "names": {
+            "de": "emolga",
+            "en": "emolga"
+          }
+        },
+        {
+          "rank": 21,
+          "dex": 423,
+          "name": "Gastrodon",
+          "speciesId": "gastrodon",
+          "score": 87.6,
+          "forms": [
+            "gastrodon"
+          ],
+          "names": {
+            "de": "gastrodon",
+            "en": "gastrodon"
+          }
+        },
+        {
+          "rank": 22,
+          "dex": 768,
+          "name": "Golisopod",
+          "speciesId": "golisopod",
+          "score": 87.6,
+          "forms": [
+            "golisopod"
+          ],
+          "names": {
+            "de": "tectass",
+            "en": "golisopod"
+          }
+        },
+        {
+          "rank": 23,
+          "dex": 110,
+          "name": "Weezing",
+          "speciesId": "weezing_galarian_shadow",
+          "score": 87.6,
+          "forms": [
+            "weezing_galarian_shadow",
+            "weezing_galarian"
+          ],
+          "names": {
+            "de": "smogmog",
+            "en": "weezing"
+          }
+        },
+        {
+          "rank": 24,
+          "dex": 36,
+          "name": "Clefable",
+          "speciesId": "clefable",
+          "score": 87.4,
+          "forms": [
+            "clefable"
+          ],
+          "names": {
+            "de": "pixi",
+            "en": "clefable"
+          }
+        },
+        {
+          "rank": 25,
+          "dex": 618,
+          "name": "Stunfisk",
+          "speciesId": "stunfisk",
+          "score": 87.4,
+          "forms": [
+            "stunfisk",
+            "stunfisk_galarian"
+          ],
+          "names": {
+            "de": "flunschlik",
+            "en": "stunfisk"
+          }
+        },
+        {
+          "rank": 26,
+          "dex": 703,
+          "name": "Carbink",
+          "speciesId": "carbink",
+          "score": 87.3,
+          "forms": [
+            "carbink"
+          ],
+          "names": {
+            "de": "rocara",
+            "en": "carbink"
+          }
+        },
+        {
+          "rank": 27,
+          "dex": 162,
+          "name": "Furret",
+          "speciesId": "furret",
+          "score": 87.3,
+          "forms": [
+            "furret"
+          ],
+          "names": {
+            "de": "wiesenior",
+            "en": "furret"
+          }
+        },
+        {
+          "rank": 28,
+          "dex": 68,
+          "name": "Machamp",
+          "speciesId": "machamp_shadow",
+          "score": 87.2,
+          "forms": [
+            "machamp_shadow",
+            "machamp"
+          ],
+          "names": {
+            "de": "machomei",
+            "en": "machamp"
+          }
+        },
+        {
+          "rank": 29,
+          "dex": 184,
+          "name": "Azumarill",
+          "speciesId": "azumarill",
+          "score": 87.1,
+          "forms": [
+            "azumarill"
+          ],
+          "names": {
+            "de": "azumarill",
+            "en": "azumarill"
+          }
+        },
+        {
+          "rank": 30,
+          "dex": 131,
+          "name": "Lapras",
+          "speciesId": "lapras",
+          "score": 87.1,
+          "forms": [
+            "lapras"
+          ],
+          "names": {
+            "de": "lapras",
+            "en": "lapras"
           }
         }
       ]
