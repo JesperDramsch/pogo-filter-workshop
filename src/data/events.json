@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T14:01:53.203Z",
+  "fetchedAt": "2026-12-27T13:33:10.408Z",
   "feedHealth": {
     "status": "passing",
     "since": "2026-12-04T14:59:32.327Z"
@@ -525,23 +525,6 @@
       ]
     },
     {
-      "id": "raid-day-clone-special-raid-day-2026-12-19t00-00-00",
-      "title": "Clone Special Raid Day",
-      "category": "Raid Day",
-      "start": "2026-12-19T00:00:00",
-      "end": "2026-12-19T23:59:00",
-      "isLocalTime": true,
-      "venue": null,
-      "bonuses": [
-        "2× Stardust from Raid Battles",
-        "50% more XP from Raid Battles",
-        "Increased chance to get Rare Candy XL from Raid Battles",
-        "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
-        "Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. local time",
-        "Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST"
-      ]
-    },
-    {
       "id": "event-winter-holiday-2026-2026-12-22t10-00-00",
       "title": "Winter Holiday 2026",
       "category": "Event",
@@ -636,6 +619,25 @@
         "Open up to 50 Gifts per day",
         "Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs",
         "Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs"
+      ]
+    },
+    {
+      "id": "raid-day-froslass-super-mega-raid-day-2027-01-09t14-00-00",
+      "title": "Froslass Super Mega Raid Day",
+      "category": "Raid Day",
+      "start": "2027-01-09T14:00:00",
+      "end": "2027-01-09T17:00:00",
+      "isLocalTime": true,
+      "venue": null,
+      "bonuses": [
+        "An additional 5,000 Stardust from Super Mega Raids",
+        "An additional 5,000 XP from Super Mega Raids",
+        "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked",
+        "Increased chance of encountering Shiny Froslass from Super Mega Raids",
+        "Increased chance to get Rare Candy XL from Raid Battles",
+        "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
+        "Receive up to six free Raid Passes from spinning Gym Photo Discs",
+        "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST"
       ]
     }
   ]
