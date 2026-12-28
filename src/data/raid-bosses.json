@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T14:01:44.040Z",
+  "fetchedAt": "2026-12-28T16:54:00.684Z",
   "raids": {
     "mega": [
       {
@@ -673,6 +673,37 @@
           "seMoveTypes": [
             "grass",
             "electric"
+          ]
+        }
+      ]
+    },
+    {
+      "eventID": "max-mondays-2027-01-04",
+      "name": "Dynamax Roggenrola during Max Monday",
+      "eventType": "max-mondays",
+      "start": "2027-01-04T06:00:00.000",
+      "end": "2027-01-04T21:00:00.000",
+      "bosses": [
+        {
+          "id": "ROGGENROLA",
+          "form": "ROGGENROLA_NORMAL",
+          "names": {
+            "en": "Roggenrola"
+          },
+          "types": [
+            "rock"
+          ],
+          "resistorTypes": [
+            "fighting",
+            "ground",
+            "steel"
+          ],
+          "seMoveTypes": [
+            "fighting",
+            "ground",
+            "steel",
+            "water",
+            "grass"
           ]
         }
       ]

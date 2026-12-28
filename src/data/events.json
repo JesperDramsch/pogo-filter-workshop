@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T13:33:10.408Z",
+  "fetchedAt": "2026-12-28T16:54:06.503Z",
   "feedHealth": {
     "status": "passing",
     "since": "2026-12-04T14:59:32.327Z"
@@ -470,6 +470,13 @@
       "title": "Dynamax Roggenrola during Max Monday",
       "start": "2027-01-04T06:00:00",
       "end": "2027-01-04T21:00:00"
+    },
+    {
+      "id": "max|max-mondays-dynamax-slowpoke-during-max-monday-2027-01-11t06-00-00",
+      "kind": "max",
+      "title": "Dynamax Slowpoke during Max Monday",
+      "start": "2027-01-11T06:00:00",
+      "end": "2027-01-11T21:00:00"
     }
   ],
   "bonuses": [
@@ -564,9 +571,7 @@
       "isLocalTime": true,
       "venue": null,
       "bonuses": [
-        "Increased chance to encounter Shiny Abra",
-        "Shiny Aipom",
-        "and Shiny Popplio from Field Research and Timed Research"
+        "Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research"
       ]
     },
     {
