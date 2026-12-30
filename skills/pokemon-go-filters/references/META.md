@@ -1,6 +1,6 @@
 # Pokémon GO PvP Meta Reference — GENERATED, DO NOT HAND-EDIT
 
-- **Snapshot taken:** 2026-12-25T13:59:08.967Z
+- **Snapshot taken:** 2026-12-30T14:29:50.834Z
 - **Source:** pvpoke — https://github.com/pvpoke/pvpoke (MIT)
 - **Snapshot URL:** https://raw.githubusercontent.com/JesperDramsch/pogo-filter-workshop/main/src/data/pvp-rankings.json
 - **Depth:** top 30 per league, deduped by base dex
@@ -182,92 +182,6 @@ Ready-made filter — copy verbatim, this is the app's own output:
 
 ## Cups
 
-### Mega Master League `mega-10000`
-
-Window: 2027-02-23 → 2027-03-02 (Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations)
-
-CP cap: none (uncapped)
-
-| # | German | English | Dex | Ranked form | Score |
-|---:|---|---|---:|---|---:|
-| 1 | kyogre | kyogre | 382 | `kyogre_primal` | 99.5 |
-| 2 | palkia | palkia | 484 | `palkia_origin` | 94.9 |
-| 3 | garados | gyarados | 130 | `gyarados_mega` | 93.9 |
-| 4 | knakrack | garchomp | 445 | `garchomp_mega` | 93.2 |
-| 5 | zacian | zacian | 888 | `zacian_crowned_sword` | 93 |
-| 6 | dragoran | dragonite | 149 | `dragonite_mega` | 92.5 |
-| 7 | rayquaza | rayquaza | 384 | `rayquaza_mega` | 92.4 |
-| 8 | groudon | groudon | 383 | `groudon_primal` | 92.1 |
-| 9 | dialga | dialga | 483 | `dialga_origin` | 91.6 |
-| 10 | mewtu | mewtwo | 150 | `mewtwo_mega_y` | 90.8 |
-| 11 | kyurem | kyurem | 646 | `kyurem_white` | 90.1 |
-| 12 | metagross | metagross | 376 | `metagross_mega` | 89.7 |
-| 13 | despotar | tyranitar | 248 | `tyranitar_mega` | 89.6 |
-| 14 | lugia | lugia | 249 | — | 87.7 |
-| 15 | lunala | lunala | 792 | — | 87 |
-| 16 | latias | latias | 380 | `latias_mega` | 86.8 |
-| 17 | latios | latios | 381 | `latios_mega` | 85.9 |
-| 18 | brigaron | chesnaught | 652 | `chesnaught_mega` | 85.3 |
-| 19 | skaraborn | heracross | 214 | `heracross_mega` | 84.4 |
-| 20 | sumpex | swampert | 260 | `swampert_mega` | 84.2 |
-| 21 | brutalanda | salamence | 373 | `salamence_mega` | 83.8 |
-| 22 | ho-oh | ho-oh | 250 | — | 83.3 |
-| 23 | fennexis | delphox | 655 | `delphox_mega` | 82 |
-| 24 | stolloss | aggron | 306 | `aggron_mega` | 81.5 |
-| 25 | pixi | clefable | 36 | `clefable_mega` | 81.1 |
-| 26 | lahmus | slowbro | 80 | `slowbro_mega` | 80.5 |
-| 27 | glurak | charizard | 6 | `charizard_mega_y` | 80.3 |
-| 28 | primarene | primarina | 730 | — | 80.3 |
-| 29 | solgaleo | solgaleo | 791 | — | 80.2 |
-| 30 | scherox | scizor | 212 | `scizor_mega` | 79.2 |
-
-```
-382,484,130,445,888,149,384,383,483,150,646,376,248,249,792,380,381,652,214,260,373,250,655,306,36,80,6,730,791,212
-```
-
-### Holiday Cup `holiday-1500`
-
-Window: 2026-12-22 → 2026-12-29 (Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations)
-
-CP cap: 1500 CP
-
-| # | German | English | Dex | Ranked form | Score |
-|---:|---|---|---:|---|---:|
-| 1 | epitaff | annihilape | 979 | — | 94.5 |
-| 2 | zobiris | sableye | 302 | `sableye_shadow` | 94.5 |
-| 3 | schlapor | lopunny | 428 | — | 94.3 |
-| 4 | knogga | marowak | 105 | `marowak_alolan` | 93.5 |
-| 5 | vulnona | ninetales | 38 | `ninetales_alolan` | 93.4 |
-| 6 | duokles | doublade | 680 | — | 93.2 |
-| 7 | amagarga | aurorus | 699 | — | 92.6 |
-| 8 | relaxo | snorlax | 143 | — | 92.6 |
-| 9 | pyroleo | pyroar | 668 | — | 92.4 |
-| 10 | durengard | aegislash | 681 | `aegislash_shield` | 92.2 |
-| 11 | kryppuk | spiritomb | 442 | — | 92.2 |
-| 12 | zapplalek | eelektrik | 603 | — | 91.8 |
-| 13 | muntier | vigoroth | 288 | `vigoroth_shadow` | 91.6 |
-| 14 | wiesenior | furret | 162 | — | 91.2 |
-| 15 | kolowal | cetitan | 975 | — | 90.8 |
-| 16 | leufeo | litleo | 667 | — | 90.8 |
-| 17 | schlurplek | lickilicky | 463 | — | 90.7 |
-| 18 | pachirisu | pachirisu | 417 | — | 90.5 |
-| 19 | dummisel | dunsparce | 206 | — | 90.4 |
-| 20 | frosdedje | froslass | 478 | — | 90 |
-| 21 | lapras | lapras | 131 | — | 90 |
-| 22 | wampitz | bellibolt | 939 | — | 89.9 |
-| 23 | glurak | charizard | 6 | `charizard_shadow` | 89.8 |
-| 24 | riffex | toxtricity | 849 | — | 89.7 |
-| 25 | kopplosio | blacephalon | 806 | — | 89.3 |
-| 26 | snobilikat | persian | 53 | `persian_shadow` | 89.2 |
-| 27 | walraisa | walrein | 365 | — | 89.1 |
-| 28 | corasonn | corsola | 222 | `corsola_galarian` | 88.9 |
-| 29 | elektek | electabuzz | 125 | `electabuzz_shadow` | 88.8 |
-| 30 | miltank | miltank | 241 | — | 88.6 |
-
-```
-979,302,428,105,38,680,699,143,668,681,442,603,288,162,975,667,463,417,206,478,131,939,6,849,806,53,365,222,125,241
-```
-
 ### Mega Great League `mega-1500`
 
 Window: 2027-02-23 → 2027-03-02 (Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations)
@@ -352,6 +266,92 @@ CP cap: 2500 CP
 
 ```
 959,36,823,89,671,718,778,160,640,395,537,799,146,487,911,143,812,181,593,38,845,658,477,131,809,365,157,635,488,977
+```
+
+### Mega Master League `mega-10000`
+
+Window: 2027-02-23 → 2027-03-02 (Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations)
+
+CP cap: none (uncapped)
+
+| # | German | English | Dex | Ranked form | Score |
+|---:|---|---|---:|---|---:|
+| 1 | kyogre | kyogre | 382 | `kyogre_primal` | 99.5 |
+| 2 | palkia | palkia | 484 | `palkia_origin` | 94.9 |
+| 3 | garados | gyarados | 130 | `gyarados_mega` | 93.9 |
+| 4 | knakrack | garchomp | 445 | `garchomp_mega` | 93.2 |
+| 5 | zacian | zacian | 888 | `zacian_crowned_sword` | 93 |
+| 6 | dragoran | dragonite | 149 | `dragonite_mega` | 92.5 |
+| 7 | rayquaza | rayquaza | 384 | `rayquaza_mega` | 92.4 |
+| 8 | groudon | groudon | 383 | `groudon_primal` | 92.1 |
+| 9 | dialga | dialga | 483 | `dialga_origin` | 91.6 |
+| 10 | mewtu | mewtwo | 150 | `mewtwo_mega_y` | 90.8 |
+| 11 | kyurem | kyurem | 646 | `kyurem_white` | 90.1 |
+| 12 | metagross | metagross | 376 | `metagross_mega` | 89.7 |
+| 13 | despotar | tyranitar | 248 | `tyranitar_mega` | 89.6 |
+| 14 | lugia | lugia | 249 | — | 87.7 |
+| 15 | lunala | lunala | 792 | — | 87 |
+| 16 | latias | latias | 380 | `latias_mega` | 86.8 |
+| 17 | latios | latios | 381 | `latios_mega` | 85.9 |
+| 18 | brigaron | chesnaught | 652 | `chesnaught_mega` | 85.3 |
+| 19 | skaraborn | heracross | 214 | `heracross_mega` | 84.4 |
+| 20 | sumpex | swampert | 260 | `swampert_mega` | 84.2 |
+| 21 | brutalanda | salamence | 373 | `salamence_mega` | 83.8 |
+| 22 | ho-oh | ho-oh | 250 | — | 83.3 |
+| 23 | fennexis | delphox | 655 | `delphox_mega` | 82 |
+| 24 | stolloss | aggron | 306 | `aggron_mega` | 81.5 |
+| 25 | pixi | clefable | 36 | `clefable_mega` | 81.1 |
+| 26 | lahmus | slowbro | 80 | `slowbro_mega` | 80.5 |
+| 27 | glurak | charizard | 6 | `charizard_mega_y` | 80.3 |
+| 28 | primarene | primarina | 730 | — | 80.3 |
+| 29 | solgaleo | solgaleo | 791 | — | 80.2 |
+| 30 | scherox | scizor | 212 | `scizor_mega` | 79.2 |
+
+```
+382,484,130,445,888,149,384,383,483,150,646,376,248,249,792,380,381,652,214,260,373,250,655,306,36,80,6,730,791,212
+```
+
+### Fighting Cup `fighting-1500`
+
+Window: 2027-01-05 → 2027-01-12 (Great League: Mega Edition and Fighting Cup: Great League Edition | Daydream Destinations)
+
+CP cap: 1500 CP
+
+| # | German | English | Dex | Ranked form | Score |
+|---:|---|---|---:|---|---:|
+| 1 | machomei | machamp | 68 | `machamp_shadow` | 94.1 |
+| 2 | jiutesto | throh | 538 | — | 93 |
+| 3 | mediras | hakamo-o | 783 | — | 92.3 |
+| 4 | silvarro | decidueye | 724 | `decidueye_hisuian` | 90.7 |
+| 5 | maschock | machoke | 67 | — | 90.5 |
+| 6 | toxiquak | toxicroak | 454 | — | 90.4 |
+| 7 | pamomamo | pawmot | 923 | — | 88.8 |
+| 8 | bailonda | quaquaval | 914 | — | 88.3 |
+| 9 | masskito | buzzwole | 794 | — | 87.9 |
+| 10 | quappo | poliwrath | 62 | — | 87.1 |
+| 11 | rasaff | primeape | 57 | `primeape_shadow` | 86.6 |
+| 12 | kicklee | hitmonlee | 106 | — | 86.4 |
+| 13 | jungglut | combusken | 256 | `combusken_shadow` | 86.2 |
+| 14 | lohgock | blaziken | 257 | `blaziken_shadow` | 85.9 |
+| 15 | hariyama | hariyama | 297 | — | 83.9 |
+| 16 | grandiras | kommo-o | 784 | — | 83.9 |
+| 17 | menki | mankey | 56 | `mankey_shadow` | 82.8 |
+| 18 | karadonis | sawk | 539 | `sawk_shadow` | 82 |
+| 19 | kapoera | hitmontop | 237 | — | 80.7 |
+| 20 | skaraborn | heracross | 214 | — | 80.5 |
+| 21 | machollo | machop | 66 | `machop_shadow` | 80.4 |
+| 22 | meistagrif | conkeldurr | 534 | `conkeldurr_shadow` | 79.4 |
+| 23 | strepoli | gurdurr | 533 | — | 78.6 |
+| 24 | praktibalk | timburr | 532 | — | 78 |
+| 25 | pam-pam | pancham | 674 | `pancham_shadow` | 76.9 |
+| 26 | snieboss | sneasler | 903 | — | 76.3 |
+| 27 | sniebel | sneasel | 215 | `sneasel_hisuian_shadow` | 75.9 |
+| 28 | brigaron | chesnaught | 652 | `chesnaught_shadow` | 75.6 |
+| 29 | quartermak | passimian | 766 | — | 71.8 |
+| 30 | lin-fu | mienfoo | 619 | — | 71.6 |
+
+```
+68,538,783,724,67,454,923,914,794,62,57,106,256,257,297,784,56,539,237,214,66,534,533,532,674,903,215,652,766,619
 ```
 
 ### Catch Cup `catch-1500`

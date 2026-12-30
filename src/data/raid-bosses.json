@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T15:11:10.244Z",
+  "fetchedAt": "2026-12-30T14:29:48.336Z",
   "raids": {
     "mega": [
       {
@@ -61,212 +61,6 @@
           "ghost",
           "ice",
           "rock"
-        ]
-      }
-    ],
-    "lvl3": [
-      {
-        "id": "SUDOWOODO",
-        "form": "SUDOWOODO_WINTER_2025",
-        "names": {
-          "en": "Sudowoodo",
-          "de": "Mogelbaum",
-          "fr": "Simularbre",
-          "it": "Sudowoodo",
-          "ja": "ウソッキー",
-          "ko": "꼬지모",
-          "es": "Sudowoodo"
-        },
-        "types": [
-          "rock"
-        ],
-        "resistorTypes": [
-          "fighting",
-          "ground",
-          "steel"
-        ],
-        "seMoveTypes": [
-          "fighting",
-          "grass",
-          "ground",
-          "steel",
-          "water"
-        ]
-      },
-      {
-        "id": "TANGROWTH",
-        "form": "TANGROWTH_WINTER_2026_01",
-        "names": {
-          "en": "Tangrowth",
-          "de": "Tangoloss",
-          "fr": "Bouldeneu",
-          "it": "Tangrowth",
-          "ja": "モジャンボ",
-          "ko": "덩쿠림보",
-          "es": "Tangrowth"
-        },
-        "types": [
-          "grass"
-        ],
-        "resistorTypes": [
-          "flying",
-          "poison",
-          "bug",
-          "steel",
-          "fire",
-          "grass",
-          "dragon"
-        ],
-        "seMoveTypes": [
-          "bug",
-          "fire",
-          "flying",
-          "ice",
-          "poison"
-        ]
-      },
-      {
-        "id": "CHARJABUG",
-        "form": "CHARJABUG_WINTER_2025",
-        "names": {
-          "en": "Charjabug",
-          "de": "Akkup",
-          "fr": "Chrysapile",
-          "it": "Charjabug",
-          "ja": "デンヂムシ",
-          "ko": "전지충이",
-          "es": "Charjabug"
-        },
-        "types": [
-          "bug",
-          "electric"
-        ],
-        "resistorTypes": [
-          "fighting",
-          "poison",
-          "ground",
-          "ghost",
-          "steel",
-          "fire",
-          "electric",
-          "dragon",
-          "fairy"
-        ],
-        "seMoveTypes": [
-          "fire",
-          "rock"
-        ]
-      },
-      {
-        "id": "CLODSIRE",
-        "form": "CLODSIRE_WINTER_2026_01",
-        "names": {
-          "en": "Clodsire",
-          "de": "Suelord",
-          "fr": "Terraiste",
-          "it": "Clodsire",
-          "ja": "ドオー",
-          "ko": "토오",
-          "es": "Clodsire"
-        },
-        "types": [
-          "poison",
-          "ground"
-        ],
-        "resistorTypes": [
-          "flying",
-          "ground",
-          "bug",
-          "ghost"
-        ],
-        "seMoveTypes": [
-          "ground",
-          "ice",
-          "psychic",
-          "water"
-        ]
-      }
-    ],
-    "lvl1": [
-      {
-        "id": "DEDENNE",
-        "form": "DEDENNE",
-        "names": {
-          "en": "Dedenne",
-          "de": "Dedenne",
-          "fr": "Dedenne",
-          "it": "Dedenne",
-          "ja": "デデンネ",
-          "ko": "데덴네",
-          "es": "Dedenne"
-        },
-        "types": [
-          "electric",
-          "fairy"
-        ],
-        "resistorTypes": [
-          "poison",
-          "ground",
-          "steel",
-          "fire",
-          "grass",
-          "electric"
-        ],
-        "seMoveTypes": [
-          "ground",
-          "poison"
-        ]
-      },
-      {
-        "id": "WOOLOO",
-        "form": "WOOLOO",
-        "names": {
-          "en": "Wooloo",
-          "de": "Wolly",
-          "fr": "Moumouton",
-          "it": "Wooloo",
-          "ja": "ウールー",
-          "ko": "우르",
-          "es": "Wooloo"
-        },
-        "types": [
-          "normal"
-        ],
-        "resistorTypes": [
-          "rock",
-          "ghost",
-          "steel"
-        ],
-        "seMoveTypes": [
-          "fighting"
-        ]
-      },
-      {
-        "id": "ROLYCOLY",
-        "form": "ROLYCOLY",
-        "names": {
-          "en": "Rolycoly",
-          "de": "Klonkett",
-          "fr": "Charbi",
-          "it": "Rolycoly",
-          "ja": "タンドン",
-          "ko": "탄동",
-          "es": "Rolycoly"
-        },
-        "types": [
-          "rock"
-        ],
-        "resistorTypes": [
-          "fighting",
-          "ground",
-          "steel"
-        ],
-        "seMoveTypes": [
-          "fighting",
-          "grass",
-          "ground",
-          "steel",
-          "water"
         ]
       }
     ],
@@ -516,7 +310,7 @@
       "bosses": [
         {
           "id": "TORNADUS",
-          "form": "TORNADUS_THERIAN",
+          "form": "TORNADUS_INCARNATE",
           "names": {
             "en": "Tornadus"
           },
@@ -536,7 +330,7 @@
         },
         {
           "id": "THUNDURUS",
-          "form": "THUNDURUS_THERIAN",
+          "form": "THUNDURUS_INCARNATE",
           "names": {
             "en": "Thundurus"
           },
@@ -553,24 +347,6 @@
           ],
           "seMoveTypes": [
             "rock",
-            "ice"
-          ]
-        },
-        {
-          "id": "LANDORUS",
-          "form": "LANDORUS_THERIAN",
-          "names": {
-            "en": "Landorus"
-          },
-          "types": [
-            "ground",
-            "flying"
-          ],
-          "resistorTypes": [
-            "flying"
-          ],
-          "seMoveTypes": [
-            "water",
             "ice"
           ]
         }
@@ -643,6 +419,74 @@
           "seMoveTypes": [
             "water",
             "ice"
+          ]
+        }
+      ]
+    },
+    {
+      "eventID": "mega-latios-in-mega-raids-january-2027",
+      "name": "Mega Latios in Mega Raids",
+      "eventType": "raid-battles",
+      "start": "2027-01-06T06:00:00.000",
+      "end": "2027-01-12T22:00:00.000",
+      "isShadow": false,
+      "isMega": true,
+      "bosses": [
+        {
+          "id": "LATIOS",
+          "form": null,
+          "names": {
+            "en": "Mega Latios"
+          },
+          "types": [
+            "dragon",
+            "psychic"
+          ],
+          "resistorTypes": [
+            "steel",
+            "psychic",
+            "dark",
+            "fairy"
+          ],
+          "seMoveTypes": [
+            "bug",
+            "ghost",
+            "ice",
+            "dragon",
+            "dark",
+            "fairy"
+          ]
+        }
+      ]
+    },
+    {
+      "eventID": "shadow-palkia-in-shadow-raids-january-2027",
+      "name": "Shadow Palkia in Shadow Raids",
+      "eventType": "raid-battles",
+      "start": "2027-01-06T06:00:00.000",
+      "end": "2027-02-02T22:00:00.000",
+      "isShadow": true,
+      "isMega": false,
+      "bosses": [
+        {
+          "id": "PALKIA",
+          "form": "PALKIA_NORMAL",
+          "names": {
+            "en": "Palkia"
+          },
+          "types": [
+            "water",
+            "dragon"
+          ],
+          "resistorTypes": [
+            "steel",
+            "water",
+            "grass",
+            "fairy"
+          ],
+          "seMoveTypes": [
+            "dragon",
+            "fairy"
           ]
         }
       ]
