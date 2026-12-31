@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T14:29:48.336Z",
+  "fetchedAt": "2026-12-31T14:41:37.364Z",
   "raids": {
     "mega": [
       {
@@ -59,6 +59,178 @@
           "dark",
           "electric",
           "ghost",
+          "ice",
+          "rock"
+        ]
+      }
+    ],
+    "lvl3": [
+      {
+        "id": "RAICHU",
+        "form": "RAICHU_ALOLA",
+        "names": {
+          "en": "Alolan Raichu",
+          "de": "Alola-Raichu",
+          "fr": "Raichu d'Alola",
+          "it": "Raichu di Alola",
+          "ja": "アローラ ライチュウ",
+          "ko": "알로라 라이츄",
+          "es": "Raichu de Alola"
+        },
+        "types": [
+          "electric",
+          "psychic"
+        ],
+        "resistorTypes": [
+          "ground",
+          "steel",
+          "grass",
+          "electric",
+          "psychic",
+          "dragon",
+          "dark"
+        ],
+        "seMoveTypes": [
+          "bug",
+          "dark",
+          "ghost",
+          "ground"
+        ]
+      },
+      {
+        "id": "PRIMEAPE",
+        "form": "PRIMEAPE",
+        "names": {
+          "en": "Primeape",
+          "de": "Rasaff",
+          "fr": "Colossinge",
+          "it": "Primeape",
+          "ja": "オコリザル",
+          "ko": "성원숭",
+          "es": "Primeape"
+        },
+        "types": [
+          "fighting"
+        ],
+        "resistorTypes": [
+          "flying",
+          "poison",
+          "bug",
+          "ghost",
+          "psychic",
+          "fairy"
+        ],
+        "seMoveTypes": [
+          "fairy",
+          "flying",
+          "psychic"
+        ]
+      },
+      {
+        "id": "ABSOL",
+        "form": "ABSOL",
+        "names": {
+          "en": "Absol",
+          "de": "Absol",
+          "fr": "Absol",
+          "it": "Absol",
+          "ja": "アブソル",
+          "ko": "앱솔",
+          "es": "Absol"
+        },
+        "types": [
+          "dark"
+        ],
+        "resistorTypes": [
+          "fighting",
+          "dark",
+          "fairy"
+        ],
+        "seMoveTypes": [
+          "bug",
+          "fairy",
+          "fighting"
+        ]
+      }
+    ],
+    "lvl1": [
+      {
+        "id": "PIKACHU",
+        "form": "PIKACHU",
+        "names": {
+          "en": "Pikachu",
+          "de": "Pikachu",
+          "fr": "Pikachu",
+          "it": "Pikachu",
+          "ja": "ピカチュウ",
+          "ko": "피카츄",
+          "es": "Pikachu"
+        },
+        "types": [
+          "electric"
+        ],
+        "resistorTypes": [
+          "ground",
+          "grass",
+          "electric",
+          "dragon"
+        ],
+        "seMoveTypes": [
+          "ground"
+        ]
+      },
+      {
+        "id": "JIGGLYPUFF",
+        "form": "JIGGLYPUFF",
+        "names": {
+          "en": "Jigglypuff",
+          "de": "Pummeluff",
+          "fr": "Rondoudou",
+          "it": "Jigglypuff",
+          "ja": "プリン",
+          "ko": "푸린",
+          "es": "Jigglypuff"
+        },
+        "types": [
+          "normal",
+          "fairy"
+        ],
+        "resistorTypes": [
+          "poison",
+          "rock",
+          "ghost",
+          "steel",
+          "fire"
+        ],
+        "seMoveTypes": [
+          "poison",
+          "steel"
+        ]
+      },
+      {
+        "id": "HOOTHOOT",
+        "form": "HOOTHOOT",
+        "names": {
+          "en": "Hoothoot",
+          "de": "Hoothoot",
+          "fr": "Hoothoot",
+          "it": "Hoothoot",
+          "ja": "ホーホー",
+          "ko": "부우부",
+          "es": "Hoothoot"
+        },
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "resistorTypes": [
+          "rock",
+          "ghost",
+          "steel",
+          "electric"
+        ],
+        "seMoveTypes": [
+          "electric",
           "ice",
           "rock"
         ]
@@ -353,77 +525,6 @@
       ]
     },
     {
-      "eventID": "raidhour20261230",
-      "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
-      "eventType": "raid-hour",
-      "start": "2026-12-30T18:00:00.000",
-      "end": "2026-12-30T19:00:00.000",
-      "isShadow": false,
-      "isMega": false,
-      "bosses": [
-        {
-          "id": "TORNADUS",
-          "form": "TORNADUS_THERIAN",
-          "names": {
-            "en": "Tornadus"
-          },
-          "types": [
-            "flying"
-          ],
-          "resistorTypes": [
-            "rock",
-            "steel",
-            "electric"
-          ],
-          "seMoveTypes": [
-            "rock",
-            "electric",
-            "ice"
-          ]
-        },
-        {
-          "id": "THUNDURUS",
-          "form": "THUNDURUS_THERIAN",
-          "names": {
-            "en": "Thundurus"
-          },
-          "types": [
-            "electric",
-            "flying"
-          ],
-          "resistorTypes": [
-            "ground",
-            "rock",
-            "steel",
-            "electric",
-            "dragon"
-          ],
-          "seMoveTypes": [
-            "rock",
-            "ice"
-          ]
-        },
-        {
-          "id": "LANDORUS",
-          "form": "LANDORUS_THERIAN",
-          "names": {
-            "en": "Landorus"
-          },
-          "types": [
-            "ground",
-            "flying"
-          ],
-          "resistorTypes": [
-            "flying"
-          ],
-          "seMoveTypes": [
-            "water",
-            "ice"
-          ]
-        }
-      ]
-    },
-    {
       "eventID": "mega-latios-in-mega-raids-january-2027",
       "name": "Mega Latios in Mega Raids",
       "eventType": "raid-battles",
@@ -486,6 +587,42 @@
           ],
           "seMoveTypes": [
             "dragon",
+            "fairy"
+          ]
+        }
+      ]
+    },
+    {
+      "eventID": "raidhour20270106",
+      "name": "Mega Latios Raid Hour",
+      "eventType": "raid-hour",
+      "start": "2027-01-06T18:00:00.000",
+      "end": "2027-01-06T19:00:00.000",
+      "isShadow": false,
+      "isMega": true,
+      "bosses": [
+        {
+          "id": "LATIOS",
+          "form": null,
+          "names": {
+            "en": "Mega Latios"
+          },
+          "types": [
+            "dragon",
+            "psychic"
+          ],
+          "resistorTypes": [
+            "steel",
+            "psychic",
+            "dark",
+            "fairy"
+          ],
+          "seMoveTypes": [
+            "bug",
+            "ghost",
+            "ice",
+            "dragon",
+            "dark",
             "fairy"
           ]
         }
