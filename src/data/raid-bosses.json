@@ -1,113 +1,18 @@
 {
-  "fetchedAt": "2026-12-31T14:41:37.364Z",
+  "fetchedAt": "2027-01-01T15:06:04.998Z",
   "raids": {
     "mega": [
       {
-        "id": "GLALIE",
-        "form": "GLALIE_MEGA",
+        "id": "FALINKS",
+        "form": "FALINKS_MEGA",
         "names": {
-          "en": "Mega Glalie",
-          "de": "Mega-Firnontor",
-          "fr": "Méga-Oniglali",
-          "it": "MegaGlalie",
-          "ja": "メガオニゴーリ",
-          "ko": "메가얼음귀신",
-          "es": "Mega-Glalie"
-        },
-        "types": [
-          "ice"
-        ],
-        "resistorTypes": [
-          "steel",
-          "fire",
-          "water",
-          "ice"
-        ],
-        "seMoveTypes": [
-          "fighting",
-          "fire",
-          "rock",
-          "steel"
-        ]
-      }
-    ],
-    "lvl5": [
-      {
-        "id": "LUGIA",
-        "form": "LUGIA",
-        "names": {
-          "en": "Lugia",
-          "de": "Lugia",
-          "fr": "Lugia",
-          "it": "Lugia",
-          "ja": "ルギア",
-          "ko": "루기아",
-          "es": "Lugia"
-        },
-        "types": [
-          "psychic",
-          "flying"
-        ],
-        "resistorTypes": [
-          "rock",
-          "steel",
-          "electric",
-          "psychic",
-          "dark"
-        ],
-        "seMoveTypes": [
-          "dark",
-          "electric",
-          "ghost",
-          "ice",
-          "rock"
-        ]
-      }
-    ],
-    "lvl3": [
-      {
-        "id": "RAICHU",
-        "form": "RAICHU_ALOLA",
-        "names": {
-          "en": "Alolan Raichu",
-          "de": "Alola-Raichu",
-          "fr": "Raichu d'Alola",
-          "it": "Raichu di Alola",
-          "ja": "アローラ ライチュウ",
-          "ko": "알로라 라이츄",
-          "es": "Raichu de Alola"
-        },
-        "types": [
-          "electric",
-          "psychic"
-        ],
-        "resistorTypes": [
-          "ground",
-          "steel",
-          "grass",
-          "electric",
-          "psychic",
-          "dragon",
-          "dark"
-        ],
-        "seMoveTypes": [
-          "bug",
-          "dark",
-          "ghost",
-          "ground"
-        ]
-      },
-      {
-        "id": "PRIMEAPE",
-        "form": "PRIMEAPE",
-        "names": {
-          "en": "Primeape",
-          "de": "Rasaff",
-          "fr": "Colossinge",
-          "it": "Primeape",
-          "ja": "オコリザル",
-          "ko": "성원숭",
-          "es": "Primeape"
+          "en": "Mega Falinks",
+          "de": "Mega-Legios",
+          "fr": "Méga-Hexadron",
+          "it": "MegaFalinks",
+          "ja": "メガタイレーツ",
+          "ko": "메가대여르",
+          "es": "Mega-Falinks"
         },
         "types": [
           "fighting"
@@ -125,31 +30,179 @@
           "flying",
           "psychic"
         ]
-      },
+      }
+    ],
+    "lvl5": [
       {
-        "id": "ABSOL",
-        "form": "ABSOL",
+        "id": "TORNADUS",
+        "form": "TORNADUS_THERIAN",
         "names": {
-          "en": "Absol",
-          "de": "Absol",
-          "fr": "Absol",
-          "it": "Absol",
-          "ja": "アブソル",
-          "ko": "앱솔",
-          "es": "Absol"
+          "en": "Tornadus (Therian Forme)",
+          "de": "Boreos (Tiergeistform)",
+          "fr": "Boréas (Forme Totémique)",
+          "it": "Tornadus (Forma Totem)",
+          "ja": "トルネロス (れいじゅうフォルム)",
+          "ko": "토네로스 (영물폼)",
+          "es": "Tornadus (Forma Tótem)"
         },
         "types": [
-          "dark"
+          "flying"
         ],
         "resistorTypes": [
-          "fighting",
-          "dark",
-          "fairy"
+          "rock",
+          "steel",
+          "electric"
+        ],
+        "seMoveTypes": [
+          "electric",
+          "ice",
+          "rock"
+        ]
+      },
+      {
+        "id": "THUNDURUS",
+        "form": "THUNDURUS_THERIAN",
+        "names": {
+          "en": "Thundurus (Therian Forme)",
+          "de": "Voltolos (Tiergeistform)",
+          "fr": "Fulguris (Forme Totémique)",
+          "it": "Thundurus (Forma Totem)",
+          "ja": "ボルトロス (れいじゅうフォルム)",
+          "ko": "볼트로스 (영물폼)",
+          "es": "Thundurus (Forma Tótem)"
+        },
+        "types": [
+          "electric",
+          "flying"
+        ],
+        "resistorTypes": [
+          "ground",
+          "rock",
+          "steel",
+          "electric",
+          "dragon"
+        ],
+        "seMoveTypes": [
+          "ice",
+          "rock"
+        ]
+      },
+      {
+        "id": "LANDORUS",
+        "form": "LANDORUS_THERIAN",
+        "names": {
+          "en": "Landorus (Therian Forme)",
+          "de": "Demeteros (Tiergeistform)",
+          "fr": "Démétéros (Forme Totémique)",
+          "it": "Landorus (Forma Totem)",
+          "ja": "ランドロス (れいじゅうフォルム)",
+          "ko": "랜드로스 (영물폼)",
+          "es": "Landorus (Forma Tótem)"
+        },
+        "types": [
+          "ground",
+          "flying"
+        ],
+        "resistorTypes": [
+          "flying"
+        ],
+        "seMoveTypes": [
+          "ice",
+          "water"
+        ]
+      }
+    ],
+    "lvl3": [
+      {
+        "id": "MR_MIME",
+        "form": "MR_MIME_GALARIAN",
+        "names": {
+          "en": "Galarian Mr. Mime",
+          "de": "Galar-Pantimos",
+          "fr": "M. Mime de Galar",
+          "it": "Mr. Mime di Galar",
+          "ja": "ガラル バリヤード",
+          "ko": "가라르 마임맨",
+          "es": "Mr. Mime de Galar"
+        },
+        "types": [
+          "ice",
+          "psychic"
+        ],
+        "resistorTypes": [
+          "steel",
+          "fire",
+          "water",
+          "psychic",
+          "ice",
+          "dark"
         ],
         "seMoveTypes": [
           "bug",
-          "fairy",
-          "fighting"
+          "dark",
+          "fire",
+          "ghost",
+          "rock",
+          "steel"
+        ]
+      },
+      {
+        "id": "AGGRON",
+        "form": "AGGRON",
+        "names": {
+          "en": "Aggron",
+          "de": "Stolloss",
+          "fr": "Galeking",
+          "it": "Aggron",
+          "ja": "ボスゴドラ",
+          "ko": "보스로라",
+          "es": "Aggron"
+        },
+        "types": [
+          "steel",
+          "rock"
+        ],
+        "resistorTypes": [
+          "fighting",
+          "ground",
+          "steel",
+          "water",
+          "electric"
+        ],
+        "seMoveTypes": [
+          "fighting",
+          "ground",
+          "water"
+        ]
+      },
+      {
+        "id": "AVALUGG",
+        "form": "AVALUGG_HISUIAN",
+        "names": {
+          "en": "Hisuian Avalugg",
+          "de": "Hisuian-Arktilas",
+          "fr": "Séracrawl de Hisuian",
+          "it": "Avalugg di Hisuian",
+          "ja": "クレベース",
+          "ko": "크레베이스",
+          "es": "Avalugg de Galar"
+        },
+        "types": [
+          "ice",
+          "rock"
+        ],
+        "resistorTypes": [
+          "fighting",
+          "steel",
+          "water"
+        ],
+        "seMoveTypes": [
+          "fighting",
+          "steel",
+          "grass",
+          "ground",
+          "rock",
+          "water"
         ]
       }
     ],
@@ -437,40 +490,6 @@
   },
   "maxBattles": {},
   "eventRaids": [
-    {
-      "eventID": "mega-falinks-in-mega-raids-december-2026",
-      "name": "Mega Falinks in Mega Raids",
-      "eventType": "raid-battles",
-      "start": "2026-12-30T06:00:00.000",
-      "end": "2027-01-05T22:00:00.000",
-      "isShadow": false,
-      "isMega": true,
-      "bosses": [
-        {
-          "id": "FALINKS",
-          "form": null,
-          "names": {
-            "en": "Mega Falinks"
-          },
-          "types": [
-            "fighting"
-          ],
-          "resistorTypes": [
-            "flying",
-            "poison",
-            "bug",
-            "ghost",
-            "psychic",
-            "fairy"
-          ],
-          "seMoveTypes": [
-            "flying",
-            "psychic",
-            "fairy"
-          ]
-        }
-      ]
-    },
     {
       "eventID": "tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026",
       "name": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
